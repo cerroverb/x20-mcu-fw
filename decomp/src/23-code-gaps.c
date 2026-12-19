@@ -64,7 +64,7 @@ void main(void)
 	g800ef = 0; g80a00 = 0; g80a14 = 0;
 	REG8(0xf02f76) = 5;                          /* 0x2456 */
 	REG8(0xf02049) = 0;                          /* 0x245a */
-	if (sub_6748() == 0x33) {                    /* 0x245e..0x2462: boot-mode flag g80145 == 0x33 */
+	if (sub_6748() == 0x33) {                    /* 0x245e..0x2462: g80145 == 0x33, unreachable (crt0 cleared it) */
 		/* recovery / alternate boot path: minimal bring-up only */
 		nop_8fc8();                              /* 0x8fc8: ret5 stub */
 		g80145 = 0;                              /* 0x246a */
@@ -185,8 +185,9 @@ void ring80300_push(u8 v)
 
 /* 0x6746 nop_6746: lone ret5 stub (no-op), called from main. Gap 0x6746-0x6757 also holds sub_6748. DONE */
 void nop_6746(void) { }
-/* 0x6748 boot-mode read: returns g80145 if it equals 0x33, else 0. main uses 0x33 to pick the alternate
- * (recovery) boot path. DONE */
+/* 0x6748 boot-mode read: returns g80145 if it equals 0x33, else 0. main would take an alternate minimal path
+ * on 0x33, BUT g80145 is never written anywhere in the image (only read, here and at 0x881e) and crt0 clears
+ * 0x80000-0x82fff before main runs, so g80145 is always 0 at this read. The 0x33 branch is unreachable. DONE */
 u8 sub_6748(void) { return (g80145 == 0x33) ? 0x33 : 0; }
 
 /* 0x7a24 queue vendor event 0x401a (queue_vendor_event 0x44c4); if the queue accepted it (returned 0),
