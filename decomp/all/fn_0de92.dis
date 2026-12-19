@@ -1,0 +1,26 @@
+    de92:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    de94:	84 00       	movi55 $r0, #0
+    de96:	80 20       	mov55 $r1, $r0
+    de98:	80 40       	mov55 $r2, $r0
+    de9a:	49 00 46 16 	jal	0x16ac6
+    de9e:	84 00       	movi55 $r0, #0
+    dea0:	80 20       	mov55 $r1, $r0
+    dea2:	80 40       	mov55 $r2, $r0
+    dea4:	49 00 56 2b 	jal	0x18afa
+    dea8:	46 00 00 80 	sethi	$r0, #0x80
+    deac:	84 3f       	movi55 $r1, #-1
+    deae:	84 40       	movi55 $r2, #0
+    deb0:	10 10 0a 0f 	sbi	$r1, [$r0 + #0xa0f]
+    deb4:	14 20 02 8a 	swi	$r2, [$r0 + #0xa28]
+    deb8:	10 10 0a 14 	sbi	$r1, [$r0 + #0xa14]
+    debc:	84 45       	movi55 $r2, #5
+    debe:	10 10 0a 15 	sbi	$r1, [$r0 + #0xa15]
+    dec2:	84 24       	movi55 $r1, #4
+    dec4:	10 20 0a 9e 	sbi	$r2, [$r0 + #0xa9e]
+    dec8:	10 10 0a 2c 	sbi	$r1, [$r0 + #0xa2c]
+    decc:	00 20 20 a8 	lbi	$r2, [$r0 + #0x20a8]
+    ded0:	46 10 0f 01 	sethi	$r1, #0xf01
+    ded4:	10 20 88 39 	sbi	$r2, [$r1 + #0x839]
+    ded8:	00 10 20 a8 	lbi	$r1, [$r0 + #0x20a8]
+    dedc:	10 10 20 a7 	sbi	$r1, [$r0 + #0x20a7]
+    dee0:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

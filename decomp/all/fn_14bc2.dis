@@ -1,0 +1,7 @@
+   14bc2:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   14bc4:	46 00 00 82 	sethi	$r0, #0x82
+   14bc8:	44 13 c0 c2 	movi	$r1, #0x3c0c2
+   14bcc:	84 42       	movi55 $r2, #2
+   14bce:	50 00 01 f7 	addi	$r0, $r0, #0x1f7
+   14bd2:	49 ff 77 d1 	jal	0x3b74
+   14bd6:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

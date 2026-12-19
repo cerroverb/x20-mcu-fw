@@ -1,0 +1,15 @@
+    6ad0:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    6ad2:	80 c0       	mov55 $r6, $r0
+    6ad4:	46 00 00 80 	sethi	$r0, #0x80
+    6ad8:	10 60 00 24 	sbi	$r6, [$r0 + #0x24]
+    6adc:	54 03 00 02 	andi	$r0, $r6, #2
+    6ae0:	c0 04       	beqz38 $r0, 0x6ae8
+    6ae2:	49 00 0e 5c 	jal	0x879a
+    6ae6:	d5 03       	j8 0x6aec
+    6ae8:	49 00 0e 5a 	jal	0x879c
+    6aec:	97 96       	bmski33 $r6, #2
+    6aee:	c6 04       	beqz38 $r6, 0x6af6
+    6af0:	49 00 0e 57 	jal	0x879e
+    6af4:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    6af6:	49 00 0e 55 	jal	0x87a0
+    6afa:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

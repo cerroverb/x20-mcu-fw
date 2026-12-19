@@ -1,0 +1,59 @@
+   16d6c:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   16d6e:	2e 10 07 9c 	lbi.gp	$r1, [ + #0x79c]
+   16d72:	fa bb       	movpi45 $r5, #0x2b
+   16d74:	40 50 94 b7 	divr	$r5, $r5, $r1, $r5
+   16d78:	44 2f ff d5 	movi	$r2, #-43
+   16d7c:	2e 00 07 9d 	lbi.gp	$r0, [ + #0x79d]
+   16d80:	42 12 88 73 	maddr32	$r1, $r5, $r2
+   16d84:	84 46       	movi55 $r2, #6
+   16d86:	fe 54       	mul33 $r1, $r2
+   16d88:	96 48       	zeb33 $r1, $r1
+   16d8a:	52 30 00 ff 	subri	$r3, $r0, #0xff
+   16d8e:	96 01       	zeh33 $r0, $r0
+   16d90:	42 20 04 24 	mul	$r2, $r0, $r1
+   16d94:	52 10 80 ff 	subri	$r1, $r1, #0xff
+   16d98:	fe 44       	mul33 $r1, $r0
+   16d9a:	2e 40 07 9e 	lbi.gp	$r4, [ + #0x79e]
+   16d9e:	96 09       	zeh33 $r0, $r1
+   16da0:	92 48       	srli45 $r2, #8
+   16da2:	92 08       	srli45 $r0, #8
+   16da4:	97 a1       	zeh33 $r6, $r4
+   16da6:	52 21 00 ff 	subri	$r2, $r2, #0xff
+   16daa:	52 00 00 ff 	subri	$r0, $r0, #0xff
+   16dae:	fe f4       	mul33 $r3, $r6
+   16db0:	fe b4       	mul33 $r2, $r6
+   16db2:	fe 34       	mul33 $r0, $r6
+   16db4:	96 d9       	zeh33 $r3, $r3
+   16db6:	96 91       	zeh33 $r2, $r2
+   16db8:	96 01       	zeh33 $r0, $r0
+   16dba:	e6 a5       	slti45 $r5, #5
+   16dbc:	92 68       	srli45 $r3, #8
+   16dbe:	92 48       	srli45 $r2, #8
+   16dc0:	92 08       	srli45 $r0, #8
+   16dc2:	e8 2b       	beqzs8 0x16e18
+   16dc4:	44 f1 6d d4 	movi	$r15, #0x16dd4
+   16dc8:	38 57 94 00 	lb	$r5, [$r15 + ($r5 << #0)]
+   16dcc:	40 f2 bc 00 	add	$r15, $r5, $r15
+   16dd0:	4a 00 3c 00 	jr	$r15
+   16dda:	3e 40 07 a0 	sbi.gp	$r4, [ + #0x7a0]
+   16dde:	3e 00 07 a1 	sbi.gp	$r0, [ + #0x7a1]
+   16de2:	d5 05       	j8 0x16dec
+   16de4:	3e 20 07 a0 	sbi.gp	$r2, [ + #0x7a0]
+   16de8:	3e 40 07 a1 	sbi.gp	$r4, [ + #0x7a1]
+   16dec:	3e 30 07 a2 	sbi.gp	$r3, [ + #0x7a2]
+   16df0:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   16df2:	3e 30 07 a0 	sbi.gp	$r3, [ + #0x7a0]
+   16df6:	3e 40 07 a1 	sbi.gp	$r4, [ + #0x7a1]
+   16dfa:	3e 00 07 a2 	sbi.gp	$r0, [ + #0x7a2]
+   16dfe:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   16e00:	3e 30 07 a0 	sbi.gp	$r3, [ + #0x7a0]
+   16e04:	3e 20 07 a1 	sbi.gp	$r2, [ + #0x7a1]
+   16e08:	d5 05       	j8 0x16e12
+   16e0a:	3e 00 07 a0 	sbi.gp	$r0, [ + #0x7a0]
+   16e0e:	3e 30 07 a1 	sbi.gp	$r3, [ + #0x7a1]
+   16e12:	3e 40 07 a2 	sbi.gp	$r4, [ + #0x7a2]
+   16e16:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   16e18:	3e 40 07 a0 	sbi.gp	$r4, [ + #0x7a0]
+   16e1c:	3e 30 07 a1 	sbi.gp	$r3, [ + #0x7a1]
+   16e20:	3e 20 07 a2 	sbi.gp	$r2, [ + #0x7a2]
+   16e24:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

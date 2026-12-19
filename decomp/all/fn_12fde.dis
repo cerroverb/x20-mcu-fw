@@ -1,0 +1,5 @@
+   12fde:	44 03 c0 c0 	movi	$r0, #0x3c0c0
+   12fe2:	a4 40       	lhi333 $r1, [$r0 + #0]
+   12fe4:	46 00 00 82 	sethi	$r0, #0x82
+   12fe8:	12 10 00 d6 	shi	$r1, [$r0 + #0x1ac]
+   12fec:	dd 9e       	ret5 $lp

@@ -1,0 +1,10 @@
+    7b6a:	46 00 00 80 	sethi	$r0, #0x80
+    7b6e:	00 10 03 ca 	lbi	$r1, [$r0 + #0x3ca]
+    7b72:	2e 00 06 de 	lbi.gp	$r0, [ + #0x6de]
+    7b76:	c1 04       	beqz38 $r1, 0x7b7e
+    7b78:	58 00 00 08 	ori	$r0, $r0, #8
+    7b7c:	d5 04       	j8 0x7b84
+    7b7e:	44 1f ff 80 	movi	$r1, #-128
+    7b82:	fe 0f       	or33 $r0, $r1
+    7b84:	3e 00 06 de 	sbi.gp	$r0, [ + #0x6de]
+    7b88:	dd 9e       	ret5 $lp

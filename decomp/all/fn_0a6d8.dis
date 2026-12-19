@@ -1,0 +1,17 @@
+    a6d8:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    a6da:	80 40       	mov55 $r2, $r0
+    a6dc:	c0 04       	beqz38 $r0, 0xa6e4
+    a6de:	96 c2       	seb33 $r3, $r0
+    a6e0:	4e 35 00 05 	bltz	$r3, 0xa6ea
+    a6e4:	49 ff fe 88 	jal	0xa3f4
+    a6e8:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    a6ea:	96 b7       	fexti33 $r2, #6
+    a6ec:	94 91       	slli333 $r2, $r2, #1
+    a6ee:	44 01 90 d8 	movi	$r0, #0x190d8
+    a6f2:	98 c2       	add333 $r3, $r0, $r2
+    a6f4:	38 00 08 00 	lb	$r0, [$r0 + ($r2 << #0)]
+    a6f8:	a7 19       	lbi333 $r4, [$r3 + #1]
+    a6fa:	44 31 9b d0 	movi	$r3, #0x19bd0
+    a6fe:	38 31 92 02 	lw	$r3, [$r3 + ($r4 << #2)]
+    a702:	dd 23       	jral5 $r3
+    a704:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

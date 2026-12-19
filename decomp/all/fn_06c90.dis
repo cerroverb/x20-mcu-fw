@@ -1,0 +1,11 @@
+    6c90:	8e 02       	subi45 $r0, #2
+    6c92:	e6 06       	slti45 $r0, #6
+    6c94:	e8 36       	beqzs8 0x6d00
+    6c96:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    6c98:	f2 81       	swi37.sp $r2, [ + #4]
+    6c9a:	b6 3f       	swi450 $r1, [$sp]
+    6c9c:	44 f0 6c ac 	movi	$r15, #0x6cac
+    6ca0:	38 07 80 00 	lb	$r0, [$r15 + ($r0 << #0)]
+    6ca4:	40 f0 3c 00 	add	$r15, $r0, $r15
+    6ca8:	4a 00 3c 00 	jr	$r15
+    6d00:	dd 9e       	ret5 $lp

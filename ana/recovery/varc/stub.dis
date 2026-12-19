@@ -1,0 +1,43 @@
+0001d000 <.data>:
+   1d000:	fc 20       	push25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+   1d002:	49 ff 5c 0e 	jal	0x881e
+   1d006:	49 ff ad 2f 	jal	0x12a64
+   1d00a:	46 10 00 80 	sethi	$r1, #0x80
+   1d00e:	04 00 80 68 	lwi	$r0, [$r1 + #0x1a0]
+   1d012:	54 00 00 07 	andi	$r0, $r0, #7
+   1d016:	64 20 00 02 	mfsr	$r2, $cpu_ver
+   1d01a:	64 40 20 02 	mfsr	$r4, $icm_cfg
+   1d01e:	50 50 7f ff 	addi	$r5, $r0, #-1
+   1d022:	40 22 14 1a 	cmovz	$r2, $r4, $r5
+   1d026:	64 40 40 02 	mfsr	$r4, $dcm_cfg
+   1d02a:	50 50 7f fe 	addi	$r5, $r0, #-2
+   1d02e:	40 22 14 1a 	cmovz	$r2, $r4, $r5
+   1d032:	64 40 80 02 	mfsr	$r4, $msc_cfg
+   1d036:	50 50 7f fd 	addi	$r5, $r0, #-3
+   1d03a:	40 22 14 1a 	cmovz	$r2, $r4, $r5
+   1d03e:	64 44 c0 02 	mfsr	$r4, $ilmb
+   1d042:	50 50 7f fc 	addi	$r5, $r0, #-4
+   1d046:	40 22 14 1a 	cmovz	$r2, $r4, $r5
+   1d04a:	64 44 e0 02 	mfsr	$r4, $dlmb
+   1d04e:	50 50 7f fb 	addi	$r5, $r0, #-5
+   1d052:	40 22 14 1a 	cmovz	$r2, $r4, $r5
+   1d056:	64 45 00 02 	mfsr	$r4, $cache_ctl
+   1d05a:	50 50 7f fa 	addi	$r5, $r0, #-6
+   1d05e:	40 22 14 1a 	cmovz	$r2, $r4, $r5
+   1d062:	64 40 60 02 	mfsr	$r4, $mmu_cfg
+   1d066:	50 50 7f f9 	addi	$r5, $r0, #-7
+   1d06a:	40 22 14 1a 	cmovz	$r2, $r4, $r5
+   1d06e:	46 10 00 82 	sethi	$r1, #0x82
+   1d072:	10 20 81 f1 	sbi	$r2, [$r1 + #0x1f1]
+   1d076:	40 31 20 09 	srli	$r3, $r2, #8
+   1d07a:	10 30 81 f3 	sbi	$r3, [$r1 + #0x1f3]
+   1d07e:	40 31 40 09 	srli	$r3, $r2, #0x10
+   1d082:	10 30 81 ed 	sbi	$r3, [$r1 + #0x1ed]
+   1d086:	40 31 60 09 	srli	$r3, $r2, #0x18
+   1d08a:	10 30 81 ef 	sbi	$r3, [$r1 + #0x1ef]
+   1d08e:	50 00 00 10 	addi	$r0, $r0, #0x10
+   1d092:	46 10 00 80 	sethi	$r1, #0x80
+   1d096:	10 00 85 25 	sbi	$r0, [$r1 + #0x525]
+   1d09a:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+   1d09c:	ff ff       	or33 $r7, $r7
+   1d09e:	ff ff       	or33 $r7, $r7

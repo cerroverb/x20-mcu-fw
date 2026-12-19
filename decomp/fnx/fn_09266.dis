@@ -1,0 +1,11 @@
+    9266:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    9268:	46 00 00 80 	sethi	$r0, #0x80
+    926c:	04 00 00 10 	lwi	$r0, [$r0 + #0x40]
+    9270:	92 04       	srli45 $r0, #4
+    9272:	96 06       	bmski33 $r0, #0
+    9274:	c0 03       	beqz38 $r0, 0x927a
+    9276:	49 00 02 ce 	jal	0x9812
+    927a:	49 ff ef 45 	jal	0x7104
+    927e:	49 ff f6 16 	jal	0x7eaa
+    9282:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    9284:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}

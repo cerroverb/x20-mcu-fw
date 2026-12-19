@@ -1,0 +1,19 @@
+    f8d0:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    f8d2:	46 00 0f 02 	sethi	$r0, #0xf02
+    f8d6:	84 20       	movi55 $r1, #0
+    f8d8:	10 10 00 47 	sbi	$r1, [$r0 + #0x47]
+    f8dc:	46 00 00 82 	sethi	$r0, #0x82
+    f8e0:	00 10 04 49 	lbi	$r1, [$r0 + #0x449]
+    f8e4:	c9 06       	bnez38 $r1, 0xf8f0
+    f8e6:	50 00 01 00 	addi	$r0, $r0, #0x100
+    f8ea:	44 13 c0 60 	movi	$r1, #0x3c060
+    f8ee:	d5 07       	j8 0xf8fc
+    f8f0:	5a 18 01 0f 	bnec	$r1, #1, 0xf90e
+    f8f4:	50 00 01 00 	addi	$r0, $r0, #0x100
+    f8f8:	44 13 c0 90 	movi	$r1, #0x3c090
+    f8fc:	3a 20 94 04 	lmw.bim $r2, [$r1], $r5, #0x0    ! {$r2~$r5}
+    f900:	3a 20 14 24 	smw.bim $r2, [$r0], $r5, #0x0    ! {$r2~$r5}
+    f904:	3a 20 94 00 	lmw.bi $r2, [$r1], $r5, #0x0    ! {$r2~$r5}
+    f908:	80 c0       	mov55 $r6, $r0
+    f90a:	3a 20 14 20 	smw.bi $r2, [$r0], $r5, #0x0    ! {$r2~$r5}
+    f90e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

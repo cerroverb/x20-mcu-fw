@@ -1,0 +1,55 @@
+   12ef2:	fc 20       	push25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+   12ef4:	46 60 00 82 	sethi	$r6, #0x82
+   12ef8:	00 73 00 6f 	lbi	$r7, [$r6 + #0x6f]
+   12efc:	5a 78 01 13 	bnec	$r7, #1, 0x12f22
+   12f00:	00 03 00 73 	lbi	$r0, [$r6 + #0x73]
+   12f04:	5a 08 03 0c 	bnec	$r0, #3, 0x12f1c
+   12f08:	44 00 00 b0 	movi	$r0, #0xb0
+   12f0c:	49 ff ef cf 	jal	0x10eaa
+   12f10:	84 00       	movi55 $r0, #0
+   12f12:	10 73 00 64 	sbi	$r7, [$r6 + #0x64]
+   12f16:	10 03 00 6f 	sbi	$r0, [$r6 + #0x6f]
+   12f1a:	d5 02       	j8 0x12f1e
+   12f1c:	8c 01       	addi45 $r0, #1
+   12f1e:	10 03 00 73 	sbi	$r0, [$r6 + #0x73]
+   12f22:	46 60 00 82 	sethi	$r6, #0x82
+   12f26:	00 73 00 70 	lbi	$r7, [$r6 + #0x70]
+   12f2a:	5a 78 01 13 	bnec	$r7, #1, 0x12f50
+   12f2e:	00 03 00 74 	lbi	$r0, [$r6 + #0x74]
+   12f32:	5a 08 03 0c 	bnec	$r0, #3, 0x12f4a
+   12f36:	44 00 00 b2 	movi	$r0, #0xb2
+   12f3a:	49 ff ef b8 	jal	0x10eaa
+   12f3e:	84 00       	movi55 $r0, #0
+   12f40:	10 73 00 65 	sbi	$r7, [$r6 + #0x65]
+   12f44:	10 03 00 70 	sbi	$r0, [$r6 + #0x70]
+   12f48:	d5 02       	j8 0x12f4c
+   12f4a:	8c 01       	addi45 $r0, #1
+   12f4c:	10 03 00 74 	sbi	$r0, [$r6 + #0x74]
+   12f50:	46 60 00 82 	sethi	$r6, #0x82
+   12f54:	00 73 00 7c 	lbi	$r7, [$r6 + #0x7c]
+   12f58:	5a 78 01 13 	bnec	$r7, #1, 0x12f7e
+   12f5c:	00 03 00 7e 	lbi	$r0, [$r6 + #0x7e]
+   12f60:	5a 08 03 0c 	bnec	$r0, #3, 0x12f78
+   12f64:	44 00 00 b4 	movi	$r0, #0xb4
+   12f68:	49 ff ef a1 	jal	0x10eaa
+   12f6c:	84 00       	movi55 $r0, #0
+   12f6e:	10 73 00 78 	sbi	$r7, [$r6 + #0x78]
+   12f72:	10 03 00 7c 	sbi	$r0, [$r6 + #0x7c]
+   12f76:	d5 02       	j8 0x12f7a
+   12f78:	8c 01       	addi45 $r0, #1
+   12f7a:	10 03 00 7e 	sbi	$r0, [$r6 + #0x7e]
+   12f7e:	46 60 00 82 	sethi	$r6, #0x82
+   12f82:	00 73 00 7d 	lbi	$r7, [$r6 + #0x7d]
+   12f86:	5a 78 01 13 	bnec	$r7, #1, 0x12fac
+   12f8a:	00 03 00 7f 	lbi	$r0, [$r6 + #0x7f]
+   12f8e:	5a 08 03 0c 	bnec	$r0, #3, 0x12fa6
+   12f92:	44 00 00 b6 	movi	$r0, #0xb6
+   12f96:	49 ff ef 8a 	jal	0x10eaa
+   12f9a:	84 00       	movi55 $r0, #0
+   12f9c:	10 73 00 79 	sbi	$r7, [$r6 + #0x79]
+   12fa0:	10 03 00 7d 	sbi	$r0, [$r6 + #0x7d]
+   12fa4:	d5 02       	j8 0x12fa8
+   12fa6:	8c 01       	addi45 $r0, #1
+   12fa8:	10 03 00 7f 	sbi	$r0, [$r6 + #0x7f]
+   12fac:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+   12fae:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}

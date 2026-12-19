@@ -1,0 +1,14 @@
+    a298:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    a29a:	46 60 0f 01 	sethi	$r6, #0xf01
+    a29e:	00 03 0c 0b 	lbi	$r0, [$r6 + #0xc0b]
+    a2a2:	96 26       	bmski33 $r0, #4
+    a2a4:	c8 03       	bnez38 $r0, 0xa2aa
+    a2a6:	49 00 05 3a 	jal	0xad1a
+    a2aa:	46 00 00 80 	sethi	$r0, #0x80
+    a2ae:	84 20       	movi55 $r1, #0
+    a2b0:	ae 43       	sbi333 $r1, [$r0 + #3]
+    a2b2:	00 03 01 04 	lbi	$r0, [$r6 + #0x104]
+    a2b6:	58 00 00 10 	ori	$r0, $r0, #0x10
+    a2ba:	10 03 01 04 	sbi	$r0, [$r6 + #0x104]
+    a2be:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    a2c0:	fa 32       	movpi45 $r1, #0x22

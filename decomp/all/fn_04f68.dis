@@ -1,0 +1,10 @@
+    4f68:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    4f6a:	3c 1c 01 2e 	lwi.gp	$r1, [ + #0x4b8]
+    4f6e:	3e 08 05 a0 	addi.gp	$r0, #0x5a0
+    4f72:	00 10 80 11 	lbi	$r1, [$r1 + #0x11]
+    4f76:	ae 40       	sbi333 $r1, [$r0 + #0]
+    4f78:	84 21       	movi55 $r1, #1
+    4f7a:	80 41       	mov55 $r2, $r1
+    4f7c:	49 ff ff 00 	jal	0x4d7c
+    4f80:	84 00       	movi55 $r0, #0
+    4f82:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,7 @@
+   13b0c:	46 10 00 82 	sethi	$r1, #0x82
+   13b10:	00 20 8a 08 	lbi	$r2, [$r1 + #0xa08]
+   13b14:	fe 16       	and33 $r0, $r2
+   13b16:	c0 05       	beqz38 $r0, 0x13b20
+   13b18:	50 10 8a 09 	addi	$r1, $r1, #0xa09
+   13b1c:	3c 1e 01 26 	swi.gp	$r1, [ + #0x498]
+   13b20:	dd 9e       	ret5 $lp

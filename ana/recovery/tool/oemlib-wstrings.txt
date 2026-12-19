@@ -1,0 +1,28 @@
+[Aura3.0][AuraPlugIn]%s -> %s
+[Aura]%s -> %s error: %u - %s
+GetRGBKBStatus
+CreateFile return INVALID_HANDLE_VALUE !!
+SetFeature (0x5D 0x41) succeed.
+SetFeature (0x5D 0x41) failed !!!
+HidD_GetFeature -
+ 0x%02X
+GetFeature (0x5D 0x41) - GetRGBKBStatus
+GetFeature (0x5D 0x41) failed !!!
+SetFeature (0x5D 0x5) succeed.
+GetFeature Byte 0~5 is not equal  !!!
+GetFeature (0x5D) failed !!!
+SetFeature (0x5D 0x5) failed !!!
+UsagePage: 0x%04X, Usage: 0x%04X, VendorID: 0x%04X, ProductID: 0x%04X
+It IS ASUS PC
+There is NO ASUS PC
+pdp->szPath @ GetHidDeviceHandle
+Pass check ! @ GetHidDeviceHandle
+FeatureReportByteLength: %d, InputReportByteLength: %d, OutputReportByteLength: %d
+tszMsg @ GetHidDeviceHandle
+GetHidDeviceHandle - chk asus
+KBStatus, dwType is 
+Found ASUS Zone_Notebook 
+Found ASUS Notebook 
+Found ASUS Desktop 
+Wrong type 
+Global\AacNBHalMutex

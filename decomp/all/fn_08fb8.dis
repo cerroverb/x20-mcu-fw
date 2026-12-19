@@ -1,0 +1,5 @@
+    8fb8:	46 10 00 80 	sethi	$r1, #0x80
+    8fbc:	5a 00 4f 03 	beqc	$r0, #0x4f, 0x8fc2
+    8fc0:	84 0f       	movi55 $r0, #0xf
+    8fc2:	10 00 81 9f 	sbi	$r0, [$r1 + #0x19f]
+    8fc6:	dd 9e       	ret5 $lp

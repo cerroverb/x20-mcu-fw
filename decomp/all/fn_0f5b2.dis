@@ -1,0 +1,60 @@
+    f5b2:	fc 41       	push25 $r10, #8    ! {$r6~$r10, $fp, $gp, $lp}
+    f5b4:	80 e0       	mov55 $r7, $r0
+    f5b6:	44 00 00 40 	movi	$r0, #0x40
+    f5ba:	3e 00 04 ac 	sbi.gp	$r0, [ + #0x4ac]
+    f5be:	3e 10 04 ae 	sbi.gp	$r1, [ + #0x4ae]
+    f5c2:	81 21       	mov55 $r9, $r1
+    f5c4:	80 c2       	mov55 $r6, $r2
+    f5c6:	80 22       	mov55 $r1, $r2
+    f5c8:	84 01       	movi55 $r0, #1
+    f5ca:	84 43       	movi55 $r2, #3
+    f5cc:	3e 38 04 ac 	addi.gp	$r3, #0x4ac
+    f5d0:	3e 70 04 ad 	sbi.gp	$r7, [ + #0x4ad]
+    f5d4:	49 ff ea ea 	jal	0xcba8
+    f5d8:	44 00 00 42 	movi	$r0, #0x42
+    f5dc:	3e 00 04 ac 	sbi.gp	$r0, [ + #0x4ac]
+    f5e0:	5a 68 b0 12 	bnec	$r6, #0xb0, 0xf604
+    f5e4:	84 00       	movi55 $r0, #0
+    f5e6:	b6 1f       	swi450 $r0, [$sp]
+    f5e8:	84 01       	movi55 $r0, #1
+    f5ea:	5a 78 0a 0a 	bnec	$r7, #0xa, 0xf5fe
+    f5ee:	5a 98 80 08 	bnec	$r9, #0x80, 0xf5fe
+    f5f2:	80 26       	mov55 $r1, $r6
+    f5f4:	80 40       	mov55 $r2, $r0
+    f5f6:	3e 38 04 ac 	addi.gp	$r3, #0x4ac
+    f5fa:	fa 81       	movpi45 $r4, #0x11
+    f5fc:	d5 29       	j8 0xf64e
+    f5fe:	44 10 00 b0 	movi	$r1, #0xb0
+    f602:	d5 22       	j8 0xf646
+    f604:	5a 68 b2 12 	bnec	$r6, #0xb2, 0xf628
+    f608:	84 00       	movi55 $r0, #0
+    f60a:	b6 1f       	swi450 $r0, [$sp]
+    f60c:	84 01       	movi55 $r0, #1
+    f60e:	5a 78 04 0a 	bnec	$r7, #4, 0xf622
+    f612:	5a 98 e0 08 	bnec	$r9, #0xe0, 0xf622
+    f616:	80 26       	mov55 $r1, $r6
+    f618:	80 40       	mov55 $r2, $r0
+    f61a:	3e 38 04 ac 	addi.gp	$r3, #0x4ac
+    f61e:	fa 85       	movpi45 $r4, #0x15
+    f620:	d5 17       	j8 0xf64e
+    f622:	44 10 00 b2 	movi	$r1, #0xb2
+    f626:	d5 10       	j8 0xf646
+    f628:	cf 0b       	bnez38 $r7, 0xf63e
+    f62a:	5a 98 a0 0a 	bnec	$r9, #0xa0, 0xf63e
+    f62e:	84 01       	movi55 $r0, #1
+    f630:	b6 ff       	swi450 $r7, [$sp]
+    f632:	80 26       	mov55 $r1, $r6
+    f634:	80 40       	mov55 $r2, $r0
+    f636:	3e 38 04 ac 	addi.gp	$r3, #0x4ac
+    f63a:	84 86       	movi55 $r4, #6
+    f63c:	d5 09       	j8 0xf64e
+    f63e:	84 00       	movi55 $r0, #0
+    f640:	b6 1f       	swi450 $r0, [$sp]
+    f642:	80 26       	mov55 $r1, $r6
+    f644:	84 01       	movi55 $r0, #1
+    f646:	80 40       	mov55 $r2, $r0
+    f648:	3e 38 04 ac 	addi.gp	$r3, #0x4ac
+    f64c:	fa 90       	movpi45 $r4, #0x20
+    f64e:	3e 58 05 30 	addi.gp	$r5, #0x530
+    f652:	49 ff eb 95 	jal	0xcd7c
+    f656:	fc c1       	pop25 $r10, #8    ! {$r6~$r10, $fp, $gp, $lp}

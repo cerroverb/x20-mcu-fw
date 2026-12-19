@@ -1,0 +1,53 @@
+   17d18:	fc 42       	push25 $r10, #16    ! {$r6~$r10, $fp, $gp, $lp}
+   17d1a:	f0 83       	swi37.sp $r0, [ + #0xc]
+   17d1c:	80 01       	mov55 $r0, $r1
+   17d1e:	3c 1c 01 20 	lwi.gp	$r1, [ + #0x480]
+   17d22:	b6 5f       	swi450 $r2, [$sp]
+   17d24:	f3 81       	swi37.sp $r3, [ + #4]
+   17d26:	38 60 80 00 	lb	$r6, [$r1 + ($r0 << #0)]
+   17d2a:	f1 03       	lwi37.sp $r1, [ + #0xc]
+   17d2c:	f4 82       	swi37.sp $r4, [ + #8]
+   17d2e:	49 ff f4 90 	jal	0x1664e
+   17d32:	c0 47       	beqz38 $r0, 0x17dc0
+   17d34:	5a 68 80 1f 	bnec	$r6, #0x80, 0x17d72
+   17d38:	46 60 00 80 	sethi	$r6, #0x80
+   17d3c:	02 03 05 10 	lhi	$r0, [$r6 + #0xa20]
+   17d40:	c0 40       	beqz38 $r0, 0x17dc0
+   17d42:	b4 1f       	lwi450 $r0, [$sp]
+   17d44:	49 ff f8 9a 	jal	0x16e78
+   17d48:	f0 01       	lwi37.sp $r0, [ + #4]
+   17d4a:	00 93 0a 16 	lbi	$r9, [$r6 + #0xa16]
+   17d4e:	49 ff f8 95 	jal	0x16e78
+   17d52:	f0 02       	lwi37.sp $r0, [ + #8]
+   17d54:	00 73 0a 16 	lbi	$r7, [$r6 + #0xa16]
+   17d58:	49 ff f8 90 	jal	0x16e78
+   17d5c:	00 13 0a 16 	lbi	$r1, [$r6 + #0xa16]
+   17d60:	46 00 00 81 	sethi	$r0, #0x81
+   17d64:	10 90 0a 04 	sbi	$r9, [$r0 + #0xa04]
+   17d68:	10 70 0a 14 	sbi	$r7, [$r0 + #0xa14]
+   17d6c:	10 10 0a 24 	sbi	$r1, [$r0 + #0xa24]
+   17d70:	fc c2       	pop25 $r10, #16    ! {$r6~$r10, $fp, $gp, $lp}
+   17d72:	5a 60 ff 27 	beqc	$r6, #0xff, 0x17dc0
+   17d76:	b4 1f       	lwi450 $r0, [$sp]
+   17d78:	49 ff f8 80 	jal	0x16e78
+   17d7c:	46 70 00 80 	sethi	$r7, #0x80
+   17d80:	44 04 09 80 	movi	$r0, #0x40980
+   17d84:	88 c0       	add45 $r6, $r0
+   17d86:	95 b1       	slli333 $r6, $r6, #1
+   17d88:	02 03 85 0b 	lhi	$r0, [$r7 + #0xa16]
+   17d8c:	ae 30       	sbi333 $r0, [$r6 + #0]
+   17d8e:	02 03 85 0b 	lhi	$r0, [$r7 + #0xa16]
+   17d92:	ae 31       	sbi333 $r0, [$r6 + #1]
+   17d94:	f0 01       	lwi37.sp $r0, [ + #4]
+   17d96:	49 ff f8 71 	jal	0x16e78
+   17d9a:	02 03 85 0b 	lhi	$r0, [$r7 + #0xa16]
+   17d9e:	10 03 01 00 	sbi	$r0, [$r6 + #0x100]
+   17da2:	02 03 85 0b 	lhi	$r0, [$r7 + #0xa16]
+   17da6:	10 03 01 01 	sbi	$r0, [$r6 + #0x101]
+   17daa:	f0 02       	lwi37.sp $r0, [ + #8]
+   17dac:	49 ff f8 66 	jal	0x16e78
+   17db0:	02 03 85 0b 	lhi	$r0, [$r7 + #0xa16]
+   17db4:	10 03 02 00 	sbi	$r0, [$r6 + #0x200]
+   17db8:	02 03 85 0b 	lhi	$r0, [$r7 + #0xa16]
+   17dbc:	10 03 02 01 	sbi	$r0, [$r6 + #0x201]
+   17dc0:	fc c2       	pop25 $r10, #16    ! {$r6~$r10, $fp, $gp, $lp}

@@ -1,0 +1,138 @@
+HID report descriptors served by GET_DESCRIPTOR 0x4e00 (type 0x22, by wIndex). Address and length from the movi pairs in decomp/all/fn_04e00.dis; lengths match wDescriptorLength in configs 0x5f74 / 0x5ee4. Parsed with scripts/hidparse.py from ana/keyA.bin.
+
+=== interface 0 addr 0x5a5c length 0x148 (g8205f==1)
+Collection(0x1) page 0x59 id 0 size 0 count 0 usages 1
+  Collection(0x2) page 0x59 id 1 size 0 count 0 usages 2
+    Feature(0x3) page 0x59 id 1 size 16 count 1 usages 3
+    Feature(0x3) page 0x59 id 1 size 32 count 5 usages 4,5,6,7,8
+  end
+  Collection(0x2) page 0x59 id 2 size 32 count 5 usages 20
+    Feature(0x2) page 0x59 id 2 size 16 count 1 usages 21
+  end
+  Collection(0x2) page 0x59 id 3 size 16 count 1 usages 22
+    Feature(0x2) page 0x59 id 3 size 16 count 1 usages 21
+    Feature(0x2) page 0x59 id 3 size 32 count 5 usages 23,24,25,27,26
+    Feature(0x2) page 0x59 id 3 size 8 count 6 usages 28,29,2a,2b,2c,2d
+  end
+  Collection(0x2) page 0x59 id 4 size 8 count 6 usages 50
+    Feature(0x2) page 0x59 id 4 size 8 count 2 usages 3,55
+    Feature(0x2) page 0x59 id 4 size 16 count 8 usages 21
+    Feature(0x2) page 0x59 id 4 size 8 count 32 usages 51,52,53,54,51,52,53,54,51,52,53,54,51,52,53,54,51,52,53,54,51,52,53,54,51,52,53,54,51,52,53,54
+  end
+  Collection(0x2) page 0x59 id 5 size 8 count 32 usages 60
+    Feature(0x2) page 0x59 id 5 size 8 count 1 usages 55
+    Feature(0x2) page 0x59 id 5 size 16 count 2 usages 61,62
+    Feature(0x2) page 0x59 id 5 size 8 count 4 usages 51,52,53,54
+  end
+  Collection(0x2) page 0x59 id 6 size 8 count 4 usages 70
+    Feature(0x2) page 0x59 id 6 size 8 count 1 usages 71
+  end
+end
+parsed 328 of 328 bytes, final depth 0
+
+=== interface 0 addr 0x19cf8 length 0x148 (g8205f!=1)
+Collection(0x1) page 0xff59 id 0 size 0 count 0 usages 1
+  Collection(0x2) page 0xff59 id 1 size 0 count 0 usages 2
+    Feature(0x3) page 0xff59 id 1 size 16 count 1 usages 3
+    Feature(0x3) page 0xff59 id 1 size 32 count 5 usages 4,5,6,7,8
+  end
+  Collection(0x2) page 0xff59 id 2 size 32 count 5 usages 20
+    Feature(0x2) page 0xff59 id 2 size 16 count 1 usages 21
+  end
+  Collection(0x2) page 0xff59 id 3 size 16 count 1 usages 22
+    Feature(0x2) page 0xff59 id 3 size 16 count 1 usages 21
+    Feature(0x2) page 0xff59 id 3 size 32 count 5 usages 23,24,25,27,26
+    Feature(0x2) page 0xff59 id 3 size 8 count 6 usages 28,29,2a,2b,2c,2d
+  end
+  Collection(0x2) page 0xff59 id 4 size 8 count 6 usages 50
+    Feature(0x2) page 0xff59 id 4 size 8 count 2 usages 3,55
+    Feature(0x2) page 0xff59 id 4 size 16 count 8 usages 21
+    Feature(0x2) page 0xff59 id 4 size 8 count 32 usages 51,52,53,54,51,52,53,54,51,52,53,54,51,52,53,54,51,52,53,54,51,52,53,54,51,52,53,54,51,52,53,54
+  end
+  Collection(0x2) page 0xff59 id 5 size 8 count 32 usages 60
+    Feature(0x2) page 0xff59 id 5 size 8 count 1 usages 55
+    Feature(0x2) page 0xff59 id 5 size 16 count 2 usages 61,62
+    Feature(0x2) page 0xff59 id 5 size 8 count 4 usages 51,52,53,54
+  end
+  Collection(0x2) page 0xff59 id 6 size 8 count 4 usages 70
+    Feature(0x2) page 0xff59 id 6 size 8 count 1 usages 71
+  end
+end
+parsed 328 of 328 bytes, final depth 0
+
+=== interface 1 addr 0x5da4 length 0x30 (-)
+Collection(0x1) page 0x1 id 0 size 0 count 0 usages 2
+  Collection(0x0) page 0x1 id 10 size 0 count 0 usages 1
+    Input(0x2) page 0x9 id 10 size 1 count 8 usages min1,max3
+    Input(0x6) page 0x1 id 10 size 8 count 3 usages 30,31,38
+  end
+end
+parsed 48 of 48 bytes, final depth 0
+
+=== interface 2 addr 0x5bf4 length 0xbe (-)
+Collection(0x1) page 0xff31 id 0 size 0 count 0 usages 76
+  Input(0x0) page 0xff31 id 90 size 8 count 5 usages min0,maxff
+  Feature(0x0) page 0xff31 id 90 size 8 count 63 usages min0,maxff
+end
+Collection(0x1) page 0xc id 90 size 8 count 63 usages 1
+  Input(0x0) page 0xc id 2 size 16 count 2 usages min0,max23c
+end
+Collection(0x1) page 0xff89 id 2 size 16 count 2 usages 10
+  Feature(0x0) page 0xff89 id 165 size 8 count 32 usages 1
+end
+Collection(0x1) page 0xff31 id 165 size 8 count 32 usages 79
+  Input(0x0) page 0xff31 id 93 size 8 count 31 usages min0,maxff
+  Output(0x0) page 0xff31 id 93 size 8 count 63 usages min0,maxff
+  Feature(0x0) page 0xff31 id 93 size 8 count 63 usages min0,maxff
+end
+Collection(0x1) page 0xff31 id 93 size 8 count 63 usages 80
+  Input(0x0) page 0xff31 id 94 size 8 count 5 usages min0,maxff
+  Feature(0x0) page 0xff31 id 94 size 8 count 63 usages min0,maxff
+end
+parsed 190 of 190 bytes, final depth 0
+
+=== interface 3 addr 0x5dd4 length 0x41 (-)
+Collection(0x1) page 0x1 id 0 size 0 count 0 usages 6
+  Input(0x2) page 0x7 id 1 size 1 count 8 usages mine0,maxe7
+  Input(0x3) page 0x7 id 1 size 8 count 1 usages 
+  Input(0x0) page 0x7 id 1 size 8 count 6 usages min0,maxff
+  Input(0x2) page 0x7 id 1 size 1 count 192 usages min0,maxef
+end
+parsed 65 of 65 bytes, final depth 0
+
+=== interface 4 addr 0x5ba4 length 0x4d (-)
+Collection(0x1) page 0xff82 id 0 size 0 count 0 usages cf
+  Feature(0x2) page 0xff82 id 193 size 8 count 60 usages 62
+  Input(0x2) page 0xff82 id 193 size 8 count 16 usages 66
+  Output(0x2) page 0xff82 id 193 size 8 count 60 usages 61
+  Input(0x2) page 0xff82 id 194 size 8 count 16 usages 8a
+  Output(0x2) page 0xff82 id 194 size 8 count 16 usages 8e
+end
+parsed 77 of 77 bytes, final depth 0
+
+=== interface 5 addr 0x5cb4 length 0xf0 (sets_g8201b=1)
+Collection(0x1) page 0x1 id 0 size 0 count 0 usages 5
+  Collection(0x0) page 0x1 id 11 size 0 count 0 usages 
+    Input(0x2) page 0x1 id 11 size 16 count 2 usages 30,31
+  end
+  Collection(0x0) page 0x1 id 11 size 16 count 2 usages 
+    Input(0x2) page 0x1 id 11 size 16 count 2 usages 33,34
+  end
+  Input(0x2) page 0x1 id 11 size 10 count 1 usages 32
+  Input(0x3) page 0x1 id 11 size 6 count 1 usages 
+  Input(0x2) page 0x1 id 11 size 10 count 1 usages 35
+  Input(0x3) page 0x1 id 11 size 6 count 1 usages 
+  Input(0x2) page 0x9 id 11 size 1 count 14 usages min1,maxe
+  Input(0x1) page 0x9 id 11 size 2 count 1 usages 
+  Input(0x2) page 0x1 id 11 size 4 count 1 usages 39
+  Input(0x1) page 0x1 id 11 size 4 count 1 usages 
+  Collection(0x2) page 0xf id 13 size 4 count 1 usages 21
+    Output(0x2) page 0xf id 13 size 4 count 1 usages 97
+    Output(0x3) page 0xf id 13 size 4 count 1 usages 
+    Output(0x2) page 0xf id 13 size 8 count 4 usages 70
+    Output(0x2) page 0xf id 13 size 8 count 1 usages 50
+    Output(0x2) page 0xf id 13 size 8 count 1 usages a7
+    Output(0x2) page 0xf id 13 size 8 count 1 usages 7c
+  end
+end
+parsed 240 of 240 bytes, final depth 0

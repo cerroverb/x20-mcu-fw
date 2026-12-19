@@ -1,0 +1,54 @@
+   1e604:	fc 42       	push25 $r10, #16    ! {$r6~$r10, $fp, $gp, $lp}
+   1e606:	96 48       	zeb33 $r1, $r1
+   1e608:	46 60 0f 02 	sethi	$r6, #0xf02
+   1e60c:	83 86       	mov55 $fp, $r6
+   1e60e:	81 06       	mov55 $r8, $r6
+   1e610:	f0 82       	swi37.sp $r0, [ + #8]
+   1e612:	f2 81       	swi37.sp $r2, [ + #4]
+   1e614:	f1 83       	swi37.sp $r1, [ + #0xc]
+   1e616:	58 63 0f 52 	ori	$r6, $r6, #0xf52
+   1e61a:	50 a3 7f f0 	addi	$r10, $r6, #-16
+   1e61e:	50 93 7f ef 	addi	$r9, $r6, #-17
+   1e622:	f1 01       	lwi37.sp $r1, [ + #4]
+   1e624:	84 02       	movi55 $r0, #2
+   1e626:	49 ff ff 51 	jal	0x1e4c8
+   1e62a:	c0 31       	beqz38 $r0, 0x1e68c
+   1e62c:	fa 01       	movpi45 $r0, #0x11
+   1e62e:	ae 30       	sbi333 $r0, [$r6 + #0]
+   1e630:	49 ff fe c8 	jal	0x1e3c0
+   1e634:	d5 05       	j8 0x1e63e
+   1e636:	f0 01       	lwi37.sp $r0, [ + #4]
+   1e638:	49 ff fe ed 	jal	0x1e412
+   1e63c:	c8 28       	bnez38 $r0, 0x1e68c
+   1e63e:	a6 30       	lbi333 $r0, [$r6 + #0]
+   1e640:	96 04       	xlsb33 $r0, $r0
+   1e642:	c0 fa       	beqz38 $r0, 0x1e636
+   1e644:	d5 05       	j8 0x1e64e
+   1e646:	f0 01       	lwi37.sp $r0, [ + #4]
+   1e648:	49 ff fe e5 	jal	0x1e412
+   1e64c:	c8 20       	bnez38 $r0, 0x1e68c
+   1e64e:	00 0e 0f 40 	lbi	$r0, [$fp + #0xf40]
+   1e652:	96 0e       	bmski33 $r0, #1
+   1e654:	c8 f9       	bnez38 $r0, 0x1e646
+   1e656:	fa 01       	movpi45 $r0, #0x11
+   1e658:	ae 30       	sbi333 $r0, [$r6 + #0]
+   1e65a:	00 05 00 00 	lbi	$r0, [$r10 + #0]
+   1e65e:	84 02       	movi55 $r0, #2
+   1e660:	49 ff fe a5 	jal	0x1e3aa
+   1e664:	c0 14       	beqz38 $r0, 0x1e68c
+   1e666:	00 74 80 00 	lbi	$r7, [$r9 + #0]
+   1e66a:	96 3c       	xlsb33 $r0, $r7
+   1e66c:	c0 05       	beqz38 $r0, 0x1e676
+   1e66e:	84 01       	movi55 $r0, #1
+   1e670:	10 04 0f 64 	sbi	$r0, [$r8 + #0xf64]
+   1e674:	d5 d7       	j8 0x1e622
+   1e676:	54 73 80 06 	andi	$r7, $r7, #6
+   1e67a:	cf d4       	bnez38 $r7, 0x1e622
+   1e67c:	f0 02       	lwi37.sp $r0, [ + #8]
+   1e67e:	f1 03       	lwi37.sp $r1, [ + #0xc]
+   1e680:	80 47       	mov55 $r2, $r7
+   1e682:	49 ff fe 74 	jal	0x1e36a
+   1e686:	40 03 80 06 	slt	$r0, $r7, $r0
+   1e68a:	d5 02       	j8 0x1e68e
+   1e68c:	84 00       	movi55 $r0, #0
+   1e68e:	fc c2       	pop25 $r10, #16    ! {$r6~$r10, $fp, $gp, $lp}

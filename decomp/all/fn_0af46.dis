@@ -1,0 +1,41 @@
+    af46:	fc 20       	push25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+    af48:	46 60 00 81 	sethi	$r6, #0x81
+    af4c:	fa e0       	movpi45 $r7, #0x10
+    af4e:	84 20       	movi55 $r1, #0
+    af50:	80 47       	mov55 $r2, $r7
+    af52:	50 03 0a 00 	addi	$r0, $r6, #0xa00
+    af56:	49 ff c6 19 	jal	0x3b88
+    af5a:	84 20       	movi55 $r1, #0
+    af5c:	80 47       	mov55 $r2, $r7
+    af5e:	50 03 0a 10 	addi	$r0, $r6, #0xa10
+    af62:	49 ff c6 13 	jal	0x3b88
+    af66:	84 20       	movi55 $r1, #0
+    af68:	80 47       	mov55 $r2, $r7
+    af6a:	50 03 0a 20 	addi	$r0, $r6, #0xa20
+    af6e:	49 ff c6 0d 	jal	0x3b88
+    af72:	84 20       	movi55 $r1, #0
+    af74:	80 47       	mov55 $r2, $r7
+    af76:	50 03 0b 00 	addi	$r0, $r6, #0xb00
+    af7a:	49 ff c6 07 	jal	0x3b88
+    af7e:	84 20       	movi55 $r1, #0
+    af80:	80 47       	mov55 $r2, $r7
+    af82:	50 03 0c 00 	addi	$r0, $r6, #0xc00
+    af86:	49 ff c6 01 	jal	0x3b88
+    af8a:	46 30 00 80 	sethi	$r3, #0x80
+    af8e:	00 13 00 26 	lbi	$r1, [$r6 + #0x26]
+    af92:	00 01 81 07 	lbi	$r0, [$r3 + #0x107]
+    af96:	44 20 00 64 	movi	$r2, #0x64
+    af9a:	fe 44       	mul33 $r1, $r0
+    af9c:	40 10 88 36 	divsr	$r1, $r1, $r1, $r2
+    afa0:	10 13 0a 26 	sbi	$r1, [$r6 + #0xa26]
+    afa4:	00 11 81 07 	lbi	$r1, [$r3 + #0x107]
+    afa8:	00 03 00 16 	lbi	$r0, [$r6 + #0x16]
+    afac:	fe 44       	mul33 $r1, $r0
+    afae:	40 10 88 36 	divsr	$r1, $r1, $r1, $r2
+    afb2:	10 13 0a 16 	sbi	$r1, [$r6 + #0xa16]
+    afb6:	00 11 81 07 	lbi	$r1, [$r3 + #0x107]
+    afba:	a6 36       	lbi333 $r0, [$r6 + #6]
+    afbc:	fe 0c       	mul33 $r0, $r1
+    afbe:	40 00 08 16 	divsr	$r0, $r0, $r0, $r2
+    afc2:	10 03 0a 06 	sbi	$r0, [$r6 + #0xa06]
+    afc6:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}

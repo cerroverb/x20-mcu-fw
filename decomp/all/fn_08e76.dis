@@ -1,0 +1,20 @@
+    8e76:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    8e78:	46 70 00 82 	sethi	$r7, #0x82
+    8e7c:	00 93 80 43 	lbi	$r9, [$r7 + #0x43]
+    8e80:	4e 93 00 1d 	bnez	$r9, 0x8eba
+    8e84:	46 60 0f 01 	sethi	$r6, #0xf01
+    8e88:	00 03 06 07 	lbi	$r0, [$r6 + #0x607]
+    8e8c:	58 00 00 02 	ori	$r0, $r0, #2
+    8e90:	10 03 06 07 	sbi	$r0, [$r6 + #0x607]
+    8e94:	84 01       	movi55 $r0, #1
+    8e96:	49 00 0a a3 	jal	0xa3dc
+    8e9a:	49 00 65 a9 	jal	0x159ec
+    8e9e:	10 93 06 26 	sbi	$r9, [$r6 + #0x626]
+    8ea2:	10 93 06 4a 	sbi	$r9, [$r6 + #0x64a]
+    8ea6:	49 00 7c e1 	jal	0x18868
+    8eaa:	49 00 2c 12 	jal	0xe6ce
+    8eae:	84 02       	movi55 $r0, #2
+    8eb0:	10 03 80 c0 	sbi	$r0, [$r7 + #0xc0]
+    8eb4:	84 01       	movi55 $r0, #1
+    8eb6:	10 03 80 43 	sbi	$r0, [$r7 + #0x43]
+    8eba:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}

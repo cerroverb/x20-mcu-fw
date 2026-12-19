@@ -1,0 +1,11 @@
+    a3ae:	46 10 0f 02 	sethi	$r1, #0xf02
+    a3b2:	8c 2b       	addi45 $r1, #0xb
+    a3b4:	84 60       	movi55 $r3, #0
+    a3b6:	c0 08       	beqz38 $r0, 0xa3c6
+    a3b8:	44 20 00 46 	movi	$r2, #0x46
+    a3bc:	8e 41       	subi45 $r2, #1
+    a3be:	ae c8       	sbi333 $r3, [$r1 + #0]
+    a3c0:	ca fe       	bnez38 $r2, 0xa3bc
+    a3c2:	8e 01       	subi45 $r0, #1
+    a3c4:	d5 f9       	j8 0xa3b6
+    a3c6:	dd 9e       	ret5 $lp

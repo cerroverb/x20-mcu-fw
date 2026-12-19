@@ -1,0 +1,30 @@
+    548c:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    548e:	80 c2       	mov55 $r6, $r2
+    5490:	5a 38 02 1e 	bnec	$r3, #2, 0x54cc
+    5494:	46 00 00 82 	sethi	$r0, #0x82
+    5498:	00 00 00 68 	lbi	$r0, [$r0 + #0x68]
+    549c:	c8 14       	bnez38 $r0, 0x54c4
+    549e:	44 00 00 a0 	movi	$r0, #0xa0
+    54a2:	49 00 05 c7 	jal	0x6030
+    54a6:	a6 30       	lbi333 $r0, [$r6 + #0]
+    54a8:	49 00 05 c4 	jal	0x6030
+    54ac:	a6 31       	lbi333 $r0, [$r6 + #1]
+    54ae:	49 00 05 c1 	jal	0x6030
+    54b2:	a6 32       	lbi333 $r0, [$r6 + #2]
+    54b4:	49 00 05 be 	jal	0x6030
+    54b8:	a6 33       	lbi333 $r0, [$r6 + #3]
+    54ba:	49 00 05 bb 	jal	0x6030
+    54be:	a6 34       	lbi333 $r0, [$r6 + #4]
+    54c0:	49 00 05 b8 	jal	0x6030
+    54c4:	80 06       	mov55 $r0, $r6
+    54c6:	49 00 34 8e 	jal	0xbde2
+    54ca:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    54cc:	5a 38 04 0d 	bnec	$r3, #4, 0x54e6
+    54d0:	5a 08 c1 06 	bnec	$r0, #0xc1, 0x54dc
+    54d4:	9c 11       	addi333 $r0, $r2, #1
+    54d6:	49 00 3e 2b 	jal	0xd12c
+    54da:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    54dc:	5a 08 c2 05 	bnec	$r0, #0xc2, 0x54e6
+    54e0:	9c 11       	addi333 $r0, $r2, #1
+    54e2:	49 00 3e b2 	jal	0xd246
+    54e6:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,52 @@
+    4f98:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    4f9a:	84 20       	movi55 $r1, #0
+    4f9c:	12 1f 80 02 	shi	$r1, [$sp + #4]
+    4fa0:	a4 42       	lhi333 $r1, [$r0 + #4]
+    4fa2:	a6 00       	lbi333 $r0, [$r0 + #0]
+    4fa4:	96 27       	fexti33 $r0, #4
+    4fa6:	5a 00 01 27 	beqc	$r0, #1, 0x4ff4
+    4faa:	c0 04       	beqz38 $r0, 0x4fb2
+    4fac:	5a 00 02 0c 	beqc	$r0, #2, 0x4fc4
+    4fb0:	d5 2f       	j8 0x500e
+    4fb2:	3c 0c 01 2e 	lwi.gp	$r0, [ + #0x4b8]
+    4fb6:	00 00 00 15 	lbi	$r0, [$r0 + #0x15]
+    4fba:	c0 02       	beqz38 $r0, 0x4fbe
+    4fbc:	84 02       	movi55 $r0, #2
+    4fbe:	58 00 00 01 	ori	$r0, $r0, #1
+    4fc2:	d5 1a       	j8 0x4ff6
+    4fc4:	c9 05       	bnez38 $r1, 0x4fce
+    4fc6:	3c 0c 01 2e 	lwi.gp	$r0, [ + #0x4b8]
+    4fca:	a6 02       	lbi333 $r0, [$r0 + #2]
+    4fcc:	d5 15       	j8 0x4ff6
+    4fce:	54 00 80 7f 	andi	$r0, $r1, #0x7f
+    4fd2:	e6 08       	slti45 $r0, #8
+    4fd4:	e8 20       	beqzs8 0x5014
+    4fd6:	5a 00 07 22 	beqc	$r0, #7, 0x501a
+    4fda:	46 20 03 c0 	sethi	$r2, #0x3c0
+    4fde:	50 21 0b d0 	addi	$r2, $r2, #0xbd0
+    4fe2:	88 40       	add45 $r2, $r0
+    4fe4:	94 92       	slli333 $r2, $r2, #2
+    4fe6:	a6 90       	lbi333 $r2, [$r2 + #0]
+    4fe8:	c2 1c       	beqz38 $r2, 0x5020
+    4fea:	92 27       	srli45 $r1, #7
+    4fec:	96 48       	zeb33 $r1, $r1
+    4fee:	49 ff fd 97 	jal	0x4b1c
+    4ff2:	d5 02       	j8 0x4ff6
+    4ff4:	84 00       	movi55 $r0, #0
+    4ff6:	10 0f 80 04 	sbi	$r0, [$sp + #4]
+    4ffa:	84 00       	movi55 $r0, #0
+    4ffc:	10 0f 80 05 	sbi	$r0, [$sp + #5]
+    5000:	84 22       	movi55 $r1, #2
+    5002:	b0 01       	addri36.sp $r0, #4
+    5004:	84 41       	movi55 $r2, #1
+    5006:	49 ff fe bb 	jal	0x4d7c
+    500a:	84 00       	movi55 $r0, #0
+    500c:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    500e:	44 01 00 8a 	movi	$r0, #0x1008a
+    5012:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    5014:	44 01 00 87 	movi	$r0, #0x10087
+    5018:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    501a:	44 01 00 88 	movi	$r0, #0x10088
+    501e:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    5020:	44 01 00 89 	movi	$r0, #0x10089
+    5024:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

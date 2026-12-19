@@ -1,0 +1,5 @@
+    a2c0:	fa 32       	movpi45 $r1, #0x22
+    a2c2:	fe 0c       	mul33 $r0, $r1
+    a2c4:	46 10 00 80 	sethi	$r1, #0x80
+    a2c8:	14 00 80 5f 	swi	$r0, [$r1 + #0x17c]
+    a2cc:	dd 9e       	ret5 $lp

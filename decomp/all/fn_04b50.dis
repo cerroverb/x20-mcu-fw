@@ -1,0 +1,21 @@
+    4b50:	46 00 0f 02 	sethi	$r0, #0xf02
+    4b54:	84 21       	movi55 $r1, #1
+    4b56:	10 10 0f 40 	sbi	$r1, [$r0 + #0xf40]
+    4b5a:	46 10 00 80 	sethi	$r1, #0x80
+    4b5e:	fa 71       	movpi45 $r3, #0x21
+    4b60:	84 40       	movi55 $r2, #0
+    4b62:	84 83       	movi55 $r4, #3
+    4b64:	10 30 0f 44 	sbi	$r3, [$r0 + #0xf44]
+    4b68:	10 20 83 c2 	sbi	$r2, [$r1 + #0x3c2]
+    4b6c:	10 30 0f 48 	sbi	$r3, [$r0 + #0xf48]
+    4b70:	10 20 83 c3 	sbi	$r2, [$r1 + #0x3c3]
+    4b74:	10 30 0f 4c 	sbi	$r3, [$r0 + #0xf4c]
+    4b78:	10 20 83 c4 	sbi	$r2, [$r1 + #0x3c4]
+    4b7c:	10 40 0f 68 	sbi	$r4, [$r0 + #0xf68]
+    4b80:	10 30 0f 6c 	sbi	$r3, [$r0 + #0xf6c]
+    4b84:	10 20 83 c6 	sbi	$r2, [$r1 + #0x3c6]
+    4b88:	10 30 0f a8 	sbi	$r3, [$r0 + #0xfa8]
+    4b8c:	10 20 83 cb 	sbi	$r2, [$r1 + #0x3cb]
+    4b90:	10 30 0f ac 	sbi	$r3, [$r0 + #0xfac]
+    4b94:	10 20 83 cc 	sbi	$r2, [$r1 + #0x3cc]
+    4b98:	dd 9e       	ret5 $lp

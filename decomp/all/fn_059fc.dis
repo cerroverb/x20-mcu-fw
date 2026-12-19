@@ -1,0 +1,13 @@
+    59fc:	46 00 00 80 	sethi	$r0, #0x80
+    5a00:	00 10 00 d6 	lbi	$r1, [$r0 + #0xd6]
+    5a04:	e6 25       	slti45 $r1, #5
+    5a06:	e8 26       	beqzs8 0x5a52
+    5a08:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    5a0a:	80 c0       	mov55 $r6, $r0
+    5a0c:	44 f0 5a 1c 	movi	$r15, #0x5a1c
+    5a10:	38 17 84 00 	lb	$r1, [$r15 + ($r1 << #0)]
+    5a14:	40 f0 bc 00 	add	$r15, $r1, $r15
+    5a18:	4a 00 3c 00 	jr	$r15
+    5a52:	84 20       	movi55 $r1, #0
+    5a54:	10 10 00 d6 	sbi	$r1, [$r0 + #0xd6]
+    5a58:	dd 9e       	ret5 $lp

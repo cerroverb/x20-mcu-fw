@@ -1,0 +1,31 @@
+   18796:	fc 41       	push25 $r10, #8    ! {$r6~$r10, $fp, $gp, $lp}
+   18798:	84 e3       	movi55 $r7, #3
+   1879a:	80 c0       	mov55 $r6, $r0
+   1879c:	81 03       	mov55 $r8, $r3
+   1879e:	81 44       	mov55 $r10, $r4
+   187a0:	81 25       	mov55 $r9, $r5
+   187a2:	f2 81       	swi37.sp $r2, [ + #4]
+   187a4:	83 81       	mov55 $fp, $r1
+   187a6:	49 ff ff a6 	jal	0x186f2
+   187aa:	40 03 1c 02 	and	$r0, $r6, $r7
+   187ae:	84 20       	movi55 $r1, #0
+   187b0:	84 d0       	movi55 $r6, #-16
+   187b2:	49 ff ee cb 	jal	0x16548
+   187b6:	40 0e 18 02 	and	$r0, $fp, $r6
+   187ba:	84 20       	movi55 $r1, #0
+   187bc:	49 ff ee c6 	jal	0x16548
+   187c0:	f2 01       	lwi37.sp $r2, [ + #4]
+   187c2:	84 20       	movi55 $r1, #0
+   187c4:	40 01 1c 02 	and	$r0, $r2, $r7
+   187c8:	49 ff ee c0 	jal	0x16548
+   187cc:	40 04 18 02 	and	$r0, $r8, $r6
+   187d0:	84 20       	movi55 $r1, #0
+   187d2:	49 ff ee bb 	jal	0x16548
+   187d6:	40 05 1c 02 	and	$r0, $r10, $r7
+   187da:	84 27       	movi55 $r1, #7
+   187dc:	49 ff ee b6 	jal	0x16548
+   187e0:	44 10 00 ff 	movi	$r1, #0xff
+   187e4:	40 04 98 02 	and	$r0, $r9, $r6
+   187e8:	49 ff ee b0 	jal	0x16548
+   187ec:	49 ff ff 8f 	jal	0x1870a
+   187f0:	fc c1       	pop25 $r10, #8    ! {$r6~$r10, $fp, $gp, $lp}

@@ -1,0 +1,7 @@
+    764a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    764c:	3c 10 02 83 	lhi.gp	$r1, [ + #0x506]
+    7650:	44 0f fb ff 	movi	$r0, #-1025
+    7654:	fe 0e       	and33 $r0, $r1
+    7656:	3c 08 02 83 	shi.gp	$r0, [ + #0x506]
+    765a:	49 00 44 04 	jal	0xfe62
+    765e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

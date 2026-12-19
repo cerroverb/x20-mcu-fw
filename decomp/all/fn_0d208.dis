@@ -1,0 +1,4 @@
+    d208:	2e 00 07 60 	lbi.gp	$r0, [ + #0x760]
+    d20c:	92 01       	srli45 $r0, #1
+    d20e:	96 06       	bmski33 $r0, #0
+    d210:	dd 9e       	ret5 $lp

@@ -1,0 +1,10 @@
+   15122:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   15124:	49 ff ff 9d 	jal	0x1505e
+   15128:	5a 08 01 05 	bnec	$r0, #1, 0x15132
+   1512c:	49 ff ff aa 	jal	0x15080
+   15130:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   15132:	46 00 00 80 	sethi	$r0, #0x80
+   15136:	00 00 01 0b 	lbi	$r0, [$r0 + #0x10b]
+   1513a:	5a 08 01 04 	bnec	$r0, #1, 0x15142
+   1513e:	49 ff ff c0 	jal	0x150be
+   15142:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

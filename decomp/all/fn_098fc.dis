@@ -1,0 +1,12 @@
+    98fc:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    98fe:	46 00 0f 01 	sethi	$r0, #0xf01
+    9902:	84 3f       	movi55 $r1, #-1
+    9904:	10 10 0d 04 	sbi	$r1, [$r0 + #0xd04]
+    9908:	49 ff ff 30 	jal	0x9768
+    990c:	49 ff e5 c3 	jal	0x6492
+    9910:	49 ff f2 f7 	jal	0x7efe
+    9914:	49 ff ff af 	jal	0x9872
+    9918:	49 ff ff 1b 	jal	0x974e
+    991c:	49 ff ff 6f 	jal	0x97fa
+    9920:	49 ff ff e5 	jal	0x98ea
+    9924:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,20 @@
+    bb02:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    bb04:	46 10 00 80 	sethi	$r1, #0x80
+    bb08:	84 41       	movi55 $r2, #1
+    bb0a:	00 30 83 d1 	lbi	$r3, [$r1 + #0x3d1]
+    bb0e:	10 20 83 d0 	sbi	$r2, [$r1 + #0x3d0]
+    bb12:	50 20 83 d6 	addi	$r2, $r1, #0x3d6
+    bb16:	38 01 88 08 	sb	$r0, [$r3 + ($r2 << #0)]
+    bb1a:	00 00 83 d1 	lbi	$r0, [$r1 + #0x3d1]
+    bb1e:	8c 01       	addi45 $r0, #1
+    bb20:	96 00       	zeb33 $r0, $r0
+    bb22:	e6 0a       	slti45 $r0, #0xa
+    bb24:	e9 02       	bnezs8 0xbb28
+    bb26:	84 00       	movi55 $r0, #0
+    bb28:	10 00 83 d1 	sbi	$r0, [$r1 + #0x3d1]
+    bb2c:	49 ff ff e0 	jal	0xbaec
+    bb30:	c0 06       	beqz38 $r0, 0xbb3c
+    bb32:	44 00 40 2c 	movi	$r0, #0x402c
+    bb36:	84 20       	movi55 $r1, #0
+    bb38:	49 ff c4 c6 	jal	0x44c4
+    bb3c:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,7 @@
+   1e9b4:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   1e9b6:	46 10 00 80 	sethi	$r1, #0x80
+   1e9ba:	58 10 85 44 	ori	$r1, $r1, #0x544
+   1e9be:	44 20 00 3f 	movi	$r2, #0x3f
+   1e9c2:	49 ff fe 89 	jal	0x1e6d4
+   1e9c6:	44 00 00 3f 	movi	$r0, #0x3f
+   1e9ca:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

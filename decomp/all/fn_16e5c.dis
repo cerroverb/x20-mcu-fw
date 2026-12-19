@@ -1,0 +1,4 @@
+   16e5c:	46 00 00 80 	sethi	$r0, #0x80
+   16e60:	00 10 0a e3 	lbi	$r1, [$r0 + #0xae3]
+   16e64:	10 10 0a e4 	sbi	$r1, [$r0 + #0xae4]
+   16e68:	dd 9e       	ret5 $lp

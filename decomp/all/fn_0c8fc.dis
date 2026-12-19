@@ -1,0 +1,14 @@
+    c8fc:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    c8fe:	84 00       	movi55 $r0, #0
+    c900:	fa 2a       	movpi45 $r1, #0x1a
+    c902:	49 00 49 5a 	jal	0x15bb6
+    c906:	46 00 0f 01 	sethi	$r0, #0xf01
+    c90a:	00 10 01 0a 	lbi	$r1, [$r0 + #0x10a]
+    c90e:	58 10 80 20 	ori	$r1, $r1, #0x20
+    c912:	10 10 01 0a 	sbi	$r1, [$r0 + #0x10a]
+    c916:	fa 30       	movpi45 $r1, #0x20
+    c918:	10 10 01 02 	sbi	$r1, [$r0 + #0x102]
+    c91c:	00 10 01 06 	lbi	$r1, [$r0 + #0x106]
+    c920:	58 10 80 20 	ori	$r1, $r1, #0x20
+    c924:	10 10 01 06 	sbi	$r1, [$r0 + #0x106]
+    c928:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

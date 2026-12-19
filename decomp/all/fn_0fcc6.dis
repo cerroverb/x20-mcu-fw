@@ -1,0 +1,12 @@
+    fcc6:	8e 01       	subi45 $r0, #1
+    fcc8:	e6 04       	slti45 $r0, #4
+    fcca:	4e f2 00 95 	beqz	$r15, 0xfdf4
+    fcce:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    fcd0:	46 60 00 82 	sethi	$r6, #0x82
+    fcd4:	50 93 05 00 	addi	$r9, $r6, #0x500
+    fcd8:	50 73 06 a2 	addi	$r7, $r6, #0x6a2
+    fcdc:	44 f0 fc ec 	movi	$r15, #0xfcec
+    fce0:	38 07 80 00 	lb	$r0, [$r15 + ($r0 << #0)]
+    fce4:	40 f0 3c 00 	add	$r15, $r0, $r15
+    fce8:	4a 00 3c 00 	jr	$r15
+    fdf4:	dd 9e       	ret5 $lp

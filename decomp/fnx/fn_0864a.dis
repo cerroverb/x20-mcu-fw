@@ -1,0 +1,48 @@
+    864a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    864c:	46 10 00 80 	sethi	$r1, #0x80
+    8650:	00 00 81 10 	lbi	$r0, [$r1 + #0x110]
+    8654:	5a 00 35 36 	beqc	$r0, #0x35, 0x86c0
+    8658:	5c f0 00 36 	slti	$r15, $r0, #0x36
+    865c:	e8 0f       	beqzs8 0x867a
+    865e:	5a 00 05 21 	beqc	$r0, #5, 0x86a0
+    8662:	e6 06       	slti45 $r0, #6
+    8664:	e8 06       	beqzs8 0x8670
+    8666:	5a 00 03 20 	beqc	$r0, #3, 0x86a6
+    866a:	5a 00 04 21 	beqc	$r0, #4, 0x86ac
+    866e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    8670:	5a 00 30 21 	beqc	$r0, #0x30, 0x86b2
+    8674:	5a 00 34 22 	beqc	$r0, #0x34, 0x86b8
+    8678:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    867a:	5a 00 45 29 	beqc	$r0, #0x45, 0x86cc
+    867e:	5c f0 00 46 	slti	$r15, $r0, #0x46
+    8682:	e8 06       	beqzs8 0x868e
+    8684:	5a 00 3c 2a 	beqc	$r0, #0x3c, 0x86d8
+    8688:	5a 00 40 1f 	beqc	$r0, #0x40, 0x86c6
+    868c:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    868e:	5a 00 54 15 	beqc	$r0, #0x54, 0x86b8
+    8692:	5a 00 c3 20 	beqc	$r0, #0xc3, 0x86d2
+    8696:	5a 08 50 23 	bnec	$r0, #0x50, 0x86dc
+    869a:	49 ff ff 9e 	jal	0x85d6
+    869e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86a0:	49 ff ff 5c 	jal	0x8558
+    86a4:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86a6:	49 ff ff 68 	jal	0x8576
+    86aa:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86ac:	49 ff ff 8b 	jal	0x85c2
+    86b0:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86b2:	49 ff ff a0 	jal	0x85f2
+    86b6:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86b8:	84 01       	movi55 $r0, #1
+    86ba:	10 00 81 11 	sbi	$r0, [$r1 + #0x111]
+    86be:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86c0:	49 ff ff b1 	jal	0x8622
+    86c4:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86c6:	49 ff ff b5 	jal	0x8630
+    86ca:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86cc:	49 ff ff b8 	jal	0x863c
+    86d0:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86d2:	49 ff ff 64 	jal	0x859a
+    86d6:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86d8:	49 ff ff 94 	jal	0x8600
+    86dc:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86de:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}

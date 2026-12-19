@@ -1,0 +1,8 @@
+   1440a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   1440c:	80 60       	mov55 $r3, $r0
+   1440e:	8c 62       	addi45 $r3, #2
+   14410:	00 11 ff fe 	lbi	$r1, [$r3 + #-2]
+   14414:	00 21 ff ff 	lbi	$r2, [$r3 + #-1]
+   14418:	84 01       	movi55 $r0, #1
+   1441a:	49 ff c3 c7 	jal	0xcba8
+   1441e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

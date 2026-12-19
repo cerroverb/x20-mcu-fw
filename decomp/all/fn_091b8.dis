@@ -1,0 +1,5 @@
+    91b8:	46 04 00 10 	sethi	$r0, #0x40010
+    91bc:	8c 02       	addi45 $r0, #2
+    91be:	64 03 00 03 	mtsr	$r0, $int_mask
+    91c2:	64 00 00 08 	dsb
+    91c6:	dd 9e       	ret5 $lp

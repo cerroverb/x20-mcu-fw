@@ -1,0 +1,106 @@
+   133c2:	c0 61       	beqz38 $r0, 0x13484
+   133c4:	5c f0 00 65 	slti	$r15, $r0, #0x65
+   133c8:	e8 07       	beqzs8 0x133d6
+   133ca:	5a 18 01 2f 	bnec	$r1, #1, 0x13428
+   133ce:	e6 0b       	slti45 $r0, #0xb
+   133d0:	e8 07       	beqzs8 0x133de
+   133d2:	48 00 00 81 	j	0x134d4
+   133d6:	5a 18 01 2e 	bnec	$r1, #1, 0x13432
+   133da:	44 00 00 64 	movi	$r0, #0x64
+   133de:	50 10 7f e1 	addi	$r1, $r0, #-31
+   133e2:	e6 2a       	slti45 $r1, #0xa
+   133e4:	e9 78       	bnezs8 0x134d4
+   133e6:	50 10 7f c3 	addi	$r1, $r0, #-61
+   133ea:	e6 2a       	slti45 $r1, #0xa
+   133ec:	e9 74       	bnezs8 0x134d4
+   133ee:	50 10 7f a5 	addi	$r1, $r0, #-91
+   133f2:	e6 2a       	slti45 $r1, #0xa
+   133f4:	e9 70       	bnezs8 0x134d4
+   133f6:	50 10 7f eb 	addi	$r1, $r0, #-21
+   133fa:	e6 2a       	slti45 $r1, #0xa
+   133fc:	e9 66       	bnezs8 0x134c8
+   133fe:	50 10 7f cd 	addi	$r1, $r0, #-51
+   13402:	e6 2a       	slti45 $r1, #0xa
+   13404:	e9 62       	bnezs8 0x134c8
+   13406:	50 10 7f af 	addi	$r1, $r0, #-81
+   1340a:	e6 2a       	slti45 $r1, #0xa
+   1340c:	e9 5e       	bnezs8 0x134c8
+   1340e:	50 10 7f f5 	addi	$r1, $r0, #-11
+   13412:	e6 2a       	slti45 $r1, #0xa
+   13414:	e9 4e       	bnezs8 0x134b0
+   13416:	50 10 7f d7 	addi	$r1, $r0, #-41
+   1341a:	e6 2a       	slti45 $r1, #0xa
+   1341c:	e9 4a       	bnezs8 0x134b0
+   1341e:	50 00 7f b9 	addi	$r0, $r0, #-71
+   13422:	e6 0a       	slti45 $r0, #0xa
+   13424:	e9 46       	bnezs8 0x134b0
+   13426:	d5 44       	j8 0x134ae
+   13428:	5a 18 02 33 	bnec	$r1, #2, 0x1348e
+   1342c:	e6 0b       	slti45 $r0, #0xb
+   1342e:	e8 06       	beqzs8 0x1343a
+   13430:	d5 55       	j8 0x134da
+   13432:	44 00 00 64 	movi	$r0, #0x64
+   13436:	5a 18 02 2c 	bnec	$r1, #2, 0x1348e
+   1343a:	50 10 7f e1 	addi	$r1, $r0, #-31
+   1343e:	e6 2a       	slti45 $r1, #0xa
+   13440:	e9 4d       	bnezs8 0x134da
+   13442:	50 10 7f c3 	addi	$r1, $r0, #-61
+   13446:	e6 2a       	slti45 $r1, #0xa
+   13448:	e9 49       	bnezs8 0x134da
+   1344a:	50 10 7f a5 	addi	$r1, $r0, #-91
+   1344e:	e6 2a       	slti45 $r1, #0xa
+   13450:	e9 45       	bnezs8 0x134da
+   13452:	50 10 7f eb 	addi	$r1, $r0, #-21
+   13456:	e6 2a       	slti45 $r1, #0xa
+   13458:	e9 2e       	bnezs8 0x134b4
+   1345a:	50 10 7f cd 	addi	$r1, $r0, #-51
+   1345e:	e6 2a       	slti45 $r1, #0xa
+   13460:	e9 2a       	bnezs8 0x134b4
+   13462:	50 10 7f af 	addi	$r1, $r0, #-81
+   13466:	e6 2a       	slti45 $r1, #0xa
+   13468:	e9 26       	bnezs8 0x134b4
+   1346a:	50 10 7f f5 	addi	$r1, $r0, #-11
+   1346e:	e6 2a       	slti45 $r1, #0xa
+   13470:	e9 25       	bnezs8 0x134ba
+   13472:	50 10 7f d7 	addi	$r1, $r0, #-41
+   13476:	e6 2a       	slti45 $r1, #0xa
+   13478:	e9 21       	bnezs8 0x134ba
+   1347a:	50 00 7f b9 	addi	$r0, $r0, #-71
+   1347e:	e6 0a       	slti45 $r0, #0xa
+   13480:	e9 1d       	bnezs8 0x134ba
+   13482:	d5 16       	j8 0x134ae
+   13484:	5a 10 01 28 	beqc	$r1, #1, 0x134d4
+   13488:	84 01       	movi55 $r0, #1
+   1348a:	5a 10 02 28 	beqc	$r1, #2, 0x134da
+   1348e:	9e 41       	subi333 $r1, $r0, #1
+   13490:	e6 34       	slti45 $r1, #0x14
+   13492:	e9 17       	bnezs8 0x134c0
+   13494:	50 10 7f eb 	addi	$r1, $r0, #-21
+   13498:	e6 34       	slti45 $r1, #0x14
+   1349a:	e9 15       	bnezs8 0x134c4
+   1349c:	50 10 7f d7 	addi	$r1, $r0, #-41
+   134a0:	e6 34       	slti45 $r1, #0x14
+   134a2:	e9 13       	bnezs8 0x134c8
+   134a4:	50 00 7f c3 	addi	$r0, $r0, #-61
+   134a8:	e6 14       	slti45 $r0, #0x14
+   134aa:	e8 08       	beqzs8 0x134ba
+   134ac:	d5 11       	j8 0x134ce
+   134ae:	dd 9e       	ret5 $lp
+   134b0:	fa 1d       	movpi45 $r0, #0x2d
+   134b2:	dd 9e       	ret5 $lp
+   134b4:	44 00 00 50 	movi	$r0, #0x50
+   134b8:	dd 9e       	ret5 $lp
+   134ba:	44 00 00 46 	movi	$r0, #0x46
+   134be:	dd 9e       	ret5 $lp
+   134c0:	fa 09       	movpi45 $r0, #0x19
+   134c2:	dd 9e       	ret5 $lp
+   134c4:	fa 18       	movpi45 $r0, #0x28
+   134c6:	dd 9e       	ret5 $lp
+   134c8:	44 00 00 32 	movi	$r0, #0x32
+   134cc:	dd 9e       	ret5 $lp
+   134ce:	44 00 00 3c 	movi	$r0, #0x3c
+   134d2:	dd 9e       	ret5 $lp
+   134d4:	44 00 00 37 	movi	$r0, #0x37
+   134d8:	dd 9e       	ret5 $lp
+   134da:	44 00 00 5a 	movi	$r0, #0x5a
+   134de:	dd 9e       	ret5 $lp

@@ -1,0 +1,106 @@
+    7b8a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    7b8c:	46 00 00 80 	sethi	$r0, #0x80
+    7b90:	80 20       	mov55 $r1, $r0
+    7b92:	00 20 03 ca 	lbi	$r2, [$r0 + #0x3ca]
+    7b96:	2e 00 06 de 	lbi.gp	$r0, [ + #0x6de]
+    7b9a:	c2 04       	beqz38 $r2, 0x7ba2
+    7b9c:	54 00 00 f7 	andi	$r0, $r0, #0xf7
+    7ba0:	d5 02       	j8 0x7ba4
+    7ba2:	96 37       	fexti33 $r0, #6
+    7ba4:	3e 00 06 de 	sbi.gp	$r0, [ + #0x6de]
+    7ba8:	20 00 83 c1 	lbsi	$r0, [$r1 + #0x3c1]
+    7bac:	46 60 00 80 	sethi	$r6, #0x80
+    7bb0:	4e 04 00 0f 	bgez	$r0, 0x7bce
+    7bb4:	44 00 00 f0 	movi	$r0, #0xf0
+    7bb8:	49 00 0d 37 	jal	0x9626
+    7bbc:	fa 17       	movpi45 $r0, #0x27
+    7bbe:	84 21       	movi55 $r1, #1
+    7bc0:	49 00 16 c9 	jal	0xa952
+    7bc4:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7bc8:	96 37       	fexti33 $r0, #6
+    7bca:	10 03 03 c1 	sbi	$r0, [$r6 + #0x3c1]
+    7bce:	46 60 00 80 	sethi	$r6, #0x80
+    7bd2:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7bd6:	96 36       	bmski33 $r0, #6
+    7bd8:	c0 0f       	beqz38 $r0, 0x7bf6
+    7bda:	44 00 00 f0 	movi	$r0, #0xf0
+    7bde:	49 00 0d 24 	jal	0x9626
+    7be2:	fa 01       	movpi45 $r0, #0x11
+    7be4:	84 21       	movi55 $r1, #1
+    7be6:	49 00 16 b6 	jal	0xa952
+    7bea:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7bee:	54 00 00 bf 	andi	$r0, $r0, #0xbf
+    7bf2:	10 03 03 c1 	sbi	$r0, [$r6 + #0x3c1]
+    7bf6:	46 60 00 80 	sethi	$r6, #0x80
+    7bfa:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7bfe:	96 2e       	bmski33 $r0, #5
+    7c00:	c0 10       	beqz38 $r0, 0x7c20
+    7c02:	44 00 00 f0 	movi	$r0, #0xf0
+    7c06:	49 00 0d 10 	jal	0x9626
+    7c0a:	44 00 00 59 	movi	$r0, #0x59
+    7c0e:	84 21       	movi55 $r1, #1
+    7c10:	49 00 13 f2 	jal	0xa3f4
+    7c14:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7c18:	54 00 00 df 	andi	$r0, $r0, #0xdf
+    7c1c:	10 03 03 c1 	sbi	$r0, [$r6 + #0x3c1]
+    7c20:	46 60 00 80 	sethi	$r6, #0x80
+    7c24:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7c28:	96 26       	bmski33 $r0, #4
+    7c2a:	c0 0f       	beqz38 $r0, 0x7c48
+    7c2c:	44 00 00 f0 	movi	$r0, #0xf0
+    7c30:	49 00 0c fb 	jal	0x9626
+    7c34:	fa 04       	movpi45 $r0, #0x14
+    7c36:	84 21       	movi55 $r1, #1
+    7c38:	49 00 16 8d 	jal	0xa952
+    7c3c:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7c40:	54 00 00 ef 	andi	$r0, $r0, #0xef
+    7c44:	10 03 03 c1 	sbi	$r0, [$r6 + #0x3c1]
+    7c48:	46 60 00 80 	sethi	$r6, #0x80
+    7c4c:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7c50:	96 1e       	bmski33 $r0, #3
+    7c52:	c0 0f       	beqz38 $r0, 0x7c70
+    7c54:	44 00 00 f0 	movi	$r0, #0xf0
+    7c58:	49 00 0c e7 	jal	0x9626
+    7c5c:	fa 0f       	movpi45 $r0, #0x1f
+    7c5e:	84 21       	movi55 $r1, #1
+    7c60:	49 00 16 79 	jal	0xa952
+    7c64:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7c68:	54 00 00 f7 	andi	$r0, $r0, #0xf7
+    7c6c:	10 03 03 c1 	sbi	$r0, [$r6 + #0x3c1]
+    7c70:	46 60 00 80 	sethi	$r6, #0x80
+    7c74:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7c78:	96 16       	bmski33 $r0, #2
+    7c7a:	c0 0f       	beqz38 $r0, 0x7c98
+    7c7c:	44 00 00 f0 	movi	$r0, #0xf0
+    7c80:	49 00 0c d3 	jal	0x9626
+    7c84:	fa 01       	movpi45 $r0, #0x11
+    7c86:	84 21       	movi55 $r1, #1
+    7c88:	49 00 13 b6 	jal	0xa3f4
+    7c8c:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7c90:	54 00 00 fb 	andi	$r0, $r0, #0xfb
+    7c94:	10 03 03 c1 	sbi	$r0, [$r6 + #0x3c1]
+    7c98:	46 60 00 80 	sethi	$r6, #0x80
+    7c9c:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7ca0:	96 0e       	bmski33 $r0, #1
+    7ca2:	c0 0f       	beqz38 $r0, 0x7cc0
+    7ca4:	44 00 00 f0 	movi	$r0, #0xf0
+    7ca8:	49 00 0c bf 	jal	0x9626
+    7cac:	fa 02       	movpi45 $r0, #0x12
+    7cae:	84 21       	movi55 $r1, #1
+    7cb0:	49 00 13 a2 	jal	0xa3f4
+    7cb4:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7cb8:	54 00 00 fd 	andi	$r0, $r0, #0xfd
+    7cbc:	10 03 03 c1 	sbi	$r0, [$r6 + #0x3c1]
+    7cc0:	46 60 00 80 	sethi	$r6, #0x80
+    7cc4:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7cc8:	96 06       	bmski33 $r0, #0
+    7cca:	c0 0f       	beqz38 $r0, 0x7ce8
+    7ccc:	44 00 00 f0 	movi	$r0, #0xf0
+    7cd0:	49 00 0c ab 	jal	0x9626
+    7cd4:	fa 04       	movpi45 $r0, #0x14
+    7cd6:	84 21       	movi55 $r1, #1
+    7cd8:	49 00 13 8e 	jal	0xa3f4
+    7cdc:	00 03 03 c1 	lbi	$r0, [$r6 + #0x3c1]
+    7ce0:	54 00 00 fe 	andi	$r0, $r0, #0xfe
+    7ce4:	10 03 03 c1 	sbi	$r0, [$r6 + #0x3c1]
+    7ce8:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

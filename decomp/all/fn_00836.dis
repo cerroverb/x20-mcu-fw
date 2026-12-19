@@ -1,0 +1,70 @@
+     836:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+     838:	85 40       	movi55 $r10, #0
+     83a:	3e a0 00 08 	sbi.gp	$r10, [ + #8]
+     83e:	49 00 02 5b 	jal	0xcf4
+     842:	46 10 0f 01 	sethi	$r1, #0xf01
+     846:	3e a0 00 05 	sbi.gp	$r10, [ + #5]
+     84a:	50 70 8c 0b 	addi	$r7, $r1, #0xc0b
+     84e:	50 40 8c 09 	addi	$r4, $r1, #0xc09
+     852:	50 50 80 3c 	addi	$r5, $r1, #0x3c
+     856:	80 4a       	mov55 $r2, $r10
+     858:	85 3d       	movi55 $r9, #-3
+     85a:	50 10 80 3f 	addi	$r1, $r1, #0x3f
+     85e:	85 5e       	movi55 $r10, #-2
+     860:	2e 07 ff f8 	lbi.gp	$r0, [ + #-8]
+     864:	8c 01       	addi45 $r0, #1
+     866:	96 00       	zeb33 $r0, $r0
+     868:	3e 07 ff f8 	sbi.gp	$r0, [ + #-8]
+     86c:	a6 38       	lbi333 $r0, [$r7 + #0]
+     86e:	96 00       	zeb33 $r0, $r0
+     870:	3e 00 00 04 	sbi.gp	$r0, [ + #4]
+     874:	ae 38       	sbi333 $r0, [$r7 + #0]
+     876:	2e 00 00 04 	lbi.gp	$r0, [ + #4]
+     87a:	54 30 00 02 	andi	$r3, $r0, #2
+     87e:	c3 1e       	beqz38 $r3, 0x8ba
+     880:	96 1e       	bmski33 $r0, #3
+     882:	c0 0c       	beqz38 $r0, 0x89a
+     884:	5a 68 0b 06 	bnec	$r6, #0xb, 0x890
+     888:	3c 0c 00 00 	lwi.gp	$r0, [ + #0]
+     88c:	a6 00       	lbi333 $r0, [$r0 + #0]
+     88e:	d5 03       	j8 0x894
+     890:	a6 08       	lbi333 $r0, [$r1 + #0]
+     892:	96 00       	zeb33 $r0, $r0
+     894:	ae 20       	sbi333 $r0, [$r4 + #0]
+     896:	ae 20       	sbi333 $r0, [$r4 + #0]
+     898:	d5 11       	j8 0x8ba
+     89a:	a6 20       	lbi333 $r0, [$r4 + #0]
+     89c:	2e 30 00 05 	lbi.gp	$r3, [ + #5]
+     8a0:	a6 20       	lbi333 $r0, [$r4 + #0]
+     8a2:	96 00       	zeb33 $r0, $r0
+     8a4:	cb 16       	bnez38 $r3, 0x8d0
+     8a6:	5a 08 0b 2a 	bnec	$r0, #0xb, 0x8fa
+     8aa:	3c 3f ff ff 	swi.gp	$r3, [ + #-4]
+     8ae:	80 c0       	mov55 $r6, $r0
+     8b0:	2e 00 00 05 	lbi.gp	$r0, [ + #5]
+     8b4:	8c 01       	addi45 $r0, #1
+     8b6:	3e 00 00 05 	sbi.gp	$r0, [ + #5]
+     8ba:	2e 00 00 04 	lbi.gp	$r0, [ + #4]
+     8be:	96 2e       	bmski33 $r0, #5
+     8c0:	c0 d0       	beqz38 $r0, 0x860
+     8c2:	84 1f       	movi55 $r0, #-1
+     8c4:	3e 20 00 05 	sbi.gp	$r2, [ + #5]
+     8c8:	10 a2 80 00 	sbi	$r10, [$r5 + #0]
+     8cc:	ae 08       	sbi333 $r0, [$r1 + #0]
+     8ce:	d5 c9       	j8 0x860
+     8d0:	5a 68 0b 18 	bnec	$r6, #0xb, 0x900
+     8d4:	5a 38 01 05 	bnec	$r3, #1, 0x8de
+     8d8:	3e 07 ff fe 	sbi.gp	$r0, [ + #-2]
+     8dc:	d5 ea       	j8 0x8b0
+     8de:	5a 38 02 05 	bnec	$r3, #2, 0x8e8
+     8e2:	3e 07 ff fd 	sbi.gp	$r0, [ + #-3]
+     8e6:	d5 e5       	j8 0x8b0
+     8e8:	5a 38 03 e4 	bnec	$r3, #3, 0x8b0
+     8ec:	3e 07 ff fc 	sbi.gp	$r0, [ + #-4]
+     8f0:	3c 0d ff ff 	lwi.gp	$r0, [ + #-4]
+     8f4:	3c 0e 00 00 	swi.gp	$r0, [ + #0]
+     8f8:	d5 dc       	j8 0x8b0
+     8fa:	10 92 80 00 	sbi	$r9, [$r5 + #0]
+     8fe:	80 c0       	mov55 $r6, $r0
+     900:	ae 08       	sbi333 $r0, [$r1 + #0]
+     902:	d5 d7       	j8 0x8b0

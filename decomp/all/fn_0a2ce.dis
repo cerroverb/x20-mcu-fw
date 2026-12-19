@@ -1,0 +1,4 @@
+    a2ce:	46 00 00 80 	sethi	$r0, #0x80
+    a2d2:	84 20       	movi55 $r1, #0
+    a2d4:	14 10 00 5f 	swi	$r1, [$r0 + #0x17c]
+    a2d8:	dd 9e       	ret5 $lp

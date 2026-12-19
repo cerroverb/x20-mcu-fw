@@ -1,0 +1,21 @@
+     d92:	46 20 0f 01 	sethi	$r2, #0xf01
+     d96:	44 3f ff 87 	movi	$r3, #-121
+     d9a:	10 31 00 42 	sbi	$r3, [$r2 + #0x42]
+     d9e:	96 c0       	zeb33 $r3, $r0
+     da0:	10 31 00 40 	sbi	$r3, [$r2 + #0x40]
+     da4:	40 30 20 09 	srli	$r3, $r0, #8
+     da8:	96 d8       	zeb33 $r3, $r3
+     daa:	10 31 00 41 	sbi	$r3, [$r2 + #0x41]
+     dae:	40 30 40 09 	srli	$r3, $r0, #0x10
+     db2:	96 d7       	fexti33 $r3, #2
+     db4:	10 31 00 42 	sbi	$r3, [$r2 + #0x42]
+     db8:	4c 10 00 0e 	beq	$r1, $r0, 0xdd4
+     dbc:	96 08       	zeb33 $r0, $r1
+     dbe:	10 01 00 40 	sbi	$r0, [$r2 + #0x40]
+     dc2:	40 00 a0 09 	srli	$r0, $r1, #8
+     dc6:	92 30       	srli45 $r1, #0x10
+     dc8:	96 00       	zeb33 $r0, $r0
+     dca:	96 57       	fexti33 $r1, #2
+     dcc:	10 01 00 41 	sbi	$r0, [$r2 + #0x41]
+     dd0:	10 11 00 42 	sbi	$r1, [$r2 + #0x42]
+     dd4:	dd 9e       	ret5 $lp

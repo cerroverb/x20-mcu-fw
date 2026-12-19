@@ -1,0 +1,11 @@
+    3da8:	46 00 00 80 	sethi	$r0, #0x80
+    3dac:	00 00 0a 15 	lbi	$r0, [$r0 + #0xa15]
+    3db0:	5a 00 aa 09 	beqc	$r0, #0xaa, 0x3dc2
+    3db4:	5a 00 ff 09 	beqc	$r0, #0xff, 0x3dc6
+    3db8:	50 00 7f 80 	addi	$r0, $r0, #-128
+    3dbc:	5c 00 00 01 	slti	$r0, $r0, #1
+    3dc0:	dd 9e       	ret5 $lp
+    3dc2:	84 02       	movi55 $r0, #2
+    3dc4:	dd 9e       	ret5 $lp
+    3dc6:	84 03       	movi55 $r0, #3
+    3dc8:	dd 9e       	ret5 $lp

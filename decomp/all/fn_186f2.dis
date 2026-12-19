@@ -1,0 +1,8 @@
+   186f2:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   186f4:	44 10 00 7f 	movi	$r1, #0x7f
+   186f8:	84 00       	movi55 $r0, #0
+   186fa:	49 ff ef 27 	jal	0x16548
+   186fe:	44 10 00 ff 	movi	$r1, #0xff
+   18702:	84 00       	movi55 $r0, #0
+   18704:	49 ff ef 22 	jal	0x16548
+   18708:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

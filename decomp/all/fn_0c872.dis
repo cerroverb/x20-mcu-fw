@@ -1,0 +1,16 @@
+    c872:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    c874:	46 60 0f 02 	sethi	$r6, #0xf02
+    c878:	84 02       	movi55 $r0, #2
+    c87a:	10 03 0f e0 	sbi	$r0, [$r6 + #0xfe0]
+    c87e:	84 01       	movi55 $r0, #1
+    c880:	49 ff ed 97 	jal	0xa3ae
+    c884:	00 13 0f e4 	lbi	$r1, [$r6 + #0xfe4]
+    c888:	44 0f ff ef 	movi	$r0, #-17
+    c88c:	fe 46       	and33 $r1, $r0
+    c88e:	10 13 0f e4 	sbi	$r1, [$r6 + #0xfe4]
+    c892:	00 13 0f e8 	lbi	$r1, [$r6 + #0xfe8]
+    c896:	fe 0e       	and33 $r0, $r1
+    c898:	10 03 0f e8 	sbi	$r0, [$r6 + #0xfe8]
+    c89c:	84 00       	movi55 $r0, #0
+    c89e:	10 03 0f e0 	sbi	$r0, [$r6 + #0xfe0]
+    c8a2:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

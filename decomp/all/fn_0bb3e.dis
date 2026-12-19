@@ -1,0 +1,10 @@
+    bb3e:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    bb40:	c9 03       	bnez38 $r1, 0xbb46
+    bb42:	96 37       	fexti33 $r0, #6
+    bb44:	d5 07       	j8 0xbb52
+    bb46:	5a 18 01 05 	bnec	$r1, #1, 0xbb50
+    bb4a:	58 00 00 80 	ori	$r0, $r0, #0x80
+    bb4e:	d5 02       	j8 0xbb52
+    bb50:	84 00       	movi55 $r0, #0
+    bb52:	49 ff ff d8 	jal	0xbb02
+    bb56:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

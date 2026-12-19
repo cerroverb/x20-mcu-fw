@@ -1,0 +1,54 @@
+    ba50:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    ba52:	46 30 00 80 	sethi	$r3, #0x80
+    ba56:	50 11 83 e6 	addi	$r1, $r3, #0x3e6
+    ba5a:	00 21 83 e2 	lbi	$r2, [$r3 + #0x3e2]
+    ba5e:	38 11 04 00 	lb	$r1, [$r2 + ($r1 << #0)]
+    ba62:	8c 41       	addi45 $r2, #1
+    ba64:	96 90       	zeb33 $r2, $r2
+    ba66:	e6 4a       	slti45 $r2, #0xa
+    ba68:	e9 02       	bnezs8 0xba6c
+    ba6a:	84 40       	movi55 $r2, #0
+    ba6c:	5c f0 80 b9 	slti	$r15, $r1, #0xb9
+    ba70:	10 21 83 e2 	sbi	$r2, [$r3 + #0x3e2]
+    ba74:	e8 09       	beqzs8 0xba86
+    ba76:	5c f0 80 b3 	slti	$r15, $r1, #0xb3
+    ba7a:	e8 23       	beqzs8 0xbac0
+    ba7c:	5a 10 01 16 	beqc	$r1, #1, 0xbaa8
+    ba80:	5a 10 02 20 	beqc	$r1, #2, 0xbac0
+    ba84:	d5 28       	j8 0xbad4
+    ba86:	5a 18 b9 27 	bnec	$r1, #0xb9, 0xbad4
+    ba8a:	44 10 00 5d 	movi	$r1, #0x5d
+    ba8e:	ae 40       	sbi333 $r1, [$r0 + #0]
+    ba90:	44 1f ff bf 	movi	$r1, #-65
+    ba94:	ae 41       	sbi333 $r1, [$r0 + #1]
+    ba96:	84 21       	movi55 $r1, #1
+    ba98:	ae 42       	sbi333 $r1, [$r0 + #2]
+    ba9a:	46 10 00 80 	sethi	$r1, #0x80
+    ba9e:	00 10 81 48 	lbi	$r1, [$r1 + #0x148]
+    baa2:	ae 43       	sbi333 $r1, [$r0 + #3]
+    baa4:	84 20       	movi55 $r1, #0
+    baa6:	d5 16       	j8 0xbad2
+    baa8:	3e 10 06 dc 	sbi.gp	$r1, [ + #0x6dc]
+    baac:	44 10 00 5d 	movi	$r1, #0x5d
+    bab0:	18 10 00 01 	sbi.bi	$r1, [$r0], #1
+    bab4:	fa 4f       	movpi45 $r2, #0x1f
+    bab6:	3e 18 06 dc 	addi.gp	$r1, #0x6dc
+    baba:	49 ff c0 5d 	jal	0x3b74
+    babe:	d5 0b       	j8 0xbad4
+    bac0:	2e 20 06 a4 	lbi.gp	$r2, [ + #0x6a4]
+    bac4:	ae 42       	sbi333 $r1, [$r0 + #2]
+    bac6:	ae 80       	sbi333 $r2, [$r0 + #0]
+    bac8:	84 20       	movi55 $r1, #0
+    baca:	44 2f ff ec 	movi	$r2, #-20
+    bace:	ae 81       	sbi333 $r2, [$r0 + #1]
+    bad0:	ae 43       	sbi333 $r1, [$r0 + #3]
+    bad2:	ae 44       	sbi333 $r1, [$r0 + #4]
+    bad4:	46 00 00 80 	sethi	$r0, #0x80
+    bad8:	00 50 03 e1 	lbi	$r5, [$r0 + #0x3e1]
+    badc:	00 10 03 e2 	lbi	$r1, [$r0 + #0x3e2]
+    bae0:	d9 04       	bnes38 $r1, 0xbae8
+    bae2:	84 20       	movi55 $r1, #0
+    bae4:	10 10 03 e0 	sbi	$r1, [$r0 + #0x3e0]
+    bae8:	fa 10       	movpi45 $r0, #0x20
+    baea:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    baec:	46 00   	sethi	$r0, #0x82

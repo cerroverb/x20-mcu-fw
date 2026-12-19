@@ -1,0 +1,18 @@
+    53a6:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    53a8:	46 00 0f 01 	sethi	$r0, #0xf01
+    53ac:	84 48       	movi55 $r2, #8
+    53ae:	00 10 0b 14 	lbi	$r1, [$r0 + #0xb14]
+    53b2:	54 10 80 fb 	andi	$r1, $r1, #0xfb
+    53b6:	10 10 0b 14 	sbi	$r1, [$r0 + #0xb14]
+    53ba:	84 24       	movi55 $r1, #4
+    53bc:	10 10 0b 15 	sbi	$r1, [$r0 + #0xb15]
+    53c0:	00 10 0b 14 	lbi	$r1, [$r0 + #0xb14]
+    53c4:	fe 57       	or33 $r1, $r2
+    53c6:	10 10 0b 14 	sbi	$r1, [$r0 + #0xb14]
+    53ca:	10 20 0b 15 	sbi	$r2, [$r0 + #0xb15]
+    53ce:	3e 08 06 c4 	addi.gp	$r0, #0x6c4
+    53d2:	3c 0e 01 2e 	swi.gp	$r0, [ + #0x4b8]
+    53d6:	84 00       	movi55 $r0, #0
+    53d8:	49 ff fe ec 	jal	0x51b0
+    53dc:	49 ff ff 39 	jal	0x524e
+    53e0:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

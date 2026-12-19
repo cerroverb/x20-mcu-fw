@@ -1,0 +1,14 @@
+    7eaa:	46 10 00 80 	sethi	$r1, #0x80
+    7eae:	00 00 80 bd 	lbi	$r0, [$r1 + #0xbd]
+    7eb2:	92 06       	srli45 $r0, #6
+    7eb4:	96 06       	bmski33 $r0, #0
+    7eb6:	c0 08       	beqz38 $r0, 0x7ec6
+    7eb8:	00 00 81 49 	lbi	$r0, [$r1 + #0x149]
+    7ebc:	e6 14       	slti45 $r0, #0x14
+    7ebe:	e9 03       	bnezs8 0x7ec4
+    7ec0:	fa 04       	movpi45 $r0, #0x14
+    7ec2:	d5 02       	j8 0x7ec6
+    7ec4:	8c 01       	addi45 $r0, #1
+    7ec6:	10 00 81 49 	sbi	$r0, [$r1 + #0x149]
+    7eca:	dd 9e       	ret5 $lp
+    7ecc:	46 00   	sethi	$r0, #0x81

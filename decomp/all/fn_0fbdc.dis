@@ -1,0 +1,9 @@
+    fbdc:	fc 03       	push25 $r6, #24    ! {$r6, $fp, $gp, $lp}
+    fbde:	f0 81       	swi37.sp $r0, [ + #4]
+    fbe0:	b0 02       	addri36.sp $r0, #8
+    fbe2:	49 ff dc 7d 	jal	0xb4dc
+    fbe6:	f0 01       	lwi37.sp $r0, [ + #4]
+    fbe8:	b0 42       	addri36.sp $r1, #8
+    fbea:	fa 4a       	movpi45 $r2, #0x1a
+    fbec:	49 ff 9f c4 	jal	0x3b74
+    fbf0:	fc 83       	pop25 $r6, #24    ! {$r6, $fp, $gp, $lp}

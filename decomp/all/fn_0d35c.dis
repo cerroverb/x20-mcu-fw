@@ -1,0 +1,14 @@
+    d35c:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    d35e:	84 20       	movi55 $r1, #0
+    d360:	fa 40       	movpi45 $r2, #0x10
+    d362:	80 c0       	mov55 $r6, $r0
+    d364:	49 ff dd e6 	jal	0x8f30
+    d368:	3e 08 07 60 	addi.gp	$r0, #0x760
+    d36c:	a6 41       	lbi333 $r1, [$r0 + #1]
+    d36e:	ae 73       	sbi333 $r1, [$r6 + #3]
+    d370:	a6 43       	lbi333 $r1, [$r0 + #3]
+    d372:	a6 02       	lbi333 $r0, [$r0 + #2]
+    d374:	10 13 00 0c 	sbi	$r1, [$r6 + #0xc]
+    d378:	10 03 00 08 	sbi	$r0, [$r6 + #8]
+    d37c:	fa 00       	movpi45 $r0, #0x10
+    d37e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

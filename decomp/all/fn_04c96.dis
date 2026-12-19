@@ -1,0 +1,7 @@
+    4c96:	3c 1c 01 2e 	lwi.gp	$r1, [ + #0x4b8]
+    4c9a:	84 03       	movi55 $r0, #3
+    4c9c:	ae 09       	sbi333 $r0, [$r1 + #1]
+    4c9e:	46 10 0f 02 	sethi	$r1, #0xf02
+    4ca2:	10 00 8f 40 	sbi	$r0, [$r1 + #0xf40]
+    4ca6:	84 01       	movi55 $r0, #1
+    4ca8:	dd 9e       	ret5 $lp

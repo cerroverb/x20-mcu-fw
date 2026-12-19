@@ -1,0 +1,27 @@
+   1f2b2:	fc 20       	push25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+   1f2b4:	46 30 0f 01 	sethi	$r3, #0xf01
+   1f2b8:	58 31 80 3e 	ori	$r3, $r3, #0x3e
+   1f2bc:	44 40 00 40 	movi	$r4, #0x40
+   1f2c0:	af 18       	sbi333 $r4, [$r3 + #0]
+   1f2c2:	46 60 0f 01 	sethi	$r6, #0xf01
+   1f2c6:	80 a6       	mov55 $r5, $r6
+   1f2c8:	96 91       	zeh33 $r2, $r2
+   1f2ca:	58 63 00 3d 	ori	$r6, $r6, #0x3d
+   1f2ce:	9f 32       	subi333 $r4, $r6, #2
+   1f2d0:	9c f2       	addi333 $r3, $r6, #2
+   1f2d2:	d5 12       	j8 0x1f2f6
+   1f2d4:	40 70 40 09 	srli	$r7, $r0, #0x10
+   1f2d8:	97 f8       	zeb33 $r7, $r7
+   1f2da:	af f0       	sbi333 $r7, [$r6 + #0]
+   1f2dc:	40 70 20 09 	srli	$r7, $r0, #8
+   1f2e0:	97 f8       	zeb33 $r7, $r7
+   1f2e2:	10 72 80 3c 	sbi	$r7, [$r5 + #0x3c]
+   1f2e6:	97 c0       	zeb33 $r7, $r0
+   1f2e8:	af e0       	sbi333 $r7, [$r4 + #0]
+   1f2ea:	9e 91       	subi333 $r2, $r2, #1
+   1f2ec:	a7 d8       	lbi333 $r7, [$r3 + #0]
+   1f2ee:	9c 01       	addi333 $r0, $r0, #1
+   1f2f0:	18 70 80 01 	sbi.bi	$r7, [$r1], #1
+   1f2f4:	96 91       	zeh33 $r2, $r2
+   1f2f6:	ca ef       	bnez38 $r2, 0x1f2d4
+   1f2f8:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}

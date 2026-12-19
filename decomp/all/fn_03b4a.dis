@@ -1,0 +1,4 @@
+    3b4a:	46 00 00 80 	sethi	$r0, #0x80
+    3b4e:	84 21       	movi55 $r1, #1
+    3b50:	10 10 00 0d 	sbi	$r1, [$r0 + #0xd]
+    3b54:	dd 9e       	ret5 $lp

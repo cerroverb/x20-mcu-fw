@@ -1,0 +1,12 @@
+   17a5e:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+   17a60:	46 50 00 80 	sethi	$r5, #0x80
+   17a64:	b6 1f       	swi450 $r0, [$sp]
+   17a66:	f1 81       	swi37.sp $r1, [ + #4]
+   17a68:	00 32 8a 8f 	lbi	$r3, [$r5 + #0xa8f]
+   17a6c:	00 42 8a 8e 	lbi	$r4, [$r5 + #0xa8e]
+   17a70:	84 02       	movi55 $r0, #2
+   17a72:	b4 3f       	lwi450 $r1, [$sp]
+   17a74:	f2 01       	lwi37.sp $r2, [ + #4]
+   17a76:	00 52 8a 8d 	lbi	$r5, [$r5 + #0xa8d]
+   17a7a:	49 ff ff 3e 	jal	0x178f6
+   17a7e:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

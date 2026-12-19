@@ -1,0 +1,132 @@
+0x01000 movi@11f48
+0x01388 movi@13848
+0x01b4c movi@00dd6
+0x02000 movi@11f48
+0x02010 movi@03e92 movi@0aca0
+0x03300 movi@02d00
+0x03fff movi@045e8
+0x04000 movi@07670 movi@11f48 movi@18278
+0x04002 movi@07660
+0x04004 movi@077ce movi@07cf2
+0x04005 movi@07812 movi@07cf2
+0x04006 movi@07746 movi@07cf2
+0x04007 movi@0778a movi@07cf2
+0x04008 movi@076f6
+0x04009 movi@07736
+0x0400a movi@076c0
+0x0400b movi@0798e
+0x0400c movi@0799e
+0x0400d movi@079ae
+0x0400e movi@079be
+0x0400f movi@07928
+0x04010 movi@0796e
+0x04011 movi@0797e
+0x04012 movi@07908
+0x04013 movi@078f8
+0x04015 movi@07938
+0x04016 movi@079ce
+0x04017 movi@07a04
+0x04019 movi@07a14
+0x0401a movi@07a24
+0x0401b movi@07a64
+0x0401c movi@07a54
+0x0401d movi@07e56
+0x0401e movi@0753a
+0x0401f movi@07612
+0x04020 movi@07582
+0x04021 movi@075ee
+0x04022 movi@0755e
+0x04023 movi@075ca
+0x04024 movi@075a6
+0x04025 movi@07a74
+0x04026 movi@07a98
+0x04028 movi@07abc
+0x04029 movi@07adc
+0x0402a movi@07afc
+0x0402b movi@07b20
+0x0402c movi@0bb02 movi@0bb58 movi@0fe62
+0x04098 movi@16f9a
+0x040a0 movi@16f9a
+0x040a8 movi@16f9a
+0x040d0 movi@17bf4
+0x0463c movi@045e8
+0x0511c movi@050fe
+0x055f4 movi@055d8
+0x05a1c movi@059fc
+0x05a5c movi@04e00
+0x05ba4 movi@04e00
+0x05bf4 movi@04e00
+0x05cb4 movi@04e00
+0x05da4 movi@04e00
+0x05dd4 movi@04e00
+0x05e18 movi@05182
+0x05e64 movi@04e00
+0x05e98 movi@04e00
+0x05eb4 movi@04e00
+0x05ee0 movi@04e00
+0x05ee4 movi@04e00
+0x05ef6 movi@04e00
+0x05f0f movi@04e00
+0x05f74 movi@04e00
+0x05f86 movi@04e00
+0x05f9f movi@04e00
+0x0601c movi@04e00
+0x06cac movi@06c90
+0x07ffc movi@107aa
+0x07fff movi@107aa
+0x08000 movi@11f48
+0x080f0 movi@0afe2
+0x080f4 movi@080d0
+0x0add4 movi@0ad1a
+0x0b070 movi@0b01c
+0x0b77c movi@0b73e
+0x0c000 movi@00c00 movi@1e000
+0x0c4c0 movi@0bde2
+0x0c550 movi@0bde2
+0x0ea60 movi@03894 movi@1e14c
+0x0ee48 movi@0f26a
+0x0fcec movi@0fcc6
+0x0febc movi@0fe80
+0x0ff0f movi@12e1e
+0x0ffff movi@04500 movi@045e8 movi@1de38
+0x1003c movi@0fe80
+0x10086 movi@050fe movi@05182 movi@055d8
+0x10087 movi@04f98 movi@05026 movi@0508c
+0x10088 movi@04f98 movi@05026 movi@0508c
+0x10089 movi@04f98 movi@05026 movi@0508c
+0x1008a movi@04f98
+0x1008d movi@05026 movi@0508c
+0x1008e movi@0508c
+0x10091 movi@04e00
+0x10092 movi@04e00
+0x10093 movi@04e00
+0x1009e movi@055d8
+0x100a3 movi@04d7c
+0x100a4 movi@04d7c
+0x100a5 movi@05538
+0x100a6 movi@05538
+0x100a7 movi@05538
+0x100bc movi@10080
+0x1023c movi@10080
+0x10f24 movi@10ef4
+0x11060 movi@10ef4
+0x11224 movi@10ef4
+0x112c0 movi@1128c
+0x11400 movi@1128c
+0x115c8 movi@1128c
+0x116f0 movi@116be
+0x1182c movi@116be
+0x119f0 movi@116be
+0x11a84 movi@11a54
+0x11bbc movi@11a54
+0x11d7c movi@11a54
+0x130bc movi@1305c
+0x13880 movi@06ea8
+0x14458 movi@1443c
+0x144c4 movi@1443c
+0x14908 movi@1464a
+0x14974 movi@1495e
+0x14c10 movi@14bd8
+0x16dd4 movi@16d6c
+0x181dc movi@1819e
+0x186a0 movi@0f15e

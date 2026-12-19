@@ -1,0 +1,28 @@
+CALLOTHER dsb
+CALL call 0x685e | r0=532480 steps=2724986 div=8 mul=2
+CALL call 0x123f0 1 0x83d00 | r0=532548 steps=114 div=5 mul=6
+CALL call 0x123f0 2 0x83d00 | r0=532556 steps=114 div=5 mul=6
+CALL call 0x7054 | r0=1 steps=2768 div=66 mul=32
+CALL call 0x7054 | r0=1 steps=2890 div=73 mul=33
+CALL call 0x7054 | r0=1 steps=3091 div=77 mul=33
+CALL call 0x7054 | r0=1 steps=3281 div=77 mul=33
+CALL call 0x7054 | r0=1 steps=2855 div=79 mul=33
+CALL call 0x7054 | r0=1 steps=3032 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=3139 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=2957 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=2789 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=3317 div=82 mul=34
+CALL call 0x7054 | r0=1 steps=3143 div=82 mul=34
+CALL call 0x7054 | r0=1 steps=2913 div=82 mul=34
+CALL call 0x7054 | r0=1 steps=2819 div=82 mul=34
+CALL call 0x7054 | r0=1 steps=2992 div=82 mul=34
+CALL call 0x7054 | r0=1 steps=3113 div=82 mul=34
+CALL call 0x7054 | r0=1 steps=3334 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=2994 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=3024 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=3290 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=2929 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=2926 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=3269 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=2986 div=81 mul=33
+CALL call 0x7054 | r0=1 steps=3026 div=81 mul=33

@@ -1,0 +1,12 @@
+    a3f4:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    a3f6:	f0 81       	swi37.sp $r0, [ + #4]
+    a3f8:	80 c1       	mov55 $r6, $r1
+    a3fa:	49 ff fa 62 	jal	0x98be
+    a3fe:	c0 03       	beqz38 $r0, 0xa404
+    a400:	5a 60 02 0b 	beqc	$r6, #2, 0xa416
+    a404:	5a 68 01 06 	bnec	$r6, #1, 0xa410
+    a408:	44 00 00 f0 	movi	$r0, #0xf0
+    a40c:	49 ff f9 0d 	jal	0x9626
+    a410:	f0 01       	lwi37.sp $r0, [ + #4]
+    a412:	49 ff f9 0a 	jal	0x9626
+    a416:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

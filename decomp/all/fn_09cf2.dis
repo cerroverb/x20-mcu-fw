@@ -1,0 +1,72 @@
+    9cf2:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    9cf4:	fa 5c       	movpi45 $r2, #0x2c
+    9cf6:	44 11 99 e0 	movi	$r1, #0x199e0
+    9cfa:	42 10 08 73 	maddr32	$r1, $r0, $r2
+    9cfe:	b4 21       	lwi450 $r1, [$r1]
+    9d00:	95 85       	slli333 $r6, $r0, #5
+    9d02:	44 71 99 80 	movi	$r7, #0x19980
+    9d06:	a6 88       	lbi333 $r2, [$r1 + #0]
+    9d08:	40 a3 98 00 	add	$r10, $r7, $r6
+    9d0c:	58 21 00 02 	ori	$r2, $r2, #2
+    9d10:	ae 88       	sbi333 $r2, [$r1 + #0]
+    9d12:	a6 88       	lbi333 $r2, [$r1 + #0]
+    9d14:	81 20       	mov55 $r9, $r0
+    9d16:	54 21 00 fd 	andi	$r2, $r2, #0xfd
+    9d1a:	ae 88       	sbi333 $r2, [$r1 + #0]
+    9d1c:	b4 2a       	lwi450 $r1, [$r10]
+    9d1e:	84 5e       	movi55 $r2, #-2
+    9d20:	ae 88       	sbi333 $r2, [$r1 + #0]
+    9d22:	49 ff ff db 	jal	0x9cd8
+    9d26:	44 10 00 40 	movi	$r1, #0x40
+    9d2a:	5a 08 01 07 	bnec	$r0, #1, 0x9d38
+    9d2e:	46 00 0f 01 	sethi	$r0, #0xf01
+    9d32:	10 10 06 27 	sbi	$r1, [$r0 + #0x627]
+    9d36:	d5 04       	j8 0x9d3e
+    9d38:	04 05 00 03 	lwi	$r0, [$r10 + #0xc]
+    9d3c:	ae 40       	sbi333 $r1, [$r0 + #0]
+    9d3e:	40 a3 98 00 	add	$r10, $r7, $r6
+    9d42:	44 10 00 40 	movi	$r1, #0x40
+    9d46:	04 05 00 04 	lwi	$r0, [$r10 + #0x10]
+    9d4a:	50 85 00 10 	addi	$r8, $r10, #0x10
+    9d4e:	ae 40       	sbi333 $r1, [$r0 + #0]
+    9d50:	80 09       	mov55 $r0, $r9
+    9d52:	49 ff ff c3 	jal	0x9cd8
+    9d56:	5a 08 01 11 	bnec	$r0, #1, 0x9d78
+    9d5a:	46 00 0f 01 	sethi	$r0, #0xf01
+    9d5e:	00 10 06 03 	lbi	$r1, [$r0 + #0x603]
+    9d62:	58 10 80 80 	ori	$r1, $r1, #0x80
+    9d66:	10 10 06 03 	sbi	$r1, [$r0 + #0x603]
+    9d6a:	00 10 06 06 	lbi	$r1, [$r0 + #0x606]
+    9d6e:	58 10 80 80 	ori	$r1, $r1, #0x80
+    9d72:	10 10 06 06 	sbi	$r1, [$r0 + #0x606]
+    9d76:	d5 08       	j8 0x9d86
+    9d78:	04 14 00 01 	lwi	$r1, [$r8 + #4]
+    9d7c:	00 05 00 18 	lbi	$r0, [$r10 + #0x18]
+    9d80:	a6 88       	lbi333 $r2, [$r1 + #0]
+    9d82:	fe 17       	or33 $r0, $r2
+    9d84:	ae 08       	sbi333 $r0, [$r1 + #0]
+    9d86:	80 09       	mov55 $r0, $r9
+    9d88:	49 ff ff a8 	jal	0x9cd8
+    9d8c:	84 20       	movi55 $r1, #0
+    9d8e:	5a 08 01 07 	bnec	$r0, #1, 0x9d9c
+    9d92:	46 00 0f 01 	sethi	$r0, #0xf01
+    9d96:	10 10 06 27 	sbi	$r1, [$r0 + #0x627]
+    9d9a:	d5 04       	j8 0x9da2
+    9d9c:	98 3e       	add333 $r0, $r7, $r6
+    9d9e:	a0 03       	lwi333 $r0, [$r0 + #0xc]
+    9da0:	ae 40       	sbi333 $r1, [$r0 + #0]
+    9da2:	88 c7       	add45 $r6, $r7
+    9da4:	84 20       	movi55 $r1, #0
+    9da6:	a0 34       	lwi333 $r0, [$r6 + #0x10]
+    9da8:	84 43       	movi55 $r2, #3
+    9daa:	ae 40       	sbi333 $r1, [$r0 + #0]
+    9dac:	a0 31       	lwi333 $r0, [$r6 + #4]
+    9dae:	84 22       	movi55 $r1, #2
+    9db0:	ae 40       	sbi333 $r1, [$r0 + #0]
+    9db2:	a0 72       	lwi333 $r1, [$r6 + #8]
+    9db4:	ae 88       	sbi333 $r2, [$r1 + #0]
+    9db6:	84 47       	movi55 $r2, #7
+    9db8:	ae 88       	sbi333 $r2, [$r1 + #0]
+    9dba:	fa 21       	movpi45 $r1, #0x11
+    9dbc:	ae 40       	sbi333 $r1, [$r0 + #0]
+    9dbe:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}

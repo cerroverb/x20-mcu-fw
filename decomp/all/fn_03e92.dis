@@ -1,0 +1,48 @@
+    3e92:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    3e94:	80 c0       	mov55 $r6, $r0
+    3e96:	2e 00 06 a9 	lbi.gp	$r0, [ + #0x6a9]
+    3e9a:	e6 1b       	slti45 $r0, #0x1b
+    3e9c:	e9 04       	bnezs8 0x3ea4
+    3e9e:	fa 0a       	movpi45 $r0, #0x1a
+    3ea0:	3e 00 06 a9 	sbi.gp	$r0, [ + #0x6a9]
+    3ea4:	2e 20 06 a6 	lbi.gp	$r2, [ + #0x6a6]
+    3ea8:	2e 10 06 a7 	lbi.gp	$r1, [ + #0x6a7]
+    3eac:	5a 28 20 11 	bnec	$r2, #0x20, 0x3ece
+    3eb0:	5a 18 31 27 	bnec	$r1, #0x31, 0x3efe
+    3eb4:	44 13 c0 30 	movi	$r1, #0x3c030
+    3eb8:	fa 40       	movpi45 $r2, #0x10
+    3eba:	3e 08 06 aa 	addi.gp	$r0, #0x6aa
+    3ebe:	49 ff fe 5b 	jal	0x3b74
+    3ec2:	3e 08 06 ba 	addi.gp	$r0, #0x6ba
+    3ec6:	44 13 c0 90 	movi	$r1, #0x3c090
+    3eca:	84 42       	movi55 $r2, #2
+    3ecc:	d5 2c       	j8 0x3f24
+    3ece:	5a 28 30 05 	bnec	$r2, #0x30, 0x3ed8
+    3ed2:	5a 18 20 16 	bnec	$r1, #0x20, 0x3efe
+    3ed6:	d5 21       	j8 0x3f18
+    3ed8:	5a 28 03 13 	bnec	$r2, #3, 0x3efe
+    3edc:	5a 18 31 11 	bnec	$r1, #0x31, 0x3efe
+    3ee0:	44 00 20 10 	movi	$r0, #0x2010
+    3ee4:	49 00 37 fc 	jal	0xaedc
+    3ee8:	80 40       	mov55 $r2, $r0
+    3eea:	3e 00 06 aa 	sbi.gp	$r0, [ + #0x6aa]
+    3eee:	44 10 20 10 	movi	$r1, #0x2010
+    3ef2:	3e 08 06 ab 	addi.gp	$r0, #0x6ab
+    3ef6:	49 ff fe 3f 	jal	0x3b74
+    3efa:	fa 10       	movpi45 $r0, #0x20
+    3efc:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    3efe:	5c f0 80 c0 	slti	$r15, $r1, #0xc0
+    3f02:	40 10 a0 08 	slli	$r1, $r1, #8
+    3f06:	88 41       	add45 $r2, $r1
+    3f08:	e9 04       	bnezs8 0x3f10
+    3f0a:	46 10 00 80 	sethi	$r1, #0x80
+    3f0e:	d5 03       	j8 0x3f14
+    3f10:	46 10 0f 00 	sethi	$r1, #0xf00
+    3f14:	88 22       	add45 $r1, $r2
+    3f16:	d5 03       	j8 0x3f1c
+    3f18:	44 13 c0 20 	movi	$r1, #0x3c020
+    3f1c:	3e 08 06 aa 	addi.gp	$r0, #0x6aa
+    3f20:	2e 20 06 a9 	lbi.gp	$r2, [ + #0x6a9]
+    3f24:	49 ff fe 28 	jal	0x3b74
+    3f28:	80 06       	mov55 $r0, $r6
+    3f2a:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

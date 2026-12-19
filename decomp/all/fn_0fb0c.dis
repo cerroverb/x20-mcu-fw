@@ -1,0 +1,16 @@
+    fb0c:	a6 80       	lbi333 $r2, [$r0 + #0]
+    fb0e:	46 10 00 82 	sethi	$r1, #0x82
+    fb12:	10 20 80 0d 	sbi	$r2, [$r1 + #0xd]
+    fb16:	a6 82       	lbi333 $r2, [$r0 + #2]
+    fb18:	10 20 80 0f 	sbi	$r2, [$r1 + #0xf]
+    fb1c:	a6 81       	lbi333 $r2, [$r0 + #1]
+    fb1e:	5c f1 00 5e 	slti	$r15, $r2, #0x5e
+    fb22:	e9 03       	bnezs8 0xfb28
+    fb24:	44 20 00 5e 	movi	$r2, #0x5e
+    fb28:	10 20 80 0e 	sbi	$r2, [$r1 + #0xe]
+    fb2c:	a6 03       	lbi333 $r0, [$r0 + #3]
+    fb2e:	5c f0 00 5e 	slti	$r15, $r0, #0x5e
+    fb32:	e9 03       	bnezs8 0xfb38
+    fb34:	44 00 00 5e 	movi	$r0, #0x5e
+    fb38:	10 00 80 10 	sbi	$r0, [$r1 + #0x10]
+    fb3c:	dd 9e       	ret5 $lp

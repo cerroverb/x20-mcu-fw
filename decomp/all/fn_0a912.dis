@@ -1,0 +1,24 @@
+    a912:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    a914:	80 c0       	mov55 $r6, $r0
+    a916:	49 ff f7 d4 	jal	0x98be
+    a91a:	c8 17       	bnez38 $r0, 0xa948
+    a91c:	50 13 7f 90 	addi	$r1, $r6, #-112
+    a920:	e6 23       	slti45 $r1, #3
+    a922:	e9 15       	bnezs8 0xa94c
+    a924:	50 13 7f 95 	addi	$r1, $r6, #-107
+    a928:	e6 22       	slti45 $r1, #2
+    a92a:	e9 11       	bnezs8 0xa94c
+    a92c:	5a 60 69 10 	beqc	$r6, #0x69, 0xa94c
+    a930:	5a 60 7d 0e 	beqc	$r6, #0x7d, 0xa94c
+    a934:	5a 60 7a 0c 	beqc	$r6, #0x7a, 0xa94c
+    a938:	50 13 7f 8c 	addi	$r1, $r6, #-116
+    a93c:	e6 22       	slti45 $r1, #2
+    a93e:	e9 07       	bnezs8 0xa94c
+    a940:	5a 68 4a 08 	bnec	$r6, #0x4a, 0xa950
+    a944:	84 02       	movi55 $r0, #2
+    a946:	d5 05       	j8 0xa950
+    a948:	84 00       	movi55 $r0, #0
+    a94a:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    a94c:	84 01       	movi55 $r0, #1
+    a94e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    a950:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

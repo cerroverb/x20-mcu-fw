@@ -1,0 +1,1011 @@
+    248c:	49 00 1e 28 	jal	0x60dc
+    2490:	49 00 27 9e 	jal	0x73cc
+    2494:	5a 08 ff fc 	bnec	$r0, #0xff, 0x248c
+    2498:	49 00 38 65 	jal	0x9562
+    249c:	49 00 36 76 	jal	0x9188
+    24a0:	40 00 00 09 	nop
+    24a4:	40 00 00 09 	nop
+    24a8:	40 00 00 09 	nop
+    24ac:	40 00 00 09 	nop
+    24b0:	49 00 38 43 	jal	0x9536
+    24b4:	c8 ec       	bnez38 $r0, 0x248c
+    24b6:	40 00 00 09 	nop
+    24ba:	40 00 00 09 	nop
+    24be:	40 00 00 09 	nop
+    24c2:	40 00 00 09 	nop
+    24c6:	d5 e3       	j8 0x248c
+    24c8:	ff ff       	or33 $r7, $r7
+    24ca:	ff ff       	or33 $r7, $r7
+    24cc:	ff ff       	or33 $r7, $r7
+    24ce:	ff ff       	or33 $r7, $r7
+    24d0:	ff ff       	or33 $r7, $r7
+    24d2:	ff ff       	or33 $r7, $r7
+    24d4:	ff ff       	or33 $r7, $r7
+    24d6:	ff ff       	or33 $r7, $r7
+    24d8:	ff ff       	or33 $r7, $r7
+    24da:	ff ff       	or33 $r7, $r7
+    24dc:	ff ff       	or33 $r7, $r7
+    24de:	ff ff       	or33 $r7, $r7
+    24e0:	ff ff       	or33 $r7, $r7
+    24e2:	ff ff       	or33 $r7, $r7
+    24e4:	ff ff       	or33 $r7, $r7
+    24e6:	ff ff       	or33 $r7, $r7
+    24e8:	ff ff       	or33 $r7, $r7
+    24ea:	ff ff       	or33 $r7, $r7
+    24ec:	ff ff       	or33 $r7, $r7
+    24ee:	ff ff       	or33 $r7, $r7
+    24f0:	ff ff       	or33 $r7, $r7
+    24f2:	ff ff       	or33 $r7, $r7
+    24f4:	ff ff       	or33 $r7, $r7
+    24f6:	ff ff       	or33 $r7, $r7
+    24f8:	ff ff       	or33 $r7, $r7
+    24fa:	ff ff       	or33 $r7, $r7
+    24fc:	ff ff       	or33 $r7, $r7
+    24fe:	ff ff       	or33 $r7, $r7
+    2500:	ff ff       	or33 $r7, $r7
+    2502:	ff ff       	or33 $r7, $r7
+    2504:	ff ff       	or33 $r7, $r7
+    2506:	ff ff       	or33 $r7, $r7
+    2508:	ff ff       	or33 $r7, $r7
+    250a:	ff ff       	or33 $r7, $r7
+    250c:	ff ff       	or33 $r7, $r7
+    250e:	ff ff       	or33 $r7, $r7
+    2510:	ff ff       	or33 $r7, $r7
+    2512:	ff ff       	or33 $r7, $r7
+    2514:	ff ff       	or33 $r7, $r7
+    2516:	ff ff       	or33 $r7, $r7
+    2518:	ff ff       	or33 $r7, $r7
+    251a:	ff ff       	or33 $r7, $r7
+    251c:	ff ff       	or33 $r7, $r7
+    251e:	ff ff       	or33 $r7, $r7
+    2520:	ff ff       	or33 $r7, $r7
+    2522:	ff ff       	or33 $r7, $r7
+    2524:	ff ff       	or33 $r7, $r7
+    2526:	ff ff       	or33 $r7, $r7
+    2528:	ff ff       	or33 $r7, $r7
+    252a:	ff ff       	or33 $r7, $r7
+    252c:	ff ff       	or33 $r7, $r7
+    252e:	ff ff       	or33 $r7, $r7
+    2530:	ff ff       	or33 $r7, $r7
+    2532:	ff ff       	or33 $r7, $r7
+    2534:	ff ff       	or33 $r7, $r7
+    2536:	ff ff       	or33 $r7, $r7
+    2538:	ff ff       	or33 $r7, $r7
+    253a:	ff ff       	or33 $r7, $r7
+    253c:	ff ff       	or33 $r7, $r7
+    253e:	ff ff       	or33 $r7, $r7
+    2540:	ff ff       	or33 $r7, $r7
+    2542:	ff ff       	or33 $r7, $r7
+    2544:	ff ff       	or33 $r7, $r7
+    2546:	ff ff       	or33 $r7, $r7
+    2548:	ff ff       	or33 $r7, $r7
+    254a:	ff ff       	or33 $r7, $r7
+    254c:	ff ff       	or33 $r7, $r7
+    254e:	ff ff       	or33 $r7, $r7
+    2550:	ff ff       	or33 $r7, $r7
+    2552:	ff ff       	or33 $r7, $r7
+    2554:	ff ff       	or33 $r7, $r7
+    2556:	ff ff       	or33 $r7, $r7
+    2558:	ff ff       	or33 $r7, $r7
+    255a:	ff ff       	or33 $r7, $r7
+    255c:	ff ff       	or33 $r7, $r7
+    255e:	ff ff       	or33 $r7, $r7
+    2560:	ff ff       	or33 $r7, $r7
+    2562:	ff ff       	or33 $r7, $r7
+    2564:	ff ff       	or33 $r7, $r7
+    2566:	ff ff       	or33 $r7, $r7
+    2568:	ff ff       	or33 $r7, $r7
+    256a:	ff ff       	or33 $r7, $r7
+    256c:	ff ff       	or33 $r7, $r7
+    256e:	ff ff       	or33 $r7, $r7
+    2570:	ff ff       	or33 $r7, $r7
+    2572:	ff ff       	or33 $r7, $r7
+    2574:	ff ff       	or33 $r7, $r7
+    2576:	ff ff       	or33 $r7, $r7
+    2578:	ff ff       	or33 $r7, $r7
+    257a:	ff ff       	or33 $r7, $r7
+    257c:	ff ff       	or33 $r7, $r7
+    257e:	ff ff       	or33 $r7, $r7
+    2580:	ff ff       	or33 $r7, $r7
+    2582:	ff ff       	or33 $r7, $r7
+    2584:	ff ff       	or33 $r7, $r7
+    2586:	ff ff       	or33 $r7, $r7
+    2588:	ff ff       	or33 $r7, $r7
+    258a:	ff ff       	or33 $r7, $r7
+    258c:	ff ff       	or33 $r7, $r7
+    258e:	ff ff       	or33 $r7, $r7
+    2590:	ff ff       	or33 $r7, $r7
+    2592:	ff ff       	or33 $r7, $r7
+    2594:	ff ff       	or33 $r7, $r7
+    2596:	ff ff       	or33 $r7, $r7
+    2598:	ff ff       	or33 $r7, $r7
+    259a:	ff ff       	or33 $r7, $r7
+    259c:	ff ff       	or33 $r7, $r7
+    259e:	ff ff       	or33 $r7, $r7
+    25a0:	ff ff       	or33 $r7, $r7
+    25a2:	ff ff       	or33 $r7, $r7
+    25a4:	ff ff       	or33 $r7, $r7
+    25a6:	ff ff       	or33 $r7, $r7
+    25a8:	ff ff       	or33 $r7, $r7
+    25aa:	ff ff       	or33 $r7, $r7
+    25ac:	ff ff       	or33 $r7, $r7
+    25ae:	ff ff       	or33 $r7, $r7
+    25b0:	ff ff       	or33 $r7, $r7
+    25b2:	ff ff       	or33 $r7, $r7
+    25b4:	ff ff       	or33 $r7, $r7
+    25b6:	ff ff       	or33 $r7, $r7
+    25b8:	ff ff       	or33 $r7, $r7
+    25ba:	ff ff       	or33 $r7, $r7
+    25bc:	ff ff       	or33 $r7, $r7
+    25be:	ff ff       	or33 $r7, $r7
+    25c0:	ff ff       	or33 $r7, $r7
+    25c2:	ff ff       	or33 $r7, $r7
+    25c4:	ff ff       	or33 $r7, $r7
+    25c6:	ff ff       	or33 $r7, $r7
+    25c8:	ff ff       	or33 $r7, $r7
+    25ca:	ff ff       	or33 $r7, $r7
+    25cc:	ff ff       	or33 $r7, $r7
+    25ce:	ff ff       	or33 $r7, $r7
+    25d0:	ff ff       	or33 $r7, $r7
+    25d2:	ff ff       	or33 $r7, $r7
+    25d4:	ff ff       	or33 $r7, $r7
+    25d6:	ff ff       	or33 $r7, $r7
+    25d8:	ff ff       	or33 $r7, $r7
+    25da:	ff ff       	or33 $r7, $r7
+    25dc:	ff ff       	or33 $r7, $r7
+    25de:	ff ff       	or33 $r7, $r7
+    25e0:	ff ff       	or33 $r7, $r7
+    25e2:	ff ff       	or33 $r7, $r7
+    25e4:	ff ff       	or33 $r7, $r7
+    25e6:	ff ff       	or33 $r7, $r7
+    25e8:	ff ff       	or33 $r7, $r7
+    25ea:	ff ff       	or33 $r7, $r7
+    25ec:	ff ff       	or33 $r7, $r7
+    25ee:	ff ff       	or33 $r7, $r7
+    25f0:	ff ff       	or33 $r7, $r7
+    25f2:	ff ff       	or33 $r7, $r7
+    25f4:	ff ff       	or33 $r7, $r7
+    25f6:	ff ff       	or33 $r7, $r7
+    25f8:	ff ff       	or33 $r7, $r7
+    25fa:	ff ff       	or33 $r7, $r7
+    25fc:	ff ff       	or33 $r7, $r7
+    25fe:	ff ff       	or33 $r7, $r7
+    2600:	ff ff       	or33 $r7, $r7
+    2602:	ff ff       	or33 $r7, $r7
+    2604:	ff ff       	or33 $r7, $r7
+    2606:	ff ff       	or33 $r7, $r7
+    2608:	ff ff       	or33 $r7, $r7
+    260a:	ff ff       	or33 $r7, $r7
+    260c:	ff ff       	or33 $r7, $r7
+    260e:	ff ff       	or33 $r7, $r7
+    2610:	ff ff       	or33 $r7, $r7
+    2612:	ff ff       	or33 $r7, $r7
+    2614:	ff ff       	or33 $r7, $r7
+    2616:	ff ff       	or33 $r7, $r7
+    2618:	ff ff       	or33 $r7, $r7
+    261a:	ff ff       	or33 $r7, $r7
+    261c:	ff ff       	or33 $r7, $r7
+    261e:	ff ff       	or33 $r7, $r7
+    2620:	ff ff       	or33 $r7, $r7
+    2622:	ff ff       	or33 $r7, $r7
+    2624:	ff ff       	or33 $r7, $r7
+    2626:	ff ff       	or33 $r7, $r7
+    2628:	ff ff       	or33 $r7, $r7
+    262a:	ff ff       	or33 $r7, $r7
+    262c:	ff ff       	or33 $r7, $r7
+    262e:	ff ff       	or33 $r7, $r7
+    2630:	ff ff       	or33 $r7, $r7
+    2632:	ff ff       	or33 $r7, $r7
+    2634:	ff ff       	or33 $r7, $r7
+    2636:	ff ff       	or33 $r7, $r7
+    2638:	ff ff       	or33 $r7, $r7
+    263a:	ff ff       	or33 $r7, $r7
+    263c:	ff ff       	or33 $r7, $r7
+    263e:	ff ff       	or33 $r7, $r7
+    2640:	ff ff       	or33 $r7, $r7
+    2642:	ff ff       	or33 $r7, $r7
+    2644:	ff ff       	or33 $r7, $r7
+    2646:	ff ff       	or33 $r7, $r7
+    2648:	ff ff       	or33 $r7, $r7
+    264a:	ff ff       	or33 $r7, $r7
+    264c:	ff ff       	or33 $r7, $r7
+    264e:	ff ff       	or33 $r7, $r7
+    2650:	ff ff       	or33 $r7, $r7
+    2652:	ff ff       	or33 $r7, $r7
+    2654:	ff ff       	or33 $r7, $r7
+    2656:	ff ff       	or33 $r7, $r7
+    2658:	ff ff       	or33 $r7, $r7
+    265a:	ff ff       	or33 $r7, $r7
+    265c:	ff ff       	or33 $r7, $r7
+    265e:	ff ff       	or33 $r7, $r7
+    2660:	ff ff       	or33 $r7, $r7
+    2662:	ff ff       	or33 $r7, $r7
+    2664:	ff ff       	or33 $r7, $r7
+    2666:	ff ff       	or33 $r7, $r7
+    2668:	ff ff       	or33 $r7, $r7
+    266a:	ff ff       	or33 $r7, $r7
+    266c:	ff ff       	or33 $r7, $r7
+    266e:	ff ff       	or33 $r7, $r7
+    2670:	ff ff       	or33 $r7, $r7
+    2672:	ff ff       	or33 $r7, $r7
+    2674:	ff ff       	or33 $r7, $r7
+    2676:	ff ff       	or33 $r7, $r7
+    2678:	ff ff       	or33 $r7, $r7
+    267a:	ff ff       	or33 $r7, $r7
+    267c:	ff ff       	or33 $r7, $r7
+    267e:	ff ff       	or33 $r7, $r7
+    2680:	ff ff       	or33 $r7, $r7
+    2682:	ff ff       	or33 $r7, $r7
+    2684:	ff ff       	or33 $r7, $r7
+    2686:	ff ff       	or33 $r7, $r7
+    2688:	ff ff       	or33 $r7, $r7
+    268a:	ff ff       	or33 $r7, $r7
+    268c:	ff ff       	or33 $r7, $r7
+    268e:	ff ff       	or33 $r7, $r7
+    2690:	ff ff       	or33 $r7, $r7
+    2692:	ff ff       	or33 $r7, $r7
+    2694:	ff ff       	or33 $r7, $r7
+    2696:	ff ff       	or33 $r7, $r7
+    2698:	ff ff       	or33 $r7, $r7
+    269a:	ff ff       	or33 $r7, $r7
+    269c:	ff ff       	or33 $r7, $r7
+    269e:	ff ff       	or33 $r7, $r7
+    26a0:	ff ff       	or33 $r7, $r7
+    26a2:	ff ff       	or33 $r7, $r7
+    26a4:	ff ff       	or33 $r7, $r7
+    26a6:	ff ff       	or33 $r7, $r7
+    26a8:	ff ff       	or33 $r7, $r7
+    26aa:	ff ff       	or33 $r7, $r7
+    26ac:	ff ff       	or33 $r7, $r7
+    26ae:	ff ff       	or33 $r7, $r7
+    26b0:	ff ff       	or33 $r7, $r7
+    26b2:	ff ff       	or33 $r7, $r7
+    26b4:	ff ff       	or33 $r7, $r7
+    26b6:	ff ff       	or33 $r7, $r7
+    26b8:	ff ff       	or33 $r7, $r7
+    26ba:	ff ff       	or33 $r7, $r7
+    26bc:	ff ff       	or33 $r7, $r7
+    26be:	ff ff       	or33 $r7, $r7
+    26c0:	ff ff       	or33 $r7, $r7
+    26c2:	ff ff       	or33 $r7, $r7
+    26c4:	ff ff       	or33 $r7, $r7
+    26c6:	ff ff       	or33 $r7, $r7
+    26c8:	ff ff       	or33 $r7, $r7
+    26ca:	ff ff       	or33 $r7, $r7
+    26cc:	ff ff       	or33 $r7, $r7
+    26ce:	ff ff       	or33 $r7, $r7
+    26d0:	ff ff       	or33 $r7, $r7
+    26d2:	ff ff       	or33 $r7, $r7
+    26d4:	ff ff       	or33 $r7, $r7
+    26d6:	ff ff       	or33 $r7, $r7
+    26d8:	ff ff       	or33 $r7, $r7
+    26da:	ff ff       	or33 $r7, $r7
+    26dc:	ff ff       	or33 $r7, $r7
+    26de:	ff ff       	or33 $r7, $r7
+    26e0:	ff ff       	or33 $r7, $r7
+    26e2:	ff ff       	or33 $r7, $r7
+    26e4:	ff ff       	or33 $r7, $r7
+    26e6:	ff ff       	or33 $r7, $r7
+    26e8:	ff ff       	or33 $r7, $r7
+    26ea:	ff ff       	or33 $r7, $r7
+    26ec:	ff ff       	or33 $r7, $r7
+    26ee:	ff ff       	or33 $r7, $r7
+    26f0:	ff ff       	or33 $r7, $r7
+    26f2:	ff ff       	or33 $r7, $r7
+    26f4:	ff ff       	or33 $r7, $r7
+    26f6:	ff ff       	or33 $r7, $r7
+    26f8:	ff ff       	or33 $r7, $r7
+    26fa:	ff ff       	or33 $r7, $r7
+    26fc:	ff ff       	or33 $r7, $r7
+    26fe:	ff ff       	or33 $r7, $r7
+    2700:	ff ff       	or33 $r7, $r7
+    2702:	ff ff       	or33 $r7, $r7
+    2704:	ff ff       	or33 $r7, $r7
+    2706:	ff ff       	or33 $r7, $r7
+    2708:	ff ff       	or33 $r7, $r7
+    270a:	ff ff       	or33 $r7, $r7
+    270c:	ff ff       	or33 $r7, $r7
+    270e:	ff ff       	or33 $r7, $r7
+    2710:	ff ff       	or33 $r7, $r7
+    2712:	ff ff       	or33 $r7, $r7
+    2714:	ff ff       	or33 $r7, $r7
+    2716:	ff ff       	or33 $r7, $r7
+    2718:	ff ff       	or33 $r7, $r7
+    271a:	ff ff       	or33 $r7, $r7
+    271c:	ff ff       	or33 $r7, $r7
+    271e:	ff ff       	or33 $r7, $r7
+    2720:	ff ff       	or33 $r7, $r7
+    2722:	ff ff       	or33 $r7, $r7
+    2724:	ff ff       	or33 $r7, $r7
+    2726:	ff ff       	or33 $r7, $r7
+    2728:	ff ff       	or33 $r7, $r7
+    272a:	ff ff       	or33 $r7, $r7
+    272c:	ff ff       	or33 $r7, $r7
+    272e:	ff ff       	or33 $r7, $r7
+    2730:	ff ff       	or33 $r7, $r7
+    2732:	ff ff       	or33 $r7, $r7
+    2734:	ff ff       	or33 $r7, $r7
+    2736:	ff ff       	or33 $r7, $r7
+    2738:	ff ff       	or33 $r7, $r7
+    273a:	ff ff       	or33 $r7, $r7
+    273c:	ff ff       	or33 $r7, $r7
+    273e:	ff ff       	or33 $r7, $r7
+    2740:	ff ff       	or33 $r7, $r7
+    2742:	ff ff       	or33 $r7, $r7
+    2744:	ff ff       	or33 $r7, $r7
+    2746:	ff ff       	or33 $r7, $r7
+    2748:	ff ff       	or33 $r7, $r7
+    274a:	ff ff       	or33 $r7, $r7
+    274c:	ff ff       	or33 $r7, $r7
+    274e:	ff ff       	or33 $r7, $r7
+    2750:	ff ff       	or33 $r7, $r7
+    2752:	ff ff       	or33 $r7, $r7
+    2754:	ff ff       	or33 $r7, $r7
+    2756:	ff ff       	or33 $r7, $r7
+    2758:	ff ff       	or33 $r7, $r7
+    275a:	ff ff       	or33 $r7, $r7
+    275c:	ff ff       	or33 $r7, $r7
+    275e:	ff ff       	or33 $r7, $r7
+    2760:	ff ff       	or33 $r7, $r7
+    2762:	ff ff       	or33 $r7, $r7
+    2764:	ff ff       	or33 $r7, $r7
+    2766:	ff ff       	or33 $r7, $r7
+    2768:	ff ff       	or33 $r7, $r7
+    276a:	ff ff       	or33 $r7, $r7
+    276c:	ff ff       	or33 $r7, $r7
+    276e:	ff ff       	or33 $r7, $r7
+    2770:	ff ff       	or33 $r7, $r7
+    2772:	ff ff       	or33 $r7, $r7
+    2774:	ff ff       	or33 $r7, $r7
+    2776:	ff ff       	or33 $r7, $r7
+    2778:	ff ff       	or33 $r7, $r7
+    277a:	ff ff       	or33 $r7, $r7
+    277c:	ff ff       	or33 $r7, $r7
+    277e:	ff ff       	or33 $r7, $r7
+    2780:	ff ff       	or33 $r7, $r7
+    2782:	ff ff       	or33 $r7, $r7
+    2784:	ff ff       	or33 $r7, $r7
+    2786:	ff ff       	or33 $r7, $r7
+    2788:	ff ff       	or33 $r7, $r7
+    278a:	ff ff       	or33 $r7, $r7
+    278c:	ff ff       	or33 $r7, $r7
+    278e:	ff ff       	or33 $r7, $r7
+    2790:	ff ff       	or33 $r7, $r7
+    2792:	ff ff       	or33 $r7, $r7
+    2794:	ff ff       	or33 $r7, $r7
+    2796:	ff ff       	or33 $r7, $r7
+    2798:	ff ff       	or33 $r7, $r7
+    279a:	ff ff       	or33 $r7, $r7
+    279c:	ff ff       	or33 $r7, $r7
+    279e:	ff ff       	or33 $r7, $r7
+    27a0:	ff ff       	or33 $r7, $r7
+    27a2:	ff ff       	or33 $r7, $r7
+    27a4:	ff ff       	or33 $r7, $r7
+    27a6:	ff ff       	or33 $r7, $r7
+    27a8:	ff ff       	or33 $r7, $r7
+    27aa:	ff ff       	or33 $r7, $r7
+    27ac:	ff ff       	or33 $r7, $r7
+    27ae:	ff ff       	or33 $r7, $r7
+    27b0:	ff ff       	or33 $r7, $r7
+    27b2:	ff ff       	or33 $r7, $r7
+    27b4:	ff ff       	or33 $r7, $r7
+    27b6:	ff ff       	or33 $r7, $r7
+    27b8:	ff ff       	or33 $r7, $r7
+    27ba:	ff ff       	or33 $r7, $r7
+    27bc:	ff ff       	or33 $r7, $r7
+    27be:	ff ff       	or33 $r7, $r7
+    27c0:	ff ff       	or33 $r7, $r7
+    27c2:	ff ff       	or33 $r7, $r7
+    27c4:	ff ff       	or33 $r7, $r7
+    27c6:	ff ff       	or33 $r7, $r7
+    27c8:	ff ff       	or33 $r7, $r7
+    27ca:	ff ff       	or33 $r7, $r7
+    27cc:	ff ff       	or33 $r7, $r7
+    27ce:	ff ff       	or33 $r7, $r7
+    27d0:	ff ff       	or33 $r7, $r7
+    27d2:	ff ff       	or33 $r7, $r7
+    27d4:	ff ff       	or33 $r7, $r7
+    27d6:	ff ff       	or33 $r7, $r7
+    27d8:	ff ff       	or33 $r7, $r7
+    27da:	ff ff       	or33 $r7, $r7
+    27dc:	ff ff       	or33 $r7, $r7
+    27de:	ff ff       	or33 $r7, $r7
+    27e0:	ff ff       	or33 $r7, $r7
+    27e2:	ff ff       	or33 $r7, $r7
+    27e4:	ff ff       	or33 $r7, $r7
+    27e6:	ff ff       	or33 $r7, $r7
+    27e8:	ff ff       	or33 $r7, $r7
+    27ea:	ff ff       	or33 $r7, $r7
+    27ec:	ff ff       	or33 $r7, $r7
+    27ee:	ff ff       	or33 $r7, $r7
+    27f0:	ff ff       	or33 $r7, $r7
+    27f2:	ff ff       	or33 $r7, $r7
+    27f4:	ff ff       	or33 $r7, $r7
+    27f6:	ff ff       	or33 $r7, $r7
+    27f8:	ff ff       	or33 $r7, $r7
+    27fa:	ff ff       	or33 $r7, $r7
+    27fc:	ff ff       	or33 $r7, $r7
+    27fe:	ff ff       	or33 $r7, $r7
+    2800:	ff ff       	or33 $r7, $r7
+    2802:	ff ff       	or33 $r7, $r7
+    2804:	ff ff       	or33 $r7, $r7
+    2806:	ff ff       	or33 $r7, $r7
+    2808:	ff ff       	or33 $r7, $r7
+    280a:	ff ff       	or33 $r7, $r7
+    280c:	ff ff       	or33 $r7, $r7
+    280e:	ff ff       	or33 $r7, $r7
+    2810:	ff ff       	or33 $r7, $r7
+    2812:	ff ff       	or33 $r7, $r7
+    2814:	ff ff       	or33 $r7, $r7
+    2816:	ff ff       	or33 $r7, $r7
+    2818:	ff ff       	or33 $r7, $r7
+    281a:	ff ff       	or33 $r7, $r7
+    281c:	ff ff       	or33 $r7, $r7
+    281e:	ff ff       	or33 $r7, $r7
+    2820:	ff ff       	or33 $r7, $r7
+    2822:	ff ff       	or33 $r7, $r7
+    2824:	ff ff       	or33 $r7, $r7
+    2826:	ff ff       	or33 $r7, $r7
+    2828:	ff ff       	or33 $r7, $r7
+    282a:	ff ff       	or33 $r7, $r7
+    282c:	ff ff       	or33 $r7, $r7
+    282e:	ff ff       	or33 $r7, $r7
+    2830:	ff ff       	or33 $r7, $r7
+    2832:	ff ff       	or33 $r7, $r7
+    2834:	ff ff       	or33 $r7, $r7
+    2836:	ff ff       	or33 $r7, $r7
+    2838:	ff ff       	or33 $r7, $r7
+    283a:	ff ff       	or33 $r7, $r7
+    283c:	ff ff       	or33 $r7, $r7
+    283e:	ff ff       	or33 $r7, $r7
+    2840:	ff ff       	or33 $r7, $r7
+    2842:	ff ff       	or33 $r7, $r7
+    2844:	ff ff       	or33 $r7, $r7
+    2846:	ff ff       	or33 $r7, $r7
+    2848:	ff ff       	or33 $r7, $r7
+    284a:	ff ff       	or33 $r7, $r7
+    284c:	ff ff       	or33 $r7, $r7
+    284e:	ff ff       	or33 $r7, $r7
+    2850:	ff ff       	or33 $r7, $r7
+    2852:	ff ff       	or33 $r7, $r7
+    2854:	ff ff       	or33 $r7, $r7
+    2856:	ff ff       	or33 $r7, $r7
+    2858:	ff ff       	or33 $r7, $r7
+    285a:	ff ff       	or33 $r7, $r7
+    285c:	ff ff       	or33 $r7, $r7
+    285e:	ff ff       	or33 $r7, $r7
+    2860:	ff ff       	or33 $r7, $r7
+    2862:	ff ff       	or33 $r7, $r7
+    2864:	ff ff       	or33 $r7, $r7
+    2866:	ff ff       	or33 $r7, $r7
+    2868:	ff ff       	or33 $r7, $r7
+    286a:	ff ff       	or33 $r7, $r7
+    286c:	ff ff       	or33 $r7, $r7
+    286e:	ff ff       	or33 $r7, $r7
+    2870:	ff ff       	or33 $r7, $r7
+    2872:	ff ff       	or33 $r7, $r7
+    2874:	ff ff       	or33 $r7, $r7
+    2876:	ff ff       	or33 $r7, $r7
+    2878:	ff ff       	or33 $r7, $r7
+    287a:	ff ff       	or33 $r7, $r7
+    287c:	ff ff       	or33 $r7, $r7
+    287e:	ff ff       	or33 $r7, $r7
+    2880:	ff ff       	or33 $r7, $r7
+    2882:	ff ff       	or33 $r7, $r7
+    2884:	ff ff       	or33 $r7, $r7
+    2886:	ff ff       	or33 $r7, $r7
+    2888:	ff ff       	or33 $r7, $r7
+    288a:	ff ff       	or33 $r7, $r7
+    288c:	ff ff       	or33 $r7, $r7
+    288e:	ff ff       	or33 $r7, $r7
+    2890:	ff ff       	or33 $r7, $r7
+    2892:	ff ff       	or33 $r7, $r7
+    2894:	ff ff       	or33 $r7, $r7
+    2896:	ff ff       	or33 $r7, $r7
+    2898:	ff ff       	or33 $r7, $r7
+    289a:	ff ff       	or33 $r7, $r7
+    289c:	ff ff       	or33 $r7, $r7
+    289e:	ff ff       	or33 $r7, $r7
+    28a0:	ff ff       	or33 $r7, $r7
+    28a2:	ff ff       	or33 $r7, $r7
+    28a4:	ff ff       	or33 $r7, $r7
+    28a6:	ff ff       	or33 $r7, $r7
+    28a8:	ff ff       	or33 $r7, $r7
+    28aa:	ff ff       	or33 $r7, $r7
+    28ac:	ff ff       	or33 $r7, $r7
+    28ae:	ff ff       	or33 $r7, $r7
+    28b0:	ff ff       	or33 $r7, $r7
+    28b2:	ff ff       	or33 $r7, $r7
+    28b4:	ff ff       	or33 $r7, $r7
+    28b6:	ff ff       	or33 $r7, $r7
+    28b8:	ff ff       	or33 $r7, $r7
+    28ba:	ff ff       	or33 $r7, $r7
+    28bc:	ff ff       	or33 $r7, $r7
+    28be:	ff ff       	or33 $r7, $r7
+    28c0:	ff ff       	or33 $r7, $r7
+    28c2:	ff ff       	or33 $r7, $r7
+    28c4:	ff ff       	or33 $r7, $r7
+    28c6:	ff ff       	or33 $r7, $r7
+    28c8:	ff ff       	or33 $r7, $r7
+    28ca:	ff ff       	or33 $r7, $r7
+    28cc:	ff ff       	or33 $r7, $r7
+    28ce:	ff ff       	or33 $r7, $r7
+    28d0:	ff ff       	or33 $r7, $r7
+    28d2:	ff ff       	or33 $r7, $r7
+    28d4:	ff ff       	or33 $r7, $r7
+    28d6:	ff ff       	or33 $r7, $r7
+    28d8:	ff ff       	or33 $r7, $r7
+    28da:	ff ff       	or33 $r7, $r7
+    28dc:	ff ff       	or33 $r7, $r7
+    28de:	ff ff       	or33 $r7, $r7
+    28e0:	ff ff       	or33 $r7, $r7
+    28e2:	ff ff       	or33 $r7, $r7
+    28e4:	ff ff       	or33 $r7, $r7
+    28e6:	ff ff       	or33 $r7, $r7
+    28e8:	ff ff       	or33 $r7, $r7
+    28ea:	ff ff       	or33 $r7, $r7
+    28ec:	ff ff       	or33 $r7, $r7
+    28ee:	ff ff       	or33 $r7, $r7
+    28f0:	ff ff       	or33 $r7, $r7
+    28f2:	ff ff       	or33 $r7, $r7
+    28f4:	ff ff       	or33 $r7, $r7
+    28f6:	ff ff       	or33 $r7, $r7
+    28f8:	ff ff       	or33 $r7, $r7
+    28fa:	ff ff       	or33 $r7, $r7
+    28fc:	ff ff       	or33 $r7, $r7
+    28fe:	ff ff       	or33 $r7, $r7
+    2900:	38 2a 00 00 	lb	$r2, [$r20 + ($r0 << #0)]
+    2904:	3a 2a 00 00 	lmw.bi $r2, [$r20], $r0, #0x0    ! {$r2~$r0}
+    2908:	42 2a 00 00 	max	$r2, $r20, $r0
+    290c:	44 2a 00 00 	movi	$r2, #-393216
+    2910:	46 2a 00 00 	sethi	$r2, #0xa0000
+    2914:	48 2a 00 00 	j	0x542914
+    2918:	4a 2a 00 00 	*unknown*
+    291c:	4c 2a 00 00 	beq	$r2, $r20, 0x291c
+    2920:	4e 2a 00 00 	*unknown*
+    2924:	50 2a 00 00 	addi	$r2, $r20, #0
+    2928:	52 2a 00 00 	subri	$r2, $r20, #0
+    292c:	54 2a 00 00 	andi	$r2, $r20, #0
+    2930:	56 2a 00 00 	xori	$r2, $r20, #0
+    2934:	58 2a 00 00 	ori	$r2, $r20, #0
+    2938:	5a 2a 00 00 	bnec	$r2, #0x200, 0x2938
+    293c:	5c 2a 00 00 	slti	$r2, $r20, #0
+    2940:	5e 2a 00 00 	sltsi	$r2, $r20, #0
+    2944:	40 00 00 09 	nop
+    2948:	3a ff bf bc 	smw.adm $r15, [$sp], $r15, #0xe    ! {$r15, $fp, $gp, $lp}
+    294c:	3a 1f a8 3c 	smw.adm $r1, [$sp], $r10, #0x0    ! {$r1~$r10}
+    2950:	64 12 00 02 	mfsr	$r1, $psw
+    2954:	64 22 a4 02 	mfsr	$r2, $ipc
+    2958:	64 32 04 02 	mfsr	$r3, $ipsw
+    295c:	3a 1f 8c 3c 	smw.adm $r1, [$sp], $r3, #0x0    ! {$r1~$r3}
+    2960:	46 10 00 02 	sethi	$r1, #2
+    2964:	58 10 89 00 	ori	$r1, $r1, #0x900
+    2968:	38 10 82 02 	lw	$r1, [$r1 + ($r0 << #2)]
+    296c:	dd 21       	jral5 $r1
+    296e:	3a 0f 88 04 	lmw.bim $r0, [$sp], $r2, #0x0    ! {$r0~$r2}
+    2972:	64 02 00 03 	mtsr	$r0, $psw
+    2976:	64 12 a4 03 	mtsr	$r1, $ipc
+    297a:	64 22 04 03 	mtsr	$r2, $ipsw
+    297e:	3a 1f a8 04 	lmw.bim $r1, [$sp], $r10, #0x0    ! {$r1~$r10}
+    2982:	3a ff bf 84 	lmw.bim $r15, [$sp], $r15, #0xe    ! {$r15, $fp, $gp, $lp}
+    2986:	3a 0f 80 04 	lmw.bim $r0, [$sp], $r0, #0x0    ! {$r0}
+    298a:	64 00 00 04 	iret
+    298e:	d5 00       	j8 0x298e
+    2990:	d5 00       	j8 0x2990
+    2992:	d5 00       	j8 0x2992
+    2994:	d5 00       	j8 0x2994
+    2996:	d5 00       	j8 0x2996
+    2998:	d5 00       	j8 0x2998
+    299a:	46 f0 00 02 	sethi	$r15, #2
+    299e:	58 f7 8d 22 	ori	$r15, $r15, #0xd22
+    29a2:	4b e0 3c 01 	jral	$lp, $r15
+    29a6:	64 00 00 04 	iret
+    29aa:	d5 00       	j8 0x29aa
+    29ac:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    29b0:	84 00       	movi55 $r0, #0
+    29b2:	d5 cb       	j8 0x2948
+    29b4:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    29b8:	84 01       	movi55 $r0, #1
+    29ba:	d5 c7       	j8 0x2948
+    29bc:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    29c0:	84 02       	movi55 $r0, #2
+    29c2:	d5 c3       	j8 0x2948
+    29c4:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    29c8:	84 03       	movi55 $r0, #3
+    29ca:	d5 bf       	j8 0x2948
+    29cc:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    29d0:	84 04       	movi55 $r0, #4
+    29d2:	d5 bb       	j8 0x2948
+    29d4:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    29d8:	84 05       	movi55 $r0, #5
+    29da:	d5 b7       	j8 0x2948
+    29dc:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    29e0:	84 06       	movi55 $r0, #6
+    29e2:	d5 b3       	j8 0x2948
+    29e4:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    29e8:	84 07       	movi55 $r0, #7
+    29ea:	d5 af       	j8 0x2948
+    29ec:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    29f0:	84 08       	movi55 $r0, #8
+    29f2:	d5 ab       	j8 0x2948
+    29f4:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    29f8:	84 09       	movi55 $r0, #9
+    29fa:	d5 a7       	j8 0x2948
+    29fc:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    2a00:	84 0a       	movi55 $r0, #0xa
+    2a02:	d5 a3       	j8 0x2948
+    2a04:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    2a08:	84 0b       	movi55 $r0, #0xb
+    2a0a:	d5 9f       	j8 0x2948
+    2a0c:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    2a10:	84 0c       	movi55 $r0, #0xc
+    2a12:	d5 9b       	j8 0x2948
+    2a14:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    2a18:	84 0d       	movi55 $r0, #0xd
+    2a1a:	d5 97       	j8 0x2948
+    2a1c:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    2a20:	84 0e       	movi55 $r0, #0xe
+    2a22:	d5 93       	j8 0x2948
+    2a24:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    2a28:	84 0f       	movi55 $r0, #0xf
+    2a2a:	d5 8f       	j8 0x2948
+    2a2c:	3a 0f 80 3c 	smw.adm $r0, [$sp], $r0, #0x0    ! {$r0}
+    2a30:	fa 00       	movpi45 $r0, #0x10
+    2a32:	d5 8b       	j8 0x2948
+    2a34:	40 00 00 09 	nop
+    2a38:	d5 00       	j8 0x2a38
+    2a3a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    2a3c:	49 00 01 62 	jal	0x2d00
+    2a40:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    2a42:	d5 00       	j8 0x2a42
+    2a44:	d5 00       	j8 0x2a44
+    2a46:	d5 00       	j8 0x2a46
+    2a48:	d5 00       	j8 0x2a48
+    2a4a:	d5 00       	j8 0x2a4a
+    2a4c:	d5 00       	j8 0x2a4c
+    2a4e:	d5 00       	j8 0x2a4e
+    2a50:	d5 00       	j8 0x2a50
+    2a52:	d5 00       	j8 0x2a52
+    2a54:	d5 00       	j8 0x2a54
+    2a56:	d5 00       	j8 0x2a56
+    2a58:	d5 00       	j8 0x2a58
+    2a5a:	d5 00       	j8 0x2a5a
+    2a5c:	d5 00       	j8 0x2a5c
+    2a5e:	d5 00       	j8 0x2a5e
+    2a60:	ff ff       	or33 $r7, $r7
+    2a62:	ff ff       	or33 $r7, $r7
+    2a64:	ff ff       	or33 $r7, $r7
+    2a66:	ff ff       	or33 $r7, $r7
+    2a68:	ff ff       	or33 $r7, $r7
+    2a6a:	ff ff       	or33 $r7, $r7
+    2a6c:	ff ff       	or33 $r7, $r7
+    2a6e:	ff ff       	or33 $r7, $r7
+    2a70:	ff ff       	or33 $r7, $r7
+    2a72:	ff ff       	or33 $r7, $r7
+    2a74:	ff ff       	or33 $r7, $r7
+    2a76:	ff ff       	or33 $r7, $r7
+    2a78:	ff ff       	or33 $r7, $r7
+    2a7a:	ff ff       	or33 $r7, $r7
+    2a7c:	ff ff       	or33 $r7, $r7
+    2a7e:	ff ff       	or33 $r7, $r7
+    2a80:	ff ff       	or33 $r7, $r7
+    2a82:	ff ff       	or33 $r7, $r7
+    2a84:	ff ff       	or33 $r7, $r7
+    2a86:	ff ff       	or33 $r7, $r7
+    2a88:	ff ff       	or33 $r7, $r7
+    2a8a:	ff ff       	or33 $r7, $r7
+    2a8c:	ff ff       	or33 $r7, $r7
+    2a8e:	ff ff       	or33 $r7, $r7
+    2a90:	ff ff       	or33 $r7, $r7
+    2a92:	ff ff       	or33 $r7, $r7
+    2a94:	ff ff       	or33 $r7, $r7
+    2a96:	ff ff       	or33 $r7, $r7
+    2a98:	ff ff       	or33 $r7, $r7
+    2a9a:	ff ff       	or33 $r7, $r7
+    2a9c:	ff ff       	or33 $r7, $r7
+    2a9e:	ff ff       	or33 $r7, $r7
+    2aa0:	ff ff       	or33 $r7, $r7
+    2aa2:	ff ff       	or33 $r7, $r7
+    2aa4:	ff ff       	or33 $r7, $r7
+    2aa6:	ff ff       	or33 $r7, $r7
+    2aa8:	ff ff       	or33 $r7, $r7
+    2aaa:	ff ff       	or33 $r7, $r7
+    2aac:	ff ff       	or33 $r7, $r7
+    2aae:	ff ff       	or33 $r7, $r7
+    2ab0:	ff ff       	or33 $r7, $r7
+    2ab2:	ff ff       	or33 $r7, $r7
+    2ab4:	ff ff       	or33 $r7, $r7
+    2ab6:	ff ff       	or33 $r7, $r7
+    2ab8:	ff ff       	or33 $r7, $r7
+    2aba:	ff ff       	or33 $r7, $r7
+    2abc:	ff ff       	or33 $r7, $r7
+    2abe:	ff ff       	or33 $r7, $r7
+    2ac0:	ff ff       	or33 $r7, $r7
+    2ac2:	ff ff       	or33 $r7, $r7
+    2ac4:	ff ff       	or33 $r7, $r7
+    2ac6:	ff ff       	or33 $r7, $r7
+    2ac8:	ff ff       	or33 $r7, $r7
+    2aca:	ff ff       	or33 $r7, $r7
+    2acc:	ff ff       	or33 $r7, $r7
+    2ace:	ff ff       	or33 $r7, $r7
+    2ad0:	ff ff       	or33 $r7, $r7
+    2ad2:	ff ff       	or33 $r7, $r7
+    2ad4:	ff ff       	or33 $r7, $r7
+    2ad6:	ff ff       	or33 $r7, $r7
+    2ad8:	ff ff       	or33 $r7, $r7
+    2ada:	ff ff       	or33 $r7, $r7
+    2adc:	ff ff       	or33 $r7, $r7
+    2ade:	ff ff       	or33 $r7, $r7
+    2ae0:	ff ff       	or33 $r7, $r7
+    2ae2:	ff ff       	or33 $r7, $r7
+    2ae4:	ff ff       	or33 $r7, $r7
+    2ae6:	ff ff       	or33 $r7, $r7
+    2ae8:	ff ff       	or33 $r7, $r7
+    2aea:	ff ff       	or33 $r7, $r7
+    2aec:	ff ff       	or33 $r7, $r7
+    2aee:	ff ff       	or33 $r7, $r7
+    2af0:	ff ff       	or33 $r7, $r7
+    2af2:	ff ff       	or33 $r7, $r7
+    2af4:	ff ff       	or33 $r7, $r7
+    2af6:	ff ff       	or33 $r7, $r7
+    2af8:	ff ff       	or33 $r7, $r7
+    2afa:	ff ff       	or33 $r7, $r7
+    2afc:	ff ff       	or33 $r7, $r7
+    2afe:	ff ff       	or33 $r7, $r7
+    2b00:	ff ff       	or33 $r7, $r7
+    2b02:	ff ff       	or33 $r7, $r7
+    2b04:	ff ff       	or33 $r7, $r7
+    2b06:	ff ff       	or33 $r7, $r7
+    2b08:	ff ff       	or33 $r7, $r7
+    2b0a:	ff ff       	or33 $r7, $r7
+    2b0c:	ff ff       	or33 $r7, $r7
+    2b0e:	ff ff       	or33 $r7, $r7
+    2b10:	ff ff       	or33 $r7, $r7
+    2b12:	ff ff       	or33 $r7, $r7
+    2b14:	ff ff       	or33 $r7, $r7
+    2b16:	ff ff       	or33 $r7, $r7
+    2b18:	ff ff       	or33 $r7, $r7
+    2b1a:	ff ff       	or33 $r7, $r7
+    2b1c:	ff ff       	or33 $r7, $r7
+    2b1e:	ff ff       	or33 $r7, $r7
+    2b20:	ff ff       	or33 $r7, $r7
+    2b22:	ff ff       	or33 $r7, $r7
+    2b24:	ff ff       	or33 $r7, $r7
+    2b26:	ff ff       	or33 $r7, $r7
+    2b28:	ff ff       	or33 $r7, $r7
+    2b2a:	ff ff       	or33 $r7, $r7
+    2b2c:	ff ff       	or33 $r7, $r7
+    2b2e:	ff ff       	or33 $r7, $r7
+    2b30:	ff ff       	or33 $r7, $r7
+    2b32:	ff ff       	or33 $r7, $r7
+    2b34:	ff ff       	or33 $r7, $r7
+    2b36:	ff ff       	or33 $r7, $r7
+    2b38:	ff ff       	or33 $r7, $r7
+    2b3a:	ff ff       	or33 $r7, $r7
+    2b3c:	ff ff       	or33 $r7, $r7
+    2b3e:	ff ff       	or33 $r7, $r7
+    2b40:	ff ff       	or33 $r7, $r7
+    2b42:	ff ff       	or33 $r7, $r7
+    2b44:	ff ff       	or33 $r7, $r7
+    2b46:	ff ff       	or33 $r7, $r7
+    2b48:	ff ff       	or33 $r7, $r7
+    2b4a:	ff ff       	or33 $r7, $r7
+    2b4c:	ff ff       	or33 $r7, $r7
+    2b4e:	ff ff       	or33 $r7, $r7
+    2b50:	ff ff       	or33 $r7, $r7
+    2b52:	ff ff       	or33 $r7, $r7
+    2b54:	ff ff       	or33 $r7, $r7
+    2b56:	ff ff       	or33 $r7, $r7
+    2b58:	ff ff       	or33 $r7, $r7
+    2b5a:	ff ff       	or33 $r7, $r7
+    2b5c:	ff ff       	or33 $r7, $r7
+    2b5e:	ff ff       	or33 $r7, $r7
+    2b60:	ff ff       	or33 $r7, $r7
+    2b62:	ff ff       	or33 $r7, $r7
+    2b64:	ff ff       	or33 $r7, $r7
+    2b66:	ff ff       	or33 $r7, $r7
+    2b68:	ff ff       	or33 $r7, $r7
+    2b6a:	ff ff       	or33 $r7, $r7
+    2b6c:	ff ff       	or33 $r7, $r7
+    2b6e:	ff ff       	or33 $r7, $r7
+    2b70:	ff ff       	or33 $r7, $r7
+    2b72:	ff ff       	or33 $r7, $r7
+    2b74:	ff ff       	or33 $r7, $r7
+    2b76:	ff ff       	or33 $r7, $r7
+    2b78:	ff ff       	or33 $r7, $r7
+    2b7a:	ff ff       	or33 $r7, $r7
+    2b7c:	ff ff       	or33 $r7, $r7
+    2b7e:	ff ff       	or33 $r7, $r7
+    2b80:	ff ff       	or33 $r7, $r7
+    2b82:	ff ff       	or33 $r7, $r7
+    2b84:	ff ff       	or33 $r7, $r7
+    2b86:	ff ff       	or33 $r7, $r7
+    2b88:	ff ff       	or33 $r7, $r7
+    2b8a:	ff ff       	or33 $r7, $r7
+    2b8c:	ff ff       	or33 $r7, $r7
+    2b8e:	ff ff       	or33 $r7, $r7
+    2b90:	ff ff       	or33 $r7, $r7
+    2b92:	ff ff       	or33 $r7, $r7
+    2b94:	ff ff       	or33 $r7, $r7
+    2b96:	ff ff       	or33 $r7, $r7
+    2b98:	ff ff       	or33 $r7, $r7
+    2b9a:	ff ff       	or33 $r7, $r7
+    2b9c:	ff ff       	or33 $r7, $r7
+    2b9e:	ff ff       	or33 $r7, $r7
+    2ba0:	ff ff       	or33 $r7, $r7
+    2ba2:	ff ff       	or33 $r7, $r7
+    2ba4:	ff ff       	or33 $r7, $r7
+    2ba6:	ff ff       	or33 $r7, $r7
+    2ba8:	ff ff       	or33 $r7, $r7
+    2baa:	ff ff       	or33 $r7, $r7
+    2bac:	ff ff       	or33 $r7, $r7
+    2bae:	ff ff       	or33 $r7, $r7
+    2bb0:	ff ff       	or33 $r7, $r7
+    2bb2:	ff ff       	or33 $r7, $r7
+    2bb4:	ff ff       	or33 $r7, $r7
+    2bb6:	ff ff       	or33 $r7, $r7
+    2bb8:	ff ff       	or33 $r7, $r7
+    2bba:	ff ff       	or33 $r7, $r7
+    2bbc:	ff ff       	or33 $r7, $r7
+    2bbe:	ff ff       	or33 $r7, $r7
+    2bc0:	ff ff       	or33 $r7, $r7
+    2bc2:	ff ff       	or33 $r7, $r7
+    2bc4:	ff ff       	or33 $r7, $r7
+    2bc6:	ff ff       	or33 $r7, $r7
+    2bc8:	ff ff       	or33 $r7, $r7
+    2bca:	ff ff       	or33 $r7, $r7
+    2bcc:	ff ff       	or33 $r7, $r7
+    2bce:	ff ff       	or33 $r7, $r7
+    2bd0:	ff ff       	or33 $r7, $r7
+    2bd2:	ff ff       	or33 $r7, $r7
+    2bd4:	ff ff       	or33 $r7, $r7
+    2bd6:	ff ff       	or33 $r7, $r7
+    2bd8:	ff ff       	or33 $r7, $r7
+    2bda:	ff ff       	or33 $r7, $r7
+    2bdc:	ff ff       	or33 $r7, $r7
+    2bde:	ff ff       	or33 $r7, $r7
+    2be0:	ff ff       	or33 $r7, $r7
+    2be2:	ff ff       	or33 $r7, $r7
+    2be4:	ff ff       	or33 $r7, $r7
+    2be6:	ff ff       	or33 $r7, $r7
+    2be8:	ff ff       	or33 $r7, $r7
+    2bea:	ff ff       	or33 $r7, $r7
+    2bec:	ff ff       	or33 $r7, $r7
+    2bee:	ff ff       	or33 $r7, $r7
+    2bf0:	ff ff       	or33 $r7, $r7
+    2bf2:	ff ff       	or33 $r7, $r7
+    2bf4:	ff ff       	or33 $r7, $r7
+    2bf6:	ff ff       	or33 $r7, $r7
+    2bf8:	ff ff       	or33 $r7, $r7
+    2bfa:	ff ff       	or33 $r7, $r7
+    2bfc:	ff ff       	or33 $r7, $r7
+    2bfe:	ff ff       	or33 $r7, $r7
+    2c00:	ff ff       	or33 $r7, $r7
+    2c02:	ff ff       	or33 $r7, $r7
+    2c04:	ff ff       	or33 $r7, $r7
+    2c06:	ff ff       	or33 $r7, $r7
+    2c08:	ff ff       	or33 $r7, $r7
+    2c0a:	ff ff       	or33 $r7, $r7
+    2c0c:	ff ff       	or33 $r7, $r7
+    2c0e:	ff ff       	or33 $r7, $r7
+    2c10:	ff ff       	or33 $r7, $r7
+    2c12:	ff ff       	or33 $r7, $r7
+    2c14:	ff ff       	or33 $r7, $r7
+    2c16:	ff ff       	or33 $r7, $r7
+    2c18:	ff ff       	or33 $r7, $r7
+    2c1a:	ff ff       	or33 $r7, $r7
+    2c1c:	ff ff       	or33 $r7, $r7
+    2c1e:	ff ff       	or33 $r7, $r7
+    2c20:	ff ff       	or33 $r7, $r7
+    2c22:	ff ff       	or33 $r7, $r7
+    2c24:	ff ff       	or33 $r7, $r7
+    2c26:	ff ff       	or33 $r7, $r7
+    2c28:	ff ff       	or33 $r7, $r7
+    2c2a:	ff ff       	or33 $r7, $r7
+    2c2c:	ff ff       	or33 $r7, $r7
+    2c2e:	ff ff       	or33 $r7, $r7
+    2c30:	ff ff       	or33 $r7, $r7
+    2c32:	ff ff       	or33 $r7, $r7
+    2c34:	ff ff       	or33 $r7, $r7
+    2c36:	ff ff       	or33 $r7, $r7
+    2c38:	ff ff       	or33 $r7, $r7
+    2c3a:	ff ff       	or33 $r7, $r7
+    2c3c:	ff ff       	or33 $r7, $r7
+    2c3e:	ff ff       	or33 $r7, $r7
+    2c40:	ff ff       	or33 $r7, $r7
+    2c42:	ff ff       	or33 $r7, $r7
+    2c44:	ff ff       	or33 $r7, $r7
+    2c46:	ff ff       	or33 $r7, $r7
+    2c48:	ff ff       	or33 $r7, $r7
+    2c4a:	ff ff       	or33 $r7, $r7
+    2c4c:	ff ff       	or33 $r7, $r7
+    2c4e:	ff ff       	or33 $r7, $r7
+    2c50:	ff ff       	or33 $r7, $r7
+    2c52:	ff ff       	or33 $r7, $r7
+    2c54:	ff ff       	or33 $r7, $r7
+    2c56:	ff ff       	or33 $r7, $r7
+    2c58:	ff ff       	or33 $r7, $r7
+    2c5a:	ff ff       	or33 $r7, $r7
+    2c5c:	ff ff       	or33 $r7, $r7
+    2c5e:	ff ff       	or33 $r7, $r7
+    2c60:	ff ff       	or33 $r7, $r7
+    2c62:	ff ff       	or33 $r7, $r7
+    2c64:	ff ff       	or33 $r7, $r7
+    2c66:	ff ff       	or33 $r7, $r7
+    2c68:	ff ff       	or33 $r7, $r7
+    2c6a:	ff ff       	or33 $r7, $r7
+    2c6c:	ff ff       	or33 $r7, $r7
+    2c6e:	ff ff       	or33 $r7, $r7
+    2c70:	ff ff       	or33 $r7, $r7
+    2c72:	ff ff       	or33 $r7, $r7
+    2c74:	ff ff       	or33 $r7, $r7
+    2c76:	ff ff       	or33 $r7, $r7
+    2c78:	ff ff       	or33 $r7, $r7
+    2c7a:	ff ff       	or33 $r7, $r7
+    2c7c:	ff ff       	or33 $r7, $r7
+    2c7e:	ff ff       	or33 $r7, $r7
+    2c80:	ff ff       	or33 $r7, $r7
+    2c82:	ff ff       	or33 $r7, $r7
+    2c84:	ff ff       	or33 $r7, $r7
+    2c86:	ff ff       	or33 $r7, $r7
+    2c88:	ff ff       	or33 $r7, $r7
+    2c8a:	ff ff       	or33 $r7, $r7
+    2c8c:	ff ff       	or33 $r7, $r7
+    2c8e:	ff ff       	or33 $r7, $r7
+    2c90:	ff ff       	or33 $r7, $r7
+    2c92:	ff ff       	or33 $r7, $r7
+    2c94:	ff ff       	or33 $r7, $r7
+    2c96:	ff ff       	or33 $r7, $r7
+    2c98:	ff ff       	or33 $r7, $r7
+    2c9a:	ff ff       	or33 $r7, $r7
+    2c9c:	ff ff       	or33 $r7, $r7
+    2c9e:	ff ff       	or33 $r7, $r7
+    2ca0:	ff ff       	or33 $r7, $r7
+    2ca2:	ff ff       	or33 $r7, $r7
+    2ca4:	ff ff       	or33 $r7, $r7
+    2ca6:	ff ff       	or33 $r7, $r7
+    2ca8:	ff ff       	or33 $r7, $r7
+    2caa:	ff ff       	or33 $r7, $r7
+    2cac:	ff ff       	or33 $r7, $r7
+    2cae:	ff ff       	or33 $r7, $r7
+    2cb0:	ff ff       	or33 $r7, $r7
+    2cb2:	ff ff       	or33 $r7, $r7
+    2cb4:	ff ff       	or33 $r7, $r7
+    2cb6:	ff ff       	or33 $r7, $r7
+    2cb8:	ff ff       	or33 $r7, $r7
+    2cba:	ff ff       	or33 $r7, $r7
+    2cbc:	ff ff       	or33 $r7, $r7
+    2cbe:	ff ff       	or33 $r7, $r7
+    2cc0:	ff ff       	or33 $r7, $r7
+    2cc2:	ff ff       	or33 $r7, $r7
+    2cc4:	ff ff       	or33 $r7, $r7
+    2cc6:	ff ff       	or33 $r7, $r7
+    2cc8:	ff ff       	or33 $r7, $r7
+    2cca:	ff ff       	or33 $r7, $r7
+    2ccc:	ff ff       	or33 $r7, $r7
+    2cce:	ff ff       	or33 $r7, $r7
+    2cd0:	ff ff       	or33 $r7, $r7
+    2cd2:	ff ff       	or33 $r7, $r7
+    2cd4:	ff ff       	or33 $r7, $r7
+    2cd6:	ff ff       	or33 $r7, $r7
+    2cd8:	ff ff       	or33 $r7, $r7
+    2cda:	ff ff       	or33 $r7, $r7
+    2cdc:	ff ff       	or33 $r7, $r7
+    2cde:	ff ff       	or33 $r7, $r7
+    2ce0:	ff ff       	or33 $r7, $r7
+    2ce2:	ff ff       	or33 $r7, $r7
+    2ce4:	ff ff       	or33 $r7, $r7
+    2ce6:	ff ff       	or33 $r7, $r7
+    2ce8:	ff ff       	or33 $r7, $r7
+    2cea:	ff ff       	or33 $r7, $r7
+    2cec:	ff ff       	or33 $r7, $r7
+    2cee:	ff ff       	or33 $r7, $r7
+    2cf0:	ff ff       	or33 $r7, $r7
+    2cf2:	ff ff       	or33 $r7, $r7
+    2cf4:	ff ff       	or33 $r7, $r7
+    2cf6:	ff ff       	or33 $r7, $r7
+    2cf8:	ff ff       	or33 $r7, $r7
+    2cfa:	ff ff       	or33 $r7, $r7
+    2cfc:	ff ff       	or33 $r7, $r7
+    2cfe:	ff ff       	or33 $r7, $r7
+    2d00:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,42 @@
+    a1a0:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    a1a2:	81 41       	mov55 $r10, $r1
+    a1a4:	84 21       	movi55 $r1, #1
+    a1a6:	81 20       	mov55 $r9, $r0
+    a1a8:	80 e2       	mov55 $r7, $r2
+    a1aa:	49 ff fe 2c 	jal	0x9e02
+    a1ae:	c0 31       	beqz38 $r0, 0xa210
+    a1b0:	fa 3c       	movpi45 $r1, #0x2c
+    a1b2:	44 01 99 e0 	movi	$r0, #0x199e0
+    a1b6:	42 04 84 73 	maddr32	$r0, $r9, $r1
+    a1ba:	a0 41       	lwi333 $r1, [$r0 + #4]
+    a1bc:	10 a0 80 00 	sbi	$r10, [$r1 + #0]
+    a1c0:	a0 42       	lwi333 $r1, [$r0 + #8]
+    a1c2:	af c8       	sbi333 $r7, [$r1 + #0]
+    a1c4:	a1 c3       	lwi333 $r7, [$r0 + #0xc]
+    a1c6:	b4 00       	lwi450 $r0, [$r0]
+    a1c8:	84 3e       	movi55 $r1, #-2
+    a1ca:	ae 78       	sbi333 $r1, [$r7 + #0]
+    a1cc:	44 10 00 44 	movi	$r1, #0x44
+    a1d0:	ae 40       	sbi333 $r1, [$r0 + #0]
+    a1d2:	fa 0a       	movpi45 $r0, #0x1a
+    a1d4:	49 00 00 76 	jal	0xa2c0
+    a1d8:	49 00 00 81 	jal	0xa2da
+    a1dc:	c8 0c       	bnez38 $r0, 0xa1f4
+    a1de:	a6 78       	lbi333 $r1, [$r7 + #0]
+    a1e0:	96 48       	zeb33 $r1, $r1
+    a1e2:	54 00 80 7e 	andi	$r0, $r1, #0x7e
+    a1e6:	c0 f9       	beqz38 $r0, 0xa1d8
+    a1e8:	54 60 80 7c 	andi	$r6, $r1, #0x7c
+    a1ec:	c6 09       	beqz38 $r6, 0xa1fe
+    a1ee:	54 10 80 18 	andi	$r1, $r1, #0x18
+    a1f2:	c1 04       	beqz38 $r1, 0xa1fa
+    a1f4:	80 09       	mov55 $r0, $r9
+    a1f6:	49 ff fd 7e 	jal	0x9cf2
+    a1fa:	44 60 00 ee 	movi	$r6, #0xee
+    a1fe:	49 00 00 68 	jal	0xa2ce
+    a202:	50 63 7f 12 	addi	$r6, $r6, #-238
+    a206:	84 00       	movi55 $r0, #0
+    a208:	84 3e       	movi55 $r1, #-2
+    a20a:	40 00 18 06 	slt	$r0, $r0, $r6
+    a20e:	ae 78       	sbi333 $r1, [$r7 + #0]
+    a210:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}

@@ -1,0 +1,58 @@
+    3cfa:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    3cfc:	f0 81       	swi37.sp $r0, [ + #4]
+    3cfe:	2e 00 04 58 	lbi.gp	$r0, [ + #0x458]
+    3d02:	c0 44       	beqz38 $r0, 0x3d8a
+    3d04:	2e 00 04 5d 	lbi.gp	$r0, [ + #0x45d]
+    3d08:	3e 48 04 5c 	addi.gp	$r4, #0x45c
+    3d0c:	5a 00 05 05 	beqc	$r0, #5, 0x3d16
+    3d10:	5a 00 07 1d 	beqc	$r0, #7, 0x3d4a
+    3d14:	d5 42       	j8 0x3d98
+    3d16:	2e 00 04 61 	lbi.gp	$r0, [ + #0x461]
+    3d1a:	e6 0b       	slti45 $r0, #0xb
+    3d1c:	e9 04       	bnezs8 0x3d24
+    3d1e:	84 0a       	movi55 $r0, #0xa
+    3d20:	3e 00 04 61 	sbi.gp	$r0, [ + #0x461]
+    3d24:	2e 10 04 60 	lbi.gp	$r1, [ + #0x460]
+    3d28:	2e 00 04 5f 	lbi.gp	$r0, [ + #0x45f]
+    3d2c:	2e 20 04 5e 	lbi.gp	$r2, [ + #0x45e]
+    3d30:	40 00 20 08 	slli	$r0, $r0, #8
+    3d34:	40 10 c0 08 	slli	$r1, $r1, #0x10
+    3d38:	88 20       	add45 $r1, $r0
+    3d3a:	88 22       	add45 $r1, $r2
+    3d3c:	3e 08 04 62 	addi.gp	$r0, #0x462
+    3d40:	2e 20 04 61 	lbi.gp	$r2, [ + #0x461]
+    3d44:	49 ff ff 18 	jal	0x3b74
+    3d48:	d5 28       	j8 0x3d98
+    3d4a:	2e 00 04 61 	lbi.gp	$r0, [ + #0x461]
+    3d4e:	e6 0b       	slti45 $r0, #0xb
+    3d50:	e9 04       	bnezs8 0x3d58
+    3d52:	84 0a       	movi55 $r0, #0xa
+    3d54:	3e 00 04 61 	sbi.gp	$r0, [ + #0x461]
+    3d58:	2e 10 04 60 	lbi.gp	$r1, [ + #0x460]
+    3d5c:	2e 00 04 61 	lbi.gp	$r0, [ + #0x461]
+    3d60:	40 20 c0 08 	slli	$r2, $r1, #0x10
+    3d64:	2e 10 04 5f 	lbi.gp	$r1, [ + #0x45f]
+    3d68:	40 10 a0 08 	slli	$r1, $r1, #8
+    3d6c:	88 22       	add45 $r1, $r2
+    3d6e:	2e 20 04 5e 	lbi.gp	$r2, [ + #0x45e]
+    3d72:	88 22       	add45 $r1, $r2
+    3d74:	80 41       	mov55 $r2, $r1
+    3d76:	8e 01       	subi45 $r0, #1
+    3d78:	96 00       	zeb33 $r0, $r0
+    3d7a:	5a 00 ff 0f 	beqc	$r0, #0xff, 0x3d98
+    3d7e:	9a d1       	sub333 $r3, $r2, $r1
+    3d80:	a7 50       	lbi333 $r5, [$r2 + #0]
+    3d82:	88 64       	add45 $r3, $r4
+    3d84:	8c 41       	addi45 $r2, #1
+    3d86:	af 5e       	sbi333 $r5, [$r3 + #6]
+    3d88:	d5 f7       	j8 0x3d76
+    3d8a:	3e 08 04 5d 	addi.gp	$r0, #0x45d
+    3d8e:	44 10 00 ff 	movi	$r1, #0xff
+    3d92:	fa 50       	movpi45 $r2, #0x20
+    3d94:	49 ff fe fa 	jal	0x3b88
+    3d98:	f0 01       	lwi37.sp $r0, [ + #4]
+    3d9a:	3e 18 04 5c 	addi.gp	$r1, #0x45c
+    3d9e:	fa 50       	movpi45 $r2, #0x20
+    3da0:	49 ff fe ea 	jal	0x3b74
+    3da4:	fa 10       	movpi45 $r0, #0x20
+    3da6:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

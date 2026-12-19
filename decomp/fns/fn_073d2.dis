@@ -1,0 +1,2 @@
+    73d2:	44 00 00 ff 	movi	$r0, #0xff
+    73d6:	dd 9e       	ret5 $lp

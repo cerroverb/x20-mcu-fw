@@ -1,0 +1,50 @@
+    3190:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    3192:	46 40 0f 01 	sethi	$r4, #0xf01
+    3196:	44 50 00 7f 	movi	$r5, #0x7f
+    319a:	10 52 00 3e 	sbi	$r5, [$r4 + #0x3e]
+    319e:	84 df       	movi55 $r6, #-1
+    31a0:	84 be       	movi55 $r5, #-2
+    31a2:	10 62 00 3d 	sbi	$r6, [$r4 + #0x3d]
+    31a6:	50 72 00 3c 	addi	$r7, $r4, #0x3c
+    31aa:	10 52 00 3c 	sbi	$r5, [$r4 + #0x3c]
+    31ae:	85 1d       	movi55 $r8, #-3
+    31b0:	10 62 00 3b 	sbi	$r6, [$r4 + #0x3b]
+    31b4:	85 45       	movi55 $r10, #5
+    31b6:	50 42 00 3f 	addi	$r4, $r4, #0x3f
+    31ba:	80 c5       	mov55 $r6, $r5
+    31bc:	85 20       	movi55 $r9, #0
+    31be:	10 83 80 00 	sbi	$r8, [$r7 + #0]
+    31c2:	10 a2 00 00 	sbi	$r10, [$r4 + #0]
+    31c6:	a7 60       	lbi333 $r5, [$r4 + #0]
+    31c8:	af b8       	sbi333 $r6, [$r7 + #0]
+    31ca:	97 46       	bmski33 $r5, #0
+    31cc:	10 92 00 00 	sbi	$r9, [$r4 + #0]
+    31d0:	cd f7       	bnez38 $r5, 0x31be
+    31d2:	84 dd       	movi55 $r6, #-3
+    31d4:	af b8       	sbi333 $r6, [$r7 + #0]
+    31d6:	84 cb       	movi55 $r6, #0xb
+    31d8:	af a0       	sbi333 $r6, [$r4 + #0]
+    31da:	ae 20       	sbi333 $r0, [$r4 + #0]
+    31dc:	46 00 00 80 	sethi	$r0, #0x80
+    31e0:	ae 60       	sbi333 $r1, [$r4 + #0]
+    31e2:	50 00 0b 00 	addi	$r0, $r0, #0xb00
+    31e6:	ae a0       	sbi333 $r2, [$r4 + #0]
+    31e8:	af 60       	sbi333 $r5, [$r4 + #0]
+    31ea:	50 10 75 00 	addi	$r1, $r0, #-2816
+    31ee:	96 49       	zeh33 $r1, $r1
+    31f0:	e2 23       	slt45 $r1, $r3
+    31f2:	46 10 0f 01 	sethi	$r1, #0xf01
+    31f6:	e8 0b       	beqzs8 0x320c
+    31f8:	a6 60       	lbi333 $r1, [$r4 + #0]
+    31fa:	18 10 00 01 	sbi.bi	$r1, [$r0], #1
+    31fe:	40 00 00 09 	nop
+    3202:	40 00 00 09 	nop
+    3206:	40 00 00 09 	nop
+    320a:	d5 f0       	j8 0x31ea
+    320c:	84 1e       	movi55 $r0, #-2
+    320e:	10 00 80 3c 	sbi	$r0, [$r1 + #0x3c]
+    3212:	84 00       	movi55 $r0, #0
+    3214:	10 00 80 3f 	sbi	$r0, [$r1 + #0x3f]
+    3218:	10 00 80 3e 	sbi	$r0, [$r1 + #0x3e]
+    321c:	10 00 80 3d 	sbi	$r0, [$r1 + #0x3d]
+    3220:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}

@@ -1,0 +1,6 @@
+    4d6c:	46 00 0f 02 	sethi	$r0, #0xf02
+    4d70:	00 00 0f 41 	lbi	$r0, [$r0 + #0xf41]
+    4d74:	92 03       	srli45 $r0, #3
+    4d76:	fe 03       	not33 $r0, $r0
+    4d78:	96 06       	bmski33 $r0, #0
+    4d7a:	dd 9e       	ret5 $lp

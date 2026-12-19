@@ -1,0 +1,5 @@
+    85f2:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    85f4:	49 ff f2 85 	jal	0x6afe
+    85f8:	84 04       	movi55 $r0, #4
+    85fa:	49 00 7d d2 	jal	0x1819e
+    85fe:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

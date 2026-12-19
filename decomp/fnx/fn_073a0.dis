@@ -1,0 +1,21 @@
+    73a0:	dd 9e       	ret5 $lp
+    73a2:	dd 9e       	ret5 $lp
+    73a4:	dd 9e       	ret5 $lp
+    73a6:	dd 9e       	ret5 $lp
+    73a8:	dd 9e       	ret5 $lp
+    73aa:	dd 9e       	ret5 $lp
+    73ac:	dd 9e       	ret5 $lp
+    73ae:	dd 9e       	ret5 $lp
+    73b0:	dd 9e       	ret5 $lp
+    73b2:	dd 9e       	ret5 $lp
+    73b4:	dd 9e       	ret5 $lp
+    73b6:	dd 9e       	ret5 $lp
+    73b8:	dd 9e       	ret5 $lp
+    73ba:	dd 9e       	ret5 $lp
+    73bc:	dd 9e       	ret5 $lp
+    73be:	dd 9e       	ret5 $lp
+    73c0:	dd 9e       	ret5 $lp
+    73c2:	dd 9e       	ret5 $lp
+    73c4:	dd 9e       	ret5 $lp
+    73c6:	dd 9e       	ret5 $lp
+    73c8:	84 00       	movi55 $r0, #0

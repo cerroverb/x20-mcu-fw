@@ -1,0 +1,2 @@
+    7140:	dd 9e       	ret5 $lp
+    7142:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}

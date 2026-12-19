@@ -1,0 +1,15 @@
+    6386:	46 00 00 80 	sethi	$r0, #0x80
+    638a:	00 10 0b d0 	lbi	$r1, [$r0 + #0xbd0]
+    638e:	5a 18 01 0d 	bnec	$r1, #1, 0x63a8
+    6392:	00 10 0b d2 	lbi	$r1, [$r0 + #0xbd2]
+    6396:	10 10 0a 9b 	sbi	$r1, [$r0 + #0xa9b]
+    639a:	00 10 0b d3 	lbi	$r1, [$r0 + #0xbd3]
+    639e:	10 10 0a 9c 	sbi	$r1, [$r0 + #0xa9c]
+    63a2:	00 10 0b d4 	lbi	$r1, [$r0 + #0xbd4]
+    63a6:	d5 07       	j8 0x63b4
+    63a8:	84 3f       	movi55 $r1, #-1
+    63aa:	10 10 0a 9b 	sbi	$r1, [$r0 + #0xa9b]
+    63ae:	84 20       	movi55 $r1, #0
+    63b0:	10 10 0a 9c 	sbi	$r1, [$r0 + #0xa9c]
+    63b4:	10 10 0a 9d 	sbi	$r1, [$r0 + #0xa9d]
+    63b8:	dd 9e       	ret5 $lp

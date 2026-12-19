@@ -1,0 +1,15 @@
+   12fae:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+   12fb0:	5a 08 01 09 	bnec	$r0, #1, 0x12fc2
+   12fb4:	10 0f 80 04 	sbi	$r0, [$sp + #4]
+   12fb8:	46 00 00 80 	sethi	$r0, #0x80
+   12fbc:	00 00 01 0e 	lbi	$r0, [$r0 + #0x10e]
+   12fc0:	d5 06       	j8 0x12fcc
+   12fc2:	5a 08 02 07 	bnec	$r0, #2, 0x12fd0
+   12fc6:	10 0f 80 04 	sbi	$r0, [$sp + #4]
+   12fca:	84 00       	movi55 $r0, #0
+   12fcc:	10 0f 80 05 	sbi	$r0, [$sp + #5]
+   12fd0:	44 03 c0 c0 	movi	$r0, #0x3c0c0
+   12fd4:	84 22       	movi55 $r1, #2
+   12fd6:	b0 81       	addri36.sp $r2, #4
+   12fd8:	49 ff 99 8a 	jal	0x62ec
+   12fdc:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

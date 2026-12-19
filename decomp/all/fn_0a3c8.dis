@@ -1,0 +1,7 @@
+    a3c8:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    a3ca:	f0 81       	swi37.sp $r0, [ + #4]
+    a3cc:	49 ff f6 e4 	jal	0x9194
+    a3d0:	f0 01       	lwi37.sp $r0, [ + #4]
+    a3d2:	49 ff ff ee 	jal	0xa3ae
+    a3d6:	49 ff f6 cd 	jal	0x9170
+    a3da:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

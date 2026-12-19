@@ -1,0 +1,34 @@
+    cf6a:	44 33 fc 00 	movi	$r3, #0x3fc00
+    cf6e:	99 01       	add333 $r4, $r0, $r1
+    cf70:	00 31 80 19 	lbi	$r3, [$r3 + #0x19]
+    cf74:	40 31 a8 08 	slli	$r3, $r3, #0xa
+    cf78:	e2 64       	slt45 $r3, $r4
+    cf7a:	e9 24       	bnezs8 0xcfc2
+    cf7c:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    cf7e:	50 60 a0 00 	addi	$r6, $r1, #0x2000
+    cf82:	80 e0       	mov55 $r7, $r0
+    cf84:	81 22       	mov55 $r9, $r2
+    cf86:	49 ff e1 0d 	jal	0x91a0
+    cf8a:	54 03 03 ff 	andi	$r0, $r6, #0x3ff
+    cf8e:	c8 04       	bnez38 $r0, 0xcf96
+    cf90:	80 06       	mov55 $r0, $r6
+    cf92:	49 ff 98 b7 	jal	0x100
+    cf96:	80 27       	mov55 $r1, $r7
+    cf98:	80 06       	mov55 $r0, $r6
+    cf9a:	80 49       	mov55 $r2, $r9
+    cf9c:	49 ff 99 4e 	jal	0x238
+    cfa0:	49 ff e0 f0 	jal	0x9180
+    cfa4:	80 29       	mov55 $r1, $r9
+    cfa6:	40 00 a4 01 	sub	$r0, $r1, $r9
+    cfaa:	96 00       	zeb33 $r0, $r0
+    cfac:	e2 07       	slt45 $r0, $r7
+    cfae:	e8 08       	beqzs8 0xcfbe
+    cfb0:	08 53 00 01 	lbi.bi	$r5, [$r6], #1
+    cfb4:	08 00 80 01 	lbi.bi	$r0, [$r1], #1
+    cfb8:	d0 f7       	beqs38 $r0, 0xcfa6
+    cfba:	84 04       	movi55 $r0, #4
+    cfbc:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    cfbe:	84 00       	movi55 $r0, #0
+    cfc0:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    cfc2:	84 02       	movi55 $r0, #2
+    cfc4:	dd 9e       	ret5 $lp

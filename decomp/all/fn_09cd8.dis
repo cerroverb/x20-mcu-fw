@@ -1,0 +1,9 @@
+    9cd8:	46 10 0f 01 	sethi	$r1, #0xf01
+    9cdc:	00 10 86 f6 	lbi	$r1, [$r1 + #0x6f6]
+    9ce0:	96 4a       	seb33 $r1, $r1
+    9ce2:	4e 14 00 06 	bgez	$r1, 0x9cee
+    9ce6:	8e 02       	subi45 $r0, #2
+    9ce8:	5c 00 00 01 	slti	$r0, $r0, #1
+    9cec:	dd 9e       	ret5 $lp
+    9cee:	84 00       	movi55 $r0, #0
+    9cf0:	dd 9e       	ret5 $lp

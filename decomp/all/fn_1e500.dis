@@ -1,0 +1,27 @@
+   1e500:	fc 21       	push25 $r8, #8    ! {$r6~$r8, $fp, $gp, $lp}
+   1e502:	80 c0       	mov55 $r6, $r0
+   1e504:	84 e0       	movi55 $r7, #0
+   1e506:	84 01       	movi55 $r0, #1
+   1e508:	80 26       	mov55 $r1, $r6
+   1e50a:	10 7f 80 04 	sbi	$r7, [$sp + #4]
+   1e50e:	49 ff ff dd 	jal	0x1e4c8
+   1e512:	c0 17       	beqz38 $r0, 0x1e540
+   1e514:	84 03       	movi55 $r0, #3
+   1e516:	10 03 00 47 	sbi	$r0, [$r6 + #0x47]
+   1e51a:	84 20       	movi55 $r1, #0
+   1e51c:	b0 01       	addri36.sp $r0, #4
+   1e51e:	84 41       	movi55 $r2, #1
+   1e520:	80 61       	mov55 $r3, $r1
+   1e522:	80 86       	mov55 $r4, $r6
+   1e524:	49 ff ff 8d 	jal	0x1e43e
+   1e528:	c0 0c       	beqz38 $r0, 0x1e540
+   1e52a:	a6 72       	lbi333 $r1, [$r6 + #2]
+   1e52c:	c1 06       	beqz38 $r1, 0x1e538
+   1e52e:	46 00 0f 02 	sethi	$r0, #0xf02
+   1e532:	10 10 0f 54 	sbi	$r1, [$r0 + #0xf54]
+   1e536:	af f2       	sbi333 $r7, [$r6 + #2]
+   1e538:	49 ff ff 44 	jal	0x1e3c0
+   1e53c:	84 01       	movi55 $r0, #1
+   1e53e:	d5 02       	j8 0x1e542
+   1e540:	84 00       	movi55 $r0, #0
+   1e542:	fc a1       	pop25 $r8, #8    ! {$r6~$r8, $fp, $gp, $lp}

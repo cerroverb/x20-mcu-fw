@@ -1,0 +1,3 @@
+    9526:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    9528:	49 ff ef 3a 	jal	0x739c
+    952c:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

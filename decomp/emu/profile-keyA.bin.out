@@ -1,0 +1,173 @@
+CALLOTHER dsb
+CALL call 0x685e | r0=532480 steps=2724986 div=8 mul=2
+CALL call 0x123f0 1 0x83d00 | r0=532548 steps=114 div=5 mul=6
+CALL call 0x123f0 2 0x83d00 | r0=532556 steps=114 div=5 mul=6
+CALL profile 0x7054 | r0=1 steps=2768 div=66 mul=32
+PROF ram:00012a64 from ram:00007070 | steps=2307 div=66
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=30 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=176 div=0
+CALL profile 0x7054 | r0=1 steps=2890 div=73 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2497 div=73
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=104 div=0
+PROF ram:00018906 from ram:000070ac | steps=6 div=0
+CALL profile 0x7054 | r0=1 steps=3091 div=77 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2715 div=77
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=3281 div=77 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2905 div=77
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=2855 div=79 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2479 div=79
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=3032 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2656 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=3139 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2763 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=2957 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2581 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=2789 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2413 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=3317 div=82 mul=34
+PROF ram:00012a64 from ram:00007070 | steps=2902 div=82
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=20 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=144 div=0
+CALL profile 0x7054 | r0=1 steps=3143 div=82 mul=34
+PROF ram:00012a64 from ram:00007070 | steps=2728 div=82
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=20 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=144 div=0
+CALL profile 0x7054 | r0=1 steps=2913 div=82 mul=34
+PROF ram:00012a64 from ram:00007070 | steps=2541 div=82
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=20 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=2819 div=82 mul=34
+PROF ram:00012a64 from ram:00007070 | steps=2401 div=82
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=20 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=147 div=0
+CALL profile 0x7054 | r0=1 steps=2992 div=82 mul=34
+PROF ram:00012a64 from ram:00007070 | steps=2579 div=82
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=18 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=144 div=0
+CALL profile 0x7054 | r0=1 steps=3113 div=82 mul=34
+PROF ram:00012a64 from ram:00007070 | steps=2743 div=82
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=18 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=3334 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2915 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=144 div=0
+CALL profile 0x7054 | r0=1 steps=2994 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2618 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=3024 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2648 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=3290 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2914 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=2929 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2553 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=2926 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2550 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=3269 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2893 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=2986 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2610 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0
+CALL profile 0x7054 | r0=1 steps=3026 div=81 mul=33
+PROF ram:00012a64 from ram:00007070 | steps=2650 div=81
+PROF ram:00012e1e from ram:00007074 | steps=139 div=0
+PROF ram:00013a9a from ram:00007084 | steps=24 div=0
+PROF ram:00013da4 from ram:0000707c | steps=43 div=0
+PROF ram:00014276 from ram:00007080 | steps=44 div=0
+PROF ram:0001464a from ram:00007078 | steps=101 div=0

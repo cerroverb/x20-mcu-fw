@@ -1,0 +1,11 @@
+    efdc:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    efde:	3e 38 04 ac 	addi.gp	$r3, #0x4ac
+    efe2:	f0 81       	swi37.sp $r0, [ + #4]
+    efe4:	84 07       	movi55 $r0, #7
+    efe6:	ae 18       	sbi333 $r0, [$r3 + #0]
+    efe8:	ae 59       	sbi333 $r1, [$r3 + #1]
+    efea:	84 42       	movi55 $r2, #2
+    efec:	f1 01       	lwi37.sp $r1, [ + #4]
+    efee:	84 01       	movi55 $r0, #1
+    eff0:	49 ff ed dc 	jal	0xcba8
+    eff4:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

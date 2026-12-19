@@ -1,0 +1,30 @@
+   13a9a:	2e 00 05 25 	lbi.gp	$r0, [ + #0x525]
+   13a9e:	5a 08 80 0a 	bnec	$r0, #0x80, 0x13ab2
+   13aa2:	46 10 00 82 	sethi	$r1, #0x82
+   13aa6:	00 00 8a 08 	lbi	$r0, [$r1 + #0xa08]
+   13aaa:	54 00 00 fe 	andi	$r0, $r0, #0xfe
+   13aae:	10 00 8a 08 	sbi	$r0, [$r1 + #0xa08]
+   13ab2:	2e 00 05 17 	lbi.gp	$r0, [ + #0x517]
+   13ab6:	5a 08 80 0a 	bnec	$r0, #0x80, 0x13aca
+   13aba:	46 10 00 82 	sethi	$r1, #0x82
+   13abe:	00 00 8a 08 	lbi	$r0, [$r1 + #0xa08]
+   13ac2:	54 00 00 fd 	andi	$r0, $r0, #0xfd
+   13ac6:	10 00 8a 08 	sbi	$r0, [$r1 + #0xa08]
+   13aca:	2e 00 05 14 	lbi.gp	$r0, [ + #0x514]
+   13ace:	5a 08 80 0e 	bnec	$r0, #0x80, 0x13aea
+   13ad2:	2e 00 05 1a 	lbi.gp	$r0, [ + #0x51a]
+   13ad6:	5a 08 80 0a 	bnec	$r0, #0x80, 0x13aea
+   13ada:	46 10 00 82 	sethi	$r1, #0x82
+   13ade:	00 00 8a 08 	lbi	$r0, [$r1 + #0xa08]
+   13ae2:	54 00 00 fb 	andi	$r0, $r0, #0xfb
+   13ae6:	10 00 8a 08 	sbi	$r0, [$r1 + #0xa08]
+   13aea:	2e 00 05 20 	lbi.gp	$r0, [ + #0x520]
+   13aee:	5a 08 80 0e 	bnec	$r0, #0x80, 0x13b0a
+   13af2:	2e 00 05 16 	lbi.gp	$r0, [ + #0x516]
+   13af6:	5a 08 80 0a 	bnec	$r0, #0x80, 0x13b0a
+   13afa:	46 10 00 82 	sethi	$r1, #0x82
+   13afe:	00 00 8a 08 	lbi	$r0, [$r1 + #0xa08]
+   13b02:	54 00 00 f7 	andi	$r0, $r0, #0xf7
+   13b06:	10 00 8a 08 	sbi	$r0, [$r1 + #0xa08]
+   13b0a:	dd 9e       	ret5 $lp
+   13b0c:	46 10   	sethi	$r1, #0x82

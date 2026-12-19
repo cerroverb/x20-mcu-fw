@@ -1,0 +1,15 @@
+    7ff6:	fc 02       	push25 $r6, #16    ! {$r6, $fp, $gp, $lp}
+    7ff8:	f1 81       	swi37.sp $r1, [ + #4]
+    7ffa:	f2 82       	swi37.sp $r2, [ + #8]
+    7ffc:	12 3f 80 07 	shi	$r3, [$sp + #0xe]
+    8000:	44 10 00 8c 	movi	$r1, #0x8c
+    8004:	f2 01       	lwi37.sp $r2, [ + #4]
+    8006:	f3 02       	lwi37.sp $r3, [ + #8]
+    8008:	50 4f 80 0e 	addi	$r4, $sp, #0xe
+    800c:	84 a0       	movi55 $r5, #0
+    800e:	49 00 0f 1e 	jal	0x9e4a
+    8012:	c8 03       	bnez38 $r0, 0x8018
+    8014:	84 07       	movi55 $r0, #7
+    8016:	fc 82       	pop25 $r6, #16    ! {$r6, $fp, $gp, $lp}
+    8018:	84 00       	movi55 $r0, #0
+    801a:	fc 82       	pop25 $r6, #16    ! {$r6, $fp, $gp, $lp}

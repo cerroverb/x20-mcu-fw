@@ -1,0 +1,14 @@
+    b35e:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    b360:	46 00 00 80 	sethi	$r0, #0x80
+    b364:	84 c9       	movi55 $r6, #9
+    b366:	02 00 05 10 	lhi	$r0, [$r0 + #0xa20]
+    b36a:	54 10 02 00 	andi	$r1, $r0, #0x200
+    b36e:	c9 04       	bnez38 $r1, 0xb376
+    b370:	49 00 52 b1 	jal	0x158d2
+    b374:	97 80       	zeb33 $r6, $r0
+    b376:	44 00 00 ab 	movi	$r0, #0xab
+    b37a:	49 ff d6 6b 	jal	0x6050
+    b37e:	80 06       	mov55 $r0, $r6
+    b380:	49 ff d6 68 	jal	0x6050
+    b384:	80 06       	mov55 $r0, $r6
+    b386:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

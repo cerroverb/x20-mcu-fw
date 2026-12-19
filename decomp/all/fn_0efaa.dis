@@ -1,0 +1,22 @@
+    efaa:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    efac:	3e 68 04 ac 	addi.gp	$r6, #0x4ac
+    efb0:	f0 81       	swi37.sp $r0, [ + #4]
+    efb2:	84 08       	movi55 $r0, #8
+    efb4:	ae 30       	sbi333 $r0, [$r6 + #0]
+    efb6:	84 07       	movi55 $r0, #7
+    efb8:	ae 31       	sbi333 $r0, [$r6 + #1]
+    efba:	f1 01       	lwi37.sp $r1, [ + #4]
+    efbc:	80 66       	mov55 $r3, $r6
+    efbe:	84 42       	movi55 $r2, #2
+    efc0:	84 01       	movi55 $r0, #1
+    efc2:	49 ff ed f3 	jal	0xcba8
+    efc6:	84 09       	movi55 $r0, #9
+    efc8:	ae 30       	sbi333 $r0, [$r6 + #0]
+    efca:	84 01       	movi55 $r0, #1
+    efcc:	ae 31       	sbi333 $r0, [$r6 + #1]
+    efce:	f1 01       	lwi37.sp $r1, [ + #4]
+    efd0:	84 42       	movi55 $r2, #2
+    efd2:	80 66       	mov55 $r3, $r6
+    efd4:	84 01       	movi55 $r0, #1
+    efd6:	49 ff ed e9 	jal	0xcba8
+    efda:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

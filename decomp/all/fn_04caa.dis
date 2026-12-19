@@ -1,0 +1,25 @@
+    4caa:	fc 21       	push25 $r8, #8    ! {$r6~$r8, $fp, $gp, $lp}
+    4cac:	3c 7c 01 2e 	lwi.gp	$r7, [ + #0x4b8]
+    4cb0:	f0 81       	swi37.sp $r0, [ + #4]
+    4cb2:	84 01       	movi55 $r0, #1
+    4cb4:	ae 39       	sbi333 $r0, [$r7 + #1]
+    4cb6:	c1 1b       	beqz38 $r1, 0x4cec
+    4cb8:	5c f0 80 40 	slti	$r15, $r1, #0x40
+    4cbc:	e8 03       	beqzs8 0x4cc2
+    4cbe:	97 88       	zeb33 $r6, $r1
+    4cc0:	d5 03       	j8 0x4cc6
+    4cc2:	44 60 00 40 	movi	$r6, #0x40
+    4cc6:	f1 01       	lwi37.sp $r1, [ + #4]
+    4cc8:	80 46       	mov55 $r2, $r6
+    4cca:	10 63 80 0e 	sbi	$r6, [$r7 + #0xe]
+    4cce:	3e 08 05 a0 	addi.gp	$r0, #0x5a0
+    4cd2:	49 ff f7 51 	jal	0x3b74
+    4cd6:	80 26       	mov55 $r1, $r6
+    4cd8:	00 23 80 0f 	lbi	$r2, [$r7 + #0xf]
+    4cdc:	3e 08 05 a0 	addi.gp	$r0, #0x5a0
+    4ce0:	49 ff ff 8a 	jal	0x4bf4
+    4ce4:	84 20       	movi55 $r1, #0
+    4ce6:	40 00 80 06 	slt	$r0, $r1, $r0
+    4cea:	fc a1       	pop25 $r8, #8    ! {$r6~$r8, $fp, $gp, $lp}
+    4cec:	84 01       	movi55 $r0, #1
+    4cee:	fc a1       	pop25 $r8, #8    ! {$r6~$r8, $fp, $gp, $lp}

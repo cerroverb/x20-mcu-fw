@@ -1,0 +1,20 @@
+    44c4:	2e 20 06 89 	lbi.gp	$r2, [ + #0x689]
+    44c8:	9c d1       	addi333 $r3, $r2, #1
+    44ca:	96 d8       	zeb33 $r3, $r3
+    44cc:	e6 68       	slti45 $r3, #8
+    44ce:	e9 02       	bnezs8 0x44d2
+    44d0:	84 60       	movi55 $r3, #0
+    44d2:	3e 30 06 89 	sbi.gp	$r3, [ + #0x689]
+    44d6:	2e 50 06 89 	lbi.gp	$r5, [ + #0x689]
+    44da:	2e 30 06 8a 	lbi.gp	$r3, [ + #0x68a]
+    44de:	db 06       	bnes38 $r3, 0x44ea
+    44e0:	3e 20 06 89 	sbi.gp	$r2, [ + #0x689]
+    44e4:	44 00 00 fe 	movi	$r0, #0xfe
+    44e8:	dd 9e       	ret5 $lp
+    44ea:	3e 38 06 8c 	addi.gp	$r3, #0x68c
+    44ee:	c1 04       	beqz38 $r1, 0x44f6
+    44f0:	44 1f 80 00 	movi	$r1, #-32768
+    44f4:	fe 0f       	or33 $r0, $r1
+    44f6:	38 01 89 09 	sh	$r0, [$r3 + ($r2 << #1)]
+    44fa:	44 00 00 fa 	movi	$r0, #0xfa
+    44fe:	dd 9e       	ret5 $lp

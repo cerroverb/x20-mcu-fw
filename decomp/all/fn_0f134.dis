@@ -1,0 +1,15 @@
+    f134:	8e 01       	subi45 $r0, #1
+    f136:	e6 02       	slti45 $r0, #2
+    f138:	e9 06       	bnezs8 0xf144
+    f13a:	44 00 07 12 	movi	$r0, #0x712
+    f13e:	44 f0 06 36 	movi	$r15, #0x636
+    f142:	d5 05       	j8 0xf14c
+    f144:	44 00 05 6e 	movi	$r0, #0x56e
+    f148:	44 f0 04 ba 	movi	$r15, #0x4ba
+    f14c:	3c 1c 01 21 	lwi.gp	$r1, [ + #0x484]
+    f150:	e2 2f       	slt45 $r1, $r15
+    f152:	e9 04       	bnezs8 0xf15a
+    f154:	40 00 04 06 	slt	$r0, $r0, $r1
+    f158:	dd 9e       	ret5 $lp
+    f15a:	84 01       	movi55 $r0, #1
+    f15c:	dd 9e       	ret5 $lp

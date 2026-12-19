@@ -1,0 +1,11 @@
+    624e:	46 00 00 80 	sethi	$r0, #0x80
+    6252:	50 50 0f 10 	addi	$r5, $r0, #0xf10
+    6256:	50 00 0f d0 	addi	$r0, $r0, #0xfd0
+    625a:	a6 68       	lbi333 $r1, [$r5 + #0]
+    625c:	c9 05       	bnez38 $r1, 0x6266
+    625e:	8c b0       	addi45 $r5, #0x10
+    6260:	d8 fd       	bnes38 $r0, 0x625a
+    6262:	84 01       	movi55 $r0, #1
+    6264:	dd 9e       	ret5 $lp
+    6266:	84 00       	movi55 $r0, #0
+    6268:	dd 9e       	ret5 $lp

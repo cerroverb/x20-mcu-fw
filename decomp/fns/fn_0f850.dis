@@ -1,0 +1,19 @@
+    f852:	05 19 c0 1b 	lwi	$r17, [$r19 + #-65428]
+    f856:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    f858:	84 00       	movi55 $r0, #0
+    f85a:	46 20 00 82 	sethi	$r2, #0x82
+    f85e:	3e 00 05 19 	sbi.gp	$r0, [ + #0x519]
+    f862:	00 31 00 3c 	lbi	$r3, [$r2 + #0x3c]
+    f866:	5a 38 01 0a 	bnec	$r3, #1, 0xf87a
+    f86a:	50 41 00 a1 	addi	$r4, $r2, #0xa1
+    f86e:	84 60       	movi55 $r3, #0
+    f870:	10 31 00 a1 	sbi	$r3, [$r2 + #0xa1]
+    f874:	ae e1       	sbi333 $r3, [$r4 + #1]
+    f876:	10 01 00 3c 	sbi	$r0, [$r2 + #0x3c]
+    f87a:	80 01       	mov55 $r0, $r1
+    f87c:	fa 40       	movpi45 $r2, #0x10
+    f87e:	3e 18 05 50 	addi.gp	$r1, #0x550
+    f882:	49 ff a1 79 	jal	0x3b74
+    f886:	fa 00       	movpi45 $r0, #0x10
+    f888:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    f88a:	dd 9e       	ret5 $lp

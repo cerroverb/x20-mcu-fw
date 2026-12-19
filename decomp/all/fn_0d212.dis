@@ -1,0 +1,5 @@
+    d212:	3e 18 07 60 	addi.gp	$r1, #0x760
+    d216:	a6 08       	lbi333 $r0, [$r1 + #0]
+    d218:	54 00 00 fd 	andi	$r0, $r0, #0xfd
+    d21c:	ae 08       	sbi333 $r0, [$r1 + #0]
+    d21e:	dd 9e       	ret5 $lp

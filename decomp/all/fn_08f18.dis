@@ -1,0 +1,10 @@
+    8f18:	80 60       	mov55 $r3, $r0
+    8f1a:	8a 20       	sub45 $r1, $r0
+    8f1c:	9b 18       	sub333 $r4, $r3, $r0
+    8f1e:	97 21       	zeh33 $r4, $r4
+    8f20:	e2 82       	slt45 $r4, $r2
+    8f22:	e8 06       	beqzs8 0x8f2e
+    8f24:	38 41 84 00 	lb	$r4, [$r3 + ($r1 << #0)]
+    8f28:	18 41 80 01 	sbi.bi	$r4, [$r3], #1
+    8f2c:	d5 f8       	j8 0x8f1c
+    8f2e:	dd 9e       	ret5 $lp

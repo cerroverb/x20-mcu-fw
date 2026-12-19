@@ -1,0 +1,11 @@
+    aef2:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    aef4:	3e 18 06 a4 	addi.gp	$r1, #0x6a4
+    aef8:	84 40       	movi55 $r2, #0
+    aefa:	ae 8a       	sbi333 $r2, [$r1 + #2]
+    aefc:	fa 50       	movpi45 $r2, #0x20
+    aefe:	ae 8b       	sbi333 $r2, [$r1 + #3]
+    af00:	84 50       	movi55 $r2, #-16
+    af02:	ae 8c       	sbi333 $r2, [$r1 + #4]
+    af04:	ae 0d       	sbi333 $r0, [$r1 + #5]
+    af06:	49 ff c7 a1 	jal	0x3e48
+    af0a:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

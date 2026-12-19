@@ -1,0 +1,56 @@
+0x19034 movi@06ea8
+0x190d8 movi@0a6d8
+0x191b8 movi@0a7ec
+0x193c0 movi@0a3e4
+0x194d4 movi@07efe
+0x194ec movi@0a7ec
+0x1950c movi@0881e
+0x19688 movi@03bb8 movi@07efe movi@18826
+0x19698 movi@09562
+0x19718 movi@08744
+0x19970 movi@090bc
+0x19980 movi@09cb4 movi@09cf2 movi@09dc0 movi@09e02 movi@0ca64 movi@0cba8 movi@0cc92 movi@0cd7c
+0x199e0 movi@09c5a movi@09cf2 movi@09e4a movi@09fa6 movi@0a07e movi@0a1a0 movi@0a212 movi@0ca64 movi@0cba8 movi@0cc92 movi@0cd7c
+0x19a64 movi@09c24
+0x19b68 lwi@0ad1a movi@0ad1a
+0x19b70 lwi@0ad1a
+0x19ba4 lwi@0a418 lwi@0a4d2
+0x19ba8 lwi@0a418
+0x19bac lhi@0a418
+0x19bae lbi@0a418
+0x19bb0 lhi@0a418
+0x19bb2 lbi@0a418
+0x19bb4 lwi@0a4d2
+0x19bb8 movi@0ab22
+0x19bc4 movi@0ab22
+0x19bc8 lhi@0ab22
+0x19bcc movi@0a418 movi@0a4d2
+0x19bd0 movi@0a6d8
+0x19bf0 movi@04aea movi@04bc0
+0x19c70 movi@0b566
+0x19cf8 movi@04e00
+0x19e40 movi@0bde2
+0x19e60 movi@0d742
+0x19e80 movi@0d4d2 movi@0d742 movi@0dbe4
+0x19ea0 movi@0da2c movi@0db88 movi@0dbe4
+0x19eb8 movi@0dee2 movi@0e30e movi@0e36a
+0x19f00 movi@0e970
+0x19fc0 movi@0e970
+0x1a074 movi@0f658
+0x1a11c movi@0f658
+0x1a674 movi@0f658
+0x1b168 movi@12ed6
+0x1b178 movi@1039a
+0x1b1d4 movi@107aa
+0x1b4cc movi@0685e
+0x1b4dc movi@0685e
+0x1b528 movi@0685e
+0x1b54c movi@0685e
+0x1b6f0 movi@0685e
+0x1bc5c movi@155dc
+0x1bfff movi@0d12c
+0x1c89c movi@17726
+0x1c8dc movi@16e78
+0x1c924 movi@17370
+0x1cc90 movi@149ba movi@17aa8 movi@17e62
+0x1dfff movi@0d12c

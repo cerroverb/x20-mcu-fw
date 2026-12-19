@@ -1,0 +1,8 @@
+    6aac:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    6aae:	49 ff fc 86 	jal	0x63ba
+    6ab2:	46 00 00 80 	sethi	$r0, #0x80
+    6ab6:	00 10 0f f1 	lbi	$r1, [$r0 + #0xff1]
+    6aba:	10 10 00 e4 	sbi	$r1, [$r0 + #0xe4]
+    6abe:	00 10 0f f5 	lbi	$r1, [$r0 + #0xff5]
+    6ac2:	10 10 00 e9 	sbi	$r1, [$r0 + #0xe9]
+    6ac6:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,20 @@
+    8bae:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    8bb0:	46 60 00 80 	sethi	$r6, #0x80
+    8bb4:	84 09       	movi55 $r0, #9
+    8bb6:	10 03 01 65 	sbi	$r0, [$r6 + #0x165]
+    8bba:	00 13 01 64 	lbi	$r1, [$r6 + #0x164]
+    8bbe:	00 03 01 63 	lbi	$r0, [$r6 + #0x163]
+    8bc2:	84 49       	movi55 $r2, #9
+    8bc4:	50 33 01 66 	addi	$r3, $r6, #0x166
+    8bc8:	49 ff f9 e6 	jal	0x7f94
+    8bcc:	10 03 01 69 	sbi	$r0, [$r6 + #0x169]
+    8bd0:	00 13 01 66 	lbi	$r1, [$r6 + #0x166]
+    8bd4:	00 03 01 7b 	lbi	$r0, [$r6 + #0x17b]
+    8bd8:	fe 0d       	xor33 $r0, $r1
+    8bda:	fe 46       	and33 $r1, $r0
+    8bdc:	c1 02       	beqz38 $r1, 0x8be0
+    8bde:	84 21       	movi55 $r1, #1
+    8be0:	49 ff ff dd 	jal	0x8b9a
+    8be4:	00 03 01 66 	lbi	$r0, [$r6 + #0x166]
+    8be8:	10 03 01 7b 	sbi	$r0, [$r6 + #0x17b]
+    8bec:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

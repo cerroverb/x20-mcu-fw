@@ -1,0 +1,16 @@
+   11f22:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   11f24:	fe 56       	and33 $r1, $r2
+   11f26:	c1 10       	beqz38 $r1, 0x11f46
+   11f28:	3c 2c 01 27 	lwi.gp	$r2, [ + #0x49c]
+   11f2c:	80 20       	mov55 $r1, $r0
+   11f2e:	94 02       	slli333 $r0, $r0, #2
+   11f30:	88 02       	add45 $r0, $r2
+   11f32:	a6 83       	lbi333 $r2, [$r0 + #3]
+   11f34:	5a 28 01 04 	bnec	$r2, #1, 0x11f3c
+   11f38:	a6 01       	lbi333 $r0, [$r0 + #1]
+   11f3a:	d5 03       	j8 0x11f40
+   11f3c:	ca 05       	bnez38 $r2, 0x11f46
+   11f3e:	a6 00       	lbi333 $r0, [$r0 + #0]
+   11f40:	c0 03       	beqz38 $r0, 0x11f46
+   11f42:	49 ff ff cd 	jal	0x11edc
+   11f46:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,9 @@
+   1e870:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   1e872:	80 40       	mov55 $r2, $r0
+   1e874:	00 00 00 46 	lbi	$r0, [$r0 + #0x46]
+   1e878:	84 21       	movi55 $r1, #1
+   1e87a:	ae 14       	sbi333 $r0, [$r2 + #4]
+   1e87c:	9c 14       	addi333 $r0, $r2, #4
+   1e87e:	49 ff ff 66 	jal	0x1e74a
+   1e882:	84 00       	movi55 $r0, #0
+   1e884:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

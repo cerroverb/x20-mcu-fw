@@ -1,0 +1,10 @@
+    9cb4:	44 11 99 80 	movi	$r1, #0x19980
+    9cb8:	94 05       	slli333 $r0, $r0, #5
+    9cba:	88 01       	add45 $r0, $r1
+    9cbc:	84 20       	movi55 $r1, #0
+    9cbe:	a0 02       	lwi333 $r0, [$r0 + #8]
+    9cc0:	a6 00       	lbi333 $r0, [$r0 + #0]
+    9cc2:	96 0f       	fexti33 $r0, #1
+    9cc4:	8e 03       	subi45 $r0, #3
+    9cc6:	40 00 80 06 	slt	$r0, $r1, $r0
+    9cca:	dd 9e       	ret5 $lp

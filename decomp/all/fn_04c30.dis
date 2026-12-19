@@ -1,0 +1,12 @@
+    4c30:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    4c32:	84 00       	movi55 $r0, #0
+    4c34:	10 0f 80 04 	sbi	$r0, [$sp + #4]
+    4c38:	3c 0c 01 2e 	lwi.gp	$r0, [ + #0x4b8]
+    4c3c:	84 24       	movi55 $r1, #4
+    4c3e:	84 41       	movi55 $r2, #1
+    4c40:	ae 41       	sbi333 $r1, [$r0 + #1]
+    4c42:	b0 01       	addri36.sp $r0, #4
+    4c44:	84 20       	movi55 $r1, #0
+    4c46:	49 ff ff d7 	jal	0x4bf4
+    4c4a:	84 01       	movi55 $r0, #1
+    4c4c:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

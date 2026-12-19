@@ -1,0 +1,14 @@
+    98c2:	46 10 00 80 	sethi	$r1, #0x80
+    98c6:	50 00 80 50 	addi	$r0, $r1, #0x50
+    98ca:	00 20 80 50 	lbi	$r2, [$r1 + #0x50]
+    98ce:	a6 c1       	lbi333 $r3, [$r0 + #1]
+    98d0:	a6 01       	lbi333 $r0, [$r0 + #1]
+    98d2:	e2 62       	slt45 $r3, $r2
+    98d4:	00 10 80 50 	lbi	$r1, [$r1 + #0x50]
+    98d8:	e8 03       	beqzs8 0x98de
+    98da:	50 00 00 40 	addi	$r0, $r0, #0x40
+    98de:	8a 01       	sub45 $r0, $r1
+    98e0:	96 00       	zeb33 $r0, $r0
+    98e2:	fa 2f       	movpi45 $r1, #0x1f
+    98e4:	40 00 80 06 	slt	$r0, $r1, $r0
+    98e8:	dd 9e       	ret5 $lp

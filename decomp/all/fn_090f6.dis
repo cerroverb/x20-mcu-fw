@@ -1,0 +1,14 @@
+    90f6:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    90f8:	49 ff ff 73 	jal	0x8fde
+    90fc:	49 ff ff 72 	jal	0x8fe0
+    9100:	49 ff ff c9 	jal	0x9092
+    9104:	49 00 08 fe 	jal	0xa300
+    9108:	49 ff ff da 	jal	0x90bc
+    910c:	46 00 0f 01 	sethi	$r0, #0xf01
+    9110:	84 20       	movi55 $r1, #0
+    9112:	10 10 06 40 	sbi	$r1, [$r0 + #0x640]
+    9116:	10 10 06 41 	sbi	$r1, [$r0 + #0x641]
+    911a:	49 00 03 27 	jal	0x9768
+    911e:	44 00 00 4f 	movi	$r0, #0x4f
+    9122:	49 ff ff 4b 	jal	0x8fb8
+    9126:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

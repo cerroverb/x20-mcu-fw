@@ -1,0 +1,6 @@
+    7690:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    7692:	f0 81       	swi37.sp $r0, [ + #4]
+    7694:	f1 01       	lwi37.sp $r1, [ + #4]
+    7696:	44 00 00 cd 	movi	$r0, #0xcd
+    769a:	49 ff e7 15 	jal	0x44c4
+    769e:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

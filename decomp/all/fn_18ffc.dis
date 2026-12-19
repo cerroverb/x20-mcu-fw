@@ -1,0 +1,16 @@
+   18ffc:	3a 6f a0 bc 	smw.adm $r6, [$sp], $r8, #0x2    ! {$r6~$r8, $lp}
+   19000:	46 60 00 80 	sethi	$r6, #0x80
+   19004:	00 03 00 cf 	lbi	$r0, [$r6 + #0xcf]
+   19008:	c0 12       	beqz38 $r0, 0x1902c
+   1900a:	84 e0       	movi55 $r7, #0
+   1900c:	10 73 00 cf 	sbi	$r7, [$r6 + #0xcf]
+   19010:	49 ff ff c1 	jal	0x18f92
+   19014:	84 01       	movi55 $r0, #1
+   19016:	10 03 00 df 	sbi	$r0, [$r6 + #0xdf]
+   1901a:	49 ff 64 f1 	jal	0x59fc
+   1901e:	00 03 00 da 	lbi	$r0, [$r6 + #0xda]
+   19022:	10 73 00 df 	sbi	$r7, [$r6 + #0xdf]
+   19026:	8c 01       	addi45 $r0, #1
+   19028:	10 03 00 da 	sbi	$r0, [$r6 + #0xda]
+   1902c:	3a 6f a0 84 	lmw.bim $r6, [$sp], $r8, #0x2    ! {$r6~$r8, $lp}
+   19030:	dd 9e       	ret5 $lp

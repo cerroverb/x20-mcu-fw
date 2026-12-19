@@ -1,0 +1,8 @@
+    cf42:	3e 38 07 60 	addi.gp	$r3, #0x760
+    cf46:	ae 19       	sbi333 $r0, [$r3 + #1]
+    cf48:	a6 18       	lbi333 $r0, [$r3 + #0]
+    cf4a:	ae 5b       	sbi333 $r1, [$r3 + #3]
+    cf4c:	58 00 00 01 	ori	$r0, $r0, #1
+    cf50:	ae 9a       	sbi333 $r2, [$r3 + #2]
+    cf52:	ae 18       	sbi333 $r0, [$r3 + #0]
+    cf54:	dd 9e       	ret5 $lp

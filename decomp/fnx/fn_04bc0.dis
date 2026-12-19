@@ -1,0 +1,21 @@
+    4bc0:	fc 20       	push25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+    4bc2:	80 c3       	mov55 $r6, $r3
+    4bc4:	96 48       	zeb33 $r1, $r1
+    4bc6:	80 e2       	mov55 $r7, $r2
+    4bc8:	80 43       	mov55 $r2, $r3
+    4bca:	84 61       	movi55 $r3, #1
+    4bcc:	49 ff ff 8f 	jal	0x4aea
+    4bd0:	95 b4       	slli333 $r6, $r6, #4
+    4bd2:	44 01 9b f0 	movi	$r0, #0x19bf0
+    4bd6:	38 10 18 02 	lw	$r1, [$r0 + ($r6 << #0)]
+    4bda:	a6 08       	lbi333 $r0, [$r1 + #0]
+    4bdc:	96 00       	zeb33 $r0, $r0
+    4bde:	c7 04       	beqz38 $r7, 0x4be6
+    4be0:	58 00 00 06 	ori	$r0, $r0, #6
+    4be4:	d5 05       	j8 0x4bee
+    4be6:	54 00 00 f9 	andi	$r0, $r0, #0xf9
+    4bea:	58 00 00 02 	ori	$r0, $r0, #2
+    4bee:	ae 08       	sbi333 $r0, [$r1 + #0]
+    4bf0:	84 01       	movi55 $r0, #1
+    4bf2:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+    4bf4:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}

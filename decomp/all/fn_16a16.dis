@@ -1,0 +1,52 @@
+   16a16:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   16a18:	46 00 00 80 	sethi	$r0, #0x80
+   16a1c:	00 10 0a 0e 	lbi	$r1, [$r0 + #0xa0e]
+   16a20:	c9 07       	bnez38 $r1, 0x16a2e
+   16a22:	84 3f       	movi55 $r1, #-1
+   16a24:	10 10 0a 0e 	sbi	$r1, [$r0 + #0xa0e]
+   16a28:	84 21       	movi55 $r1, #1
+   16a2a:	10 10 0a 2c 	sbi	$r1, [$r0 + #0xa2c]
+   16a2e:	00 20 0a 0e 	lbi	$r2, [$r0 + #0xa0e]
+   16a32:	46 10 00 80 	sethi	$r1, #0x80
+   16a36:	5a 28 01 08 	bnec	$r2, #1, 0x16a46
+   16a3a:	84 5f       	movi55 $r2, #-1
+   16a3c:	10 20 8a 0e 	sbi	$r2, [$r1 + #0xa0e]
+   16a40:	84 42       	movi55 $r2, #2
+   16a42:	10 20 8a 2c 	sbi	$r2, [$r1 + #0xa2c]
+   16a46:	00 00 0a 0e 	lbi	$r0, [$r0 + #0xa0e]
+   16a4a:	46 10 00 80 	sethi	$r1, #0x80
+   16a4e:	5a 08 02 0a 	bnec	$r0, #2, 0x16a62
+   16a52:	84 00       	movi55 $r0, #0
+   16a54:	12 00 85 10 	shi	$r0, [$r1 + #0xa20]
+   16a58:	84 1f       	movi55 $r0, #-1
+   16a5a:	10 00 8a 0e 	sbi	$r0, [$r1 + #0xa0e]
+   16a5e:	49 ff ba 1a 	jal	0xde92
+   16a62:	46 00 00 80 	sethi	$r0, #0x80
+   16a66:	00 10 0a 0e 	lbi	$r1, [$r0 + #0xa0e]
+   16a6a:	5a 18 03 0e 	bnec	$r1, #3, 0x16a86
+   16a6e:	84 3f       	movi55 $r1, #-1
+   16a70:	10 10 0a 0e 	sbi	$r1, [$r0 + #0xa0e]
+   16a74:	84 20       	movi55 $r1, #0
+   16a76:	10 10 0a 2c 	sbi	$r1, [$r0 + #0xa2c]
+   16a7a:	84 20       	movi55 $r1, #0
+   16a7c:	14 10 02 8a 	swi	$r1, [$r0 + #0xa28]
+   16a80:	84 22       	movi55 $r1, #2
+   16a82:	10 10 0a 9e 	sbi	$r1, [$r0 + #0xa9e]
+   16a86:	46 00 00 80 	sethi	$r0, #0x80
+   16a8a:	00 10 0a 2c 	lbi	$r1, [$r0 + #0xa2c]
+   16a8e:	5a 18 01 05 	bnec	$r1, #1, 0x16a98
+   16a92:	84 20       	movi55 $r1, #0
+   16a94:	10 10 0a 2c 	sbi	$r1, [$r0 + #0xa2c]
+   16a98:	00 10 0a 2c 	lbi	$r1, [$r0 + #0xa2c]
+   16a9c:	5a 18 02 07 	bnec	$r1, #2, 0x16aaa
+   16aa0:	46 10 00 80 	sethi	$r1, #0x80
+   16aa4:	84 40       	movi55 $r2, #0
+   16aa6:	10 20 8a 2c 	sbi	$r2, [$r1 + #0xa2c]
+   16aaa:	00 00 0a 2c 	lbi	$r0, [$r0 + #0xa2c]
+   16aae:	5a 08 04 04 	bnec	$r0, #4, 0x16ab6
+   16ab2:	49 ff be 00 	jal	0xe6b2
+   16ab6:	46 10 00 80 	sethi	$r1, #0x80
+   16aba:	04 00 82 8a 	lwi	$r0, [$r1 + #0xa28]
+   16abe:	8c 01       	addi45 $r0, #1
+   16ac0:	14 00 82 8a 	swi	$r0, [$r1 + #0xa28]
+   16ac4:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

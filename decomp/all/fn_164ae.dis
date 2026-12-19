@@ -1,0 +1,8 @@
+   164ae:	46 00 0f 01 	sethi	$r0, #0xf01
+   164b2:	84 23       	movi55 $r1, #3
+   164b4:	10 10 06 e8 	sbi	$r1, [$r0 + #0x6e8]
+   164b8:	fa 2d       	movpi45 $r1, #0x1d
+   164ba:	10 10 16 01 	sbi	$r1, [$r0 + #0x1601]
+   164be:	44 1f ff c2 	movi	$r1, #-62
+   164c2:	10 10 16 05 	sbi	$r1, [$r0 + #0x1605]
+   164c6:	dd 9e       	ret5 $lp

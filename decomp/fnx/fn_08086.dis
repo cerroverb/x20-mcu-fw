@@ -1,0 +1,27 @@
+    8086:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    8088:	46 20 00 80 	sethi	$r2, #0x80
+    808c:	50 01 03 a0 	addi	$r0, $r2, #0x3a0
+    8090:	84 80       	movi55 $r4, #0
+    8092:	50 21 03 c0 	addi	$r2, $r2, #0x3c0
+    8096:	84 a1       	movi55 $r5, #1
+    8098:	0a 10 00 01 	lhi.bi	$r1, [$r0], #2
+    809c:	c1 15       	beqz38 $r1, 0x80c6
+    809e:	02 10 7f f7 	lhi	$r1, [$r0 + #-18]
+    80a2:	02 60 7f ff 	lhi	$r6, [$r0 + #-2]
+    80a6:	a4 c7       	lhi333 $r3, [$r0 + #0xe]
+    80a8:	8c 21       	addi45 $r1, #1
+    80aa:	96 49       	zeh33 $r1, $r1
+    80ac:	88 66       	add45 $r3, $r6
+    80ae:	e0 23       	slts45 $r1, $r3
+    80b0:	12 10 7f f7 	shi	$r1, [$r0 + #-18]
+    80b4:	e9 09       	bnezs8 0x80c6
+    80b6:	a6 d0       	lbi333 $r3, [$r2 + #0]
+    80b8:	40 12 90 0c 	sll	$r1, $r5, $r4
+    80bc:	fe 5f       	or33 $r1, $r3
+    80be:	ae 50       	sbi333 $r1, [$r2 + #0]
+    80c0:	a4 47       	lhi333 $r1, [$r0 + #0xe]
+    80c2:	12 10 7f f7 	shi	$r1, [$r0 + #-18]
+    80c6:	8c 81       	addi45 $r4, #1
+    80c8:	5a 48 08 e8 	bnec	$r4, #8, 0x8098
+    80cc:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    80ce:	00 00 fc 20 	lbi	$r0, [$r1 + #-992]

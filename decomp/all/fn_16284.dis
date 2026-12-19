@@ -1,0 +1,19 @@
+   16284:	fc 02       	push25 $r6, #16    ! {$r6, $fp, $gp, $lp}
+   16286:	e6 03       	slti45 $r0, #3
+   16288:	80 c1       	mov55 $r6, $r1
+   1628a:	f3 81       	swi37.sp $r3, [ + #4]
+   1628c:	f4 82       	swi37.sp $r4, [ + #8]
+   1628e:	f5 83       	swi37.sp $r5, [ + #0xc]
+   16290:	e8 05       	beqzs8 0x1629a
+   16292:	80 03       	mov55 $r0, $r3
+   16294:	80 24       	mov55 $r1, $r4
+   16296:	49 ff ff b3 	jal	0x161fc
+   1629a:	e6 c3       	slti45 $r6, #3
+   1629c:	e8 06       	beqzs8 0x162a8
+   1629e:	f0 03       	lwi37.sp $r0, [ + #0xc]
+   162a0:	00 1f 80 20 	lbi	$r1, [$sp + #0x20]
+   162a4:	49 ff ff ce 	jal	0x16240
+   162a8:	46 00 0f 01 	sethi	$r0, #0xf01
+   162ac:	fa 29       	movpi45 $r1, #0x19
+   162ae:	10 10 0c 26 	sbi	$r1, [$r0 + #0xc26]
+   162b2:	fc 82       	pop25 $r6, #16    ! {$r6, $fp, $gp, $lp}

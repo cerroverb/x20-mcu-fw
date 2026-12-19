@@ -1,0 +1,5 @@
+   18ee0:	9d 41       	addi333 $r5, $r0, #1
+   18ee2:	28 20 00 01 	lbsi.bi	$r2, [$r0], #1
+   18ee6:	ca fe       	bnez38 $r2, 0x18ee2
+   18ee8:	9a 05       	sub333 $r0, $r0, $r5
+   18eea:	dd 9e       	ret5 $lp

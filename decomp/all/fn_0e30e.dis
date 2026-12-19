@@ -1,0 +1,30 @@
+    e30e:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    e310:	46 00 00 80 	sethi	$r0, #0x80
+    e314:	00 10 01 40 	lbi	$r1, [$r0 + #0x140]
+    e318:	5a 18 01 08 	bnec	$r1, #1, 0xe328
+    e31c:	84 20       	movi55 $r1, #0
+    e31e:	44 00 00 ff 	movi	$r0, #0xff
+    e322:	80 41       	mov55 $r2, $r1
+    e324:	80 61       	mov55 $r3, $r1
+    e326:	d5 1f       	j8 0xe364
+    e328:	00 10 01 2d 	lbi	$r1, [$r0 + #0x12d]
+    e32c:	44 21 9e b8 	movi	$r2, #0x19eb8
+    e330:	00 40 0a 9d 	lbi	$r4, [$r0 + #0xa9d]
+    e334:	38 31 04 00 	lb	$r3, [$r2 + ($r1 << #0)]
+    e338:	00 10 0a 9b 	lbi	$r1, [$r0 + #0xa9b]
+    e33c:	00 20 0a 9c 	lbi	$r2, [$r0 + #0xa9c]
+    e340:	00 00 00 e4 	lbi	$r0, [$r0 + #0xe4]
+    e344:	96 26       	bmski33 $r0, #4
+    e346:	c0 eb       	beqz38 $r0, 0xe31c
+    e348:	44 00 00 ff 	movi	$r0, #0xff
+    e34c:	fe 5c       	mul33 $r1, $r3
+    e34e:	fe 9c       	mul33 $r2, $r3
+    e350:	fe e4       	mul33 $r3, $r4
+    e352:	40 10 80 36 	divsr	$r1, $r1, $r1, $r0
+    e356:	40 21 00 56 	divsr	$r2, $r2, $r2, $r0
+    e35a:	40 31 80 76 	divsr	$r3, $r3, $r3, $r0
+    e35e:	96 48       	zeb33 $r1, $r1
+    e360:	96 90       	zeb33 $r2, $r2
+    e362:	96 d8       	zeb33 $r3, $r3
+    e364:	49 00 43 d8 	jal	0x16b14
+    e368:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

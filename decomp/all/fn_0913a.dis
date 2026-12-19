@@ -1,0 +1,16 @@
+    913a:	80 40       	mov55 $r2, $r0
+    913c:	64 12 00 02 	mfsr	$r1, $psw
+    9140:	54 00 80 01 	andi	$r0, $r1, #1
+    9144:	ca 0a       	bnez38 $r2, 0x9158
+    9146:	64 02 00 43 	setgie.d
+    914a:	64 00 00 08 	dsb
+    914e:	64 23 00 03 	mtsr	$r2, $int_mask
+    9152:	64 00 00 08 	dsb
+    9156:	dd 9e       	ret5 $lp
+    9158:	46 14 00 10 	sethi	$r1, #0x40010
+    915c:	8c 22       	addi45 $r1, #2
+    915e:	64 13 00 03 	mtsr	$r1, $int_mask
+    9162:	64 00 00 08 	dsb
+    9166:	64 12 00 43 	setgie.e
+    916a:	64 00 00 08 	dsb
+    916e:	dd 9e       	ret5 $lp

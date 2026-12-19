@@ -1,0 +1,30 @@
+    87ca:	46 20 00 80 	sethi	$r2, #0x80
+    87ce:	00 01 0a 14 	lbi	$r0, [$r2 + #0xa14]
+    87d2:	00 11 0a 15 	lbi	$r1, [$r2 + #0xa15]
+    87d6:	e2 01       	slt45 $r0, $r1
+    87d8:	e8 0a       	beqzs8 0x87ec
+    87da:	8c 06       	addi45 $r0, #6
+    87dc:	96 00       	zeb33 $r0, $r0
+    87de:	e2 01       	slt45 $r0, $r1
+    87e0:	10 01 0a 14 	sbi	$r0, [$r2 + #0xa14]
+    87e4:	e8 0f       	beqzs8 0x8802
+    87e6:	e6 06       	slti45 $r0, #6
+    87e8:	e8 14       	beqzs8 0x8810
+    87ea:	d5 0c       	j8 0x8802
+    87ec:	e2 20       	slt45 $r1, $r0
+    87ee:	e8 0f       	beqzs8 0x880c
+    87f0:	8e 06       	subi45 $r0, #6
+    87f2:	96 00       	zeb33 $r0, $r0
+    87f4:	e2 20       	slt45 $r1, $r0
+    87f6:	10 01 0a 14 	sbi	$r0, [$r2 + #0xa14]
+    87fa:	e8 04       	beqzs8 0x8802
+    87fc:	5c f0 00 fa 	slti	$r15, $r0, #0xfa
+    8800:	e9 08       	bnezs8 0x8810
+    8802:	46 00 00 80 	sethi	$r0, #0x80
+    8806:	10 10 0a 14 	sbi	$r1, [$r0 + #0xa14]
+    880a:	d5 03       	j8 0x8810
+    880c:	10 11 0a 14 	sbi	$r1, [$r2 + #0xa14]
+    8810:	46 00 00 80 	sethi	$r0, #0x80
+    8814:	00 10 0a 14 	lbi	$r1, [$r0 + #0xa14]
+    8818:	10 10 01 2e 	sbi	$r1, [$r0 + #0x12e]
+    881c:	dd 9e       	ret5 $lp

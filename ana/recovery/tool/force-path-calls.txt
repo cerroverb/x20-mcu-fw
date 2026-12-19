@@ -1,0 +1,59 @@
+4:	IL_00d8:  ldstr "SKU name"
+5:	IL_00dd:  call bool string::op_Equality(string, string)
+11:	IL_00ed:  ldstr "Gamepad device"
+12:	IL_00f2:  call bool string::op_Equality(string, string)
+18:	IL_0102:  ldstr "Debug"
+19:	IL_0107:  call bool string::op_Equality(string, string)
+25:	IL_0117:  ldstr "Main bin name"
+26:	IL_011c:  call bool string::op_Equality(string, string)
+32:	IL_012c:  ldstr "Force update"
+33:	IL_0131:  call bool string::op_Equality(string, string)
+39:	IL_0141:  ldstr "Aging mode"
+40:	IL_0146:  call bool string::op_Equality(string, string)
+46:	IL_0156:  ldstr "ROGKBFWUpdate"
+47:	IL_015b:  ldstr "Version"
+48:	IL_0160:  ldstr "0"
+52:	IL_016c:  call instance void class ROGNEWUI.CommonFunctions::GetProfile(string, string, string, class [mscorlib]System.Text.StringBuilde
+54:	IL_0172:  callvirt instance string object::ToString()
+57:	IL_0179:  ldstr "DEVICE"
+58:	IL_017e:  ldstr "PID"
+59:	IL_0183:  ldstr "0"
+63:	IL_018f:  call instance void class ROGNEWUI.CommonFunctions::GetProfile(string, string, string, class [mscorlib]System.Text.StringBuilde
+65:	IL_0195:  callvirt instance string object::ToString()
+68:	IL_019c:  ldstr "VENDOR"
+69:	IL_01a1:  ldstr "From"
+70:	IL_01a6:  ldstr "0"
+74:	IL_01b2:  call instance void class ROGNEWUI.CommonFunctions::GetProfile(string, string, string, class [mscorlib]System.Text.StringBuilde
+76:	IL_01b8:  callvirt instance string object::ToString()
+79:	IL_01bf:  ldstr "SKU_NAME_COMPARE"
+80:	IL_01c4:  ldstr "NUM"
+81:	IL_01c9:  ldstr "0"
+85:	IL_01d5:  call instance void class ROGNEWUI.CommonFunctions::GetProfile(string, string, string, class [mscorlib]System.Text.StringBuilde
+87:	IL_01db:  callvirt instance string object::ToString()
+90:	IL_01e2:  ldstr "SPECIAL_DEVICE"
+91:	IL_01e7:  ldstr "GAMEPAD"
+92:	IL_01ec:  ldstr "0"
+96:	IL_01f8:  call instance void class ROGNEWUI.CommonFunctions::GetProfile(string, string, string, class [mscorlib]System.Text.StringBuilde
+98:	IL_01fe:  callvirt instance string object::ToString()
+101:	IL_0205:  ldstr "DEBUG"
+102:	IL_020a:  ldstr "NUMBER"
+103:	IL_020f:  ldstr "0"
+107:	IL_021b:  call instance void class ROGNEWUI.CommonFunctions::GetProfile(string, string, string, class [mscorlib]System.Text.StringBuild
+109:	IL_0221:  callvirt instance string object::ToString()
+112:	IL_0228:  ldstr "MAINBIN"
+113:	IL_022d:  ldstr "NAME"
+114:	IL_0232:  ldstr "0"
+118:	IL_023e:  call instance void class ROGNEWUI.CommonFunctions::GetProfile(string, string, string, class [mscorlib]System.Text.StringBuild
+120:	IL_0244:  callvirt instance string object::ToString()
+123:	IL_024b:  ldstr "FORCE"
+124:	IL_0250:  ldstr "ForceUpdate"
+125:	IL_0255:  ldstr "0"
+129:	IL_0261:  call instance void class ROGNEWUI.CommonFunctions::GetProfile(string, string, string, class [mscorlib]System.Text.StringBuild
+131:	IL_0267:  callvirt instance string object::ToString()
+134:	IL_026e:  ldstr "AGING"
+135:	IL_0273:  ldstr "Aging mode"
+136:	IL_0278:  ldstr "0"
+140:	IL_0284:  call instance void class ROGNEWUI.CommonFunctions::GetProfile(string, string, string, class [mscorlib]System.Text.StringBuild
+142:	IL_028a:  callvirt instance string object::ToString()
+144:	IL_0290:  ldstr "NULL"
+156:	IL_0001:  call instance void object::'.ctor'()

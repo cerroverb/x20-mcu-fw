@@ -1,0 +1,5 @@
+    ac4a:	46 00 0f 01 	sethi	$r0, #0xf01
+    ac4e:	84 23       	movi55 $r1, #3
+    ac50:	10 10 0e 03 	sbi	$r1, [$r0 + #0xe03]
+    ac54:	00 00 0e 03 	lbi	$r0, [$r0 + #0xe03]
+    ac58:	64 00 00 20 	standby	wake_grant

@@ -1,0 +1,30 @@
+   18f92:	46 00 0f 01 	sethi	$r0, #0xf01
+   18f96:	3a 6f a0 bc 	smw.adm $r6, [$sp], $r8, #0x2    ! {$r6~$r8, $lp}
+   18f9a:	00 10 01 06 	lbi	$r1, [$r0 + #0x106]
+   18f9e:	54 10 80 bf 	andi	$r1, $r1, #0xbf
+   18fa2:	10 10 01 06 	sbi	$r1, [$r0 + #0x106]
+   18fa6:	40 00 00 09 	nop
+   18faa:	40 00 00 09 	nop
+   18fae:	40 00 00 09 	nop
+   18fb2:	40 00 00 09 	nop
+   18fb6:	46 60 00 80 	sethi	$r6, #0x80
+   18fba:	80 e0       	mov55 $r7, $r0
+   18fbc:	02 13 00 7a 	lhi	$r1, [$r6 + #0xf4]
+   18fc0:	c9 04       	bnez38 $r1, 0x18fc8
+   18fc2:	49 ff 95 ec 	jal	0xbb9a
+   18fc6:	d5 03       	j8 0x18fcc
+   18fc8:	49 ff 96 e8 	jal	0xbd98
+   18fcc:	49 ff 57 19 	jal	0x3dfe
+   18fd0:	49 ff 95 8e 	jal	0xbaec
+   18fd4:	c8 04       	bnez38 $r0, 0x18fdc
+   18fd6:	10 03 0a df 	sbi	$r0, [$r6 + #0xadf]
+   18fda:	d5 08       	j8 0x18fea
+   18fdc:	00 03 0a df 	lbi	$r0, [$r6 + #0xadf]
+   18fe0:	5a 08 01 05 	bnec	$r0, #1, 0x18fea
+   18fe4:	84 02       	movi55 $r0, #2
+   18fe6:	49 ff 96 b4 	jal	0xbd4e
+   18fea:	00 03 81 06 	lbi	$r0, [$r7 + #0x106]
+   18fee:	58 00 00 40 	ori	$r0, $r0, #0x40
+   18ff2:	10 03 81 06 	sbi	$r0, [$r7 + #0x106]
+   18ff6:	3a 6f a0 84 	lmw.bim $r6, [$sp], $r8, #0x2    ! {$r6~$r8, $lp}
+   18ffa:	dd 9e       	ret5 $lp

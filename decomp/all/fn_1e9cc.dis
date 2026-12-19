@@ -1,0 +1,14 @@
+   1e9cc:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   1e9ce:	96 c1       	zeh33 $r3, $r0
+   1e9d0:	96 49       	zeh33 $r1, $r1
+   1e9d2:	5a 38 01 09 	bnec	$r3, #1, 0x1e9e4
+   1e9d6:	92 28       	srli45 $r1, #8
+   1e9d8:	5a 18 03 0b 	bnec	$r1, #3, 0x1e9ee
+   1e9dc:	80 02       	mov55 $r0, $r2
+   1e9de:	49 ff ff eb 	jal	0x1e9b4
+   1e9e2:	d5 07       	j8 0x1e9f0
+   1e9e4:	5a 38 09 05 	bnec	$r3, #9, 0x1e9ee
+   1e9e8:	49 ff ff 9e 	jal	0x1e924
+   1e9ec:	d5 02       	j8 0x1e9f0
+   1e9ee:	84 00       	movi55 $r0, #0
+   1e9f0:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

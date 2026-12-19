@@ -1,0 +1,22 @@
+    51d8:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    51da:	3c 0c 01 2e 	lwi.gp	$r0, [ + #0x4b8]
+    51de:	00 90 00 03 	lbi	$r9, [$r0 + #3]
+    51e2:	4e 93 00 1c 	bnez	$r9, 0x521a
+    51e6:	46 60 0f 02 	sethi	$r6, #0xf02
+    51ea:	84 e1       	movi55 $r7, #1
+    51ec:	80 09       	mov55 $r0, $r9
+    51ee:	49 ff ff e1 	jal	0x51b0
+    51f2:	10 73 0f 64 	sbi	$r7, [$r6 + #0xf64]
+    51f6:	10 73 0f 74 	sbi	$r7, [$r6 + #0xf74]
+    51fa:	10 73 0f 84 	sbi	$r7, [$r6 + #0xf84]
+    51fe:	10 73 0f 94 	sbi	$r7, [$r6 + #0xf94]
+    5202:	10 93 0f 54 	sbi	$r9, [$r6 + #0xf54]
+    5206:	49 ff fc a5 	jal	0x4b50
+    520a:	fa 08       	movpi45 $r0, #0x18
+    520c:	10 03 0f 52 	sbi	$r0, [$r6 + #0xf52]
+    5210:	3c 0c 01 2e 	lwi.gp	$r0, [ + #0x4b8]
+    5214:	af c3       	sbi333 $r7, [$r0 + #3]
+    5216:	84 01       	movi55 $r0, #1
+    5218:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    521a:	84 00       	movi55 $r0, #0
+    521c:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}

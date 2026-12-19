@@ -1,0 +1,5 @@
+    ae5e:	46 10 0f 01 	sethi	$r1, #0xf01
+    ae62:	00 00 86 03 	lbi	$r0, [$r1 + #0x603]
+    ae66:	54 00 00 ef 	andi	$r0, $r0, #0xef
+    ae6a:	10 00 86 03 	sbi	$r0, [$r1 + #0x603]
+    ae6e:	dd 9e       	ret5 $lp

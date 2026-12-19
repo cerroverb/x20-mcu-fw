@@ -1,0 +1,7 @@
+    91a0:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    91a2:	49 ff ff f9 	jal	0x9194
+    91a6:	40 00 00 09 	nop
+    91aa:	40 00 00 09 	nop
+    91ae:	40 00 00 09 	nop
+    91b2:	40 00 00 09 	nop
+    91b6:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

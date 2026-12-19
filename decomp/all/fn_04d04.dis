@@ -1,0 +1,17 @@
+    4d04:	3c 0c 01 2e 	lwi.gp	$r0, [ + #0x4b8]
+    4d08:	84 40       	movi55 $r2, #0
+    4d0a:	10 20 00 0e 	sbi	$r2, [$r0 + #0xe]
+    4d0e:	84 42       	movi55 $r2, #2
+    4d10:	ae 81       	sbi333 $r2, [$r0 + #1]
+    4d12:	c1 10       	beqz38 $r1, 0x4d32
+    4d14:	5c f0 80 40 	slti	$r15, $r1, #0x40
+    4d18:	e9 03       	bnezs8 0x4d1e
+    4d1a:	44 10 00 40 	movi	$r1, #0x40
+    4d1e:	10 10 00 0e 	sbi	$r1, [$r0 + #0xe]
+    4d22:	46 00 0f 02 	sethi	$r0, #0xf02
+    4d26:	84 21       	movi55 $r1, #1
+    4d28:	10 10 0f 40 	sbi	$r1, [$r0 + #0xf40]
+    4d2c:	84 23       	movi55 $r1, #3
+    4d2e:	10 10 0f 40 	sbi	$r1, [$r0 + #0xf40]
+    4d32:	84 01       	movi55 $r0, #1
+    4d34:	dd 9e       	ret5 $lp

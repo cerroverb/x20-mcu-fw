@@ -1,0 +1,3 @@
+    d346:	2e 00 07 60 	lbi.gp	$r0, [ + #0x760]
+    d34a:	96 06       	bmski33 $r0, #0
+    d34c:	dd 9e       	ret5 $lp

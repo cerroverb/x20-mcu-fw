@@ -1,0 +1,24 @@
+    ef74:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    ef76:	3e 68 04 ac 	addi.gp	$r6, #0x4ac
+    ef7a:	f0 81       	swi37.sp $r0, [ + #4]
+    ef7c:	fa 06       	movpi45 $r0, #0x16
+    ef7e:	ae 30       	sbi333 $r0, [$r6 + #0]
+    ef80:	84 0f       	movi55 $r0, #0xf
+    ef82:	ae 31       	sbi333 $r0, [$r6 + #1]
+    ef84:	f1 01       	lwi37.sp $r1, [ + #4]
+    ef86:	80 66       	mov55 $r3, $r6
+    ef88:	84 42       	movi55 $r2, #2
+    ef8a:	84 01       	movi55 $r0, #1
+    ef8c:	49 ff ee 0e 	jal	0xcba8
+    ef90:	84 08       	movi55 $r0, #8
+    ef92:	ae 30       	sbi333 $r0, [$r6 + #0]
+    ef94:	84 04       	movi55 $r0, #4
+    ef96:	ae 31       	sbi333 $r0, [$r6 + #1]
+    ef98:	84 01       	movi55 $r0, #1
+    ef9a:	ae 32       	sbi333 $r0, [$r6 + #2]
+    ef9c:	f1 01       	lwi37.sp $r1, [ + #4]
+    ef9e:	84 43       	movi55 $r2, #3
+    efa0:	80 66       	mov55 $r3, $r6
+    efa2:	84 01       	movi55 $r0, #1
+    efa4:	49 ff ee 02 	jal	0xcba8
+    efa8:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

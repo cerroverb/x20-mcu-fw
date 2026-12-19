@@ -1,0 +1,6 @@
+    76c0:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    76c2:	f0 81       	swi37.sp $r0, [ + #4]
+    76c4:	f1 01       	lwi37.sp $r1, [ + #4]
+    76c6:	44 00 40 0a 	movi	$r0, #0x400a
+    76ca:	49 ff e6 fd 	jal	0x44c4
+    76ce:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

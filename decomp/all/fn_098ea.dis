@@ -1,0 +1,6 @@
+    98ea:	84 1f       	movi55 $r0, #-1
+    98ec:	3e 00 05 2c 	sbi.gp	$r0, [ + #0x52c]
+    98f0:	3e 00 05 2b 	sbi.gp	$r0, [ + #0x52b]
+    98f4:	84 00       	movi55 $r0, #0
+    98f6:	3e 00 05 2a 	sbi.gp	$r0, [ + #0x52a]
+    98fa:	dd 9e       	ret5 $lp

@@ -1,0 +1,11 @@
+   1e6d4:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   1e6d6:	84 60       	movi55 $r3, #0
+   1e6d8:	96 90       	zeb33 $r2, $r2
+   1e6da:	d5 08       	j8 0x1e6ea
+   1e6dc:	38 40 8c 00 	lb	$r4, [$r1 + ($r3 << #0)]
+   1e6e0:	9e 91       	subi333 $r2, $r2, #1
+   1e6e2:	38 40 0c 08 	sb	$r4, [$r0 + ($r3 << #0)]
+   1e6e6:	96 90       	zeb33 $r2, $r2
+   1e6e8:	9c d9       	addi333 $r3, $r3, #1
+   1e6ea:	ca f9       	bnez38 $r2, 0x1e6dc
+   1e6ec:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,14 @@
+    3dca:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    3dcc:	46 60 0f 01 	sethi	$r6, #0xf01
+    3dd0:	00 03 01 06 	lbi	$r0, [$r6 + #0x106]
+    3dd4:	54 00 00 bf 	andi	$r0, $r0, #0xbf
+    3dd8:	10 03 01 06 	sbi	$r0, [$r6 + #0x106]
+    3ddc:	40 00 00 09 	nop
+    3de0:	40 00 00 09 	nop
+    3de4:	40 00 00 09 	nop
+    3de8:	40 00 00 09 	nop
+    3dec:	49 00 0d fa 	jal	0x59e0
+    3df0:	00 03 01 06 	lbi	$r0, [$r6 + #0x106]
+    3df4:	58 00 00 40 	ori	$r0, $r0, #0x40
+    3df8:	10 03 01 06 	sbi	$r0, [$r6 + #0x106]
+    3dfc:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

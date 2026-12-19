@@ -1,0 +1,87 @@
+    cc92:	fc 41       	push25 $r10, #8    ! {$r6~$r10, $fp, $gp, $lp}
+    cc94:	80 c2       	mov55 $r6, $r2
+    cc96:	ca 03       	bnez38 $r2, 0xcc9c
+    cc98:	84 c0       	movi55 $r6, #0
+    cc9a:	d5 6f       	j8 0xcd78
+    cc9c:	83 81       	mov55 $fp, $r1
+    cc9e:	84 21       	movi55 $r1, #1
+    cca0:	81 20       	mov55 $r9, $r0
+    cca2:	81 43       	mov55 $r10, $r3
+    cca4:	49 ff e8 af 	jal	0x9e02
+    cca8:	c0 f8       	beqz38 $r0, 0xcc98
+    ccaa:	44 11 99 80 	movi	$r1, #0x19980
+    ccae:	40 04 94 08 	slli	$r0, $r9, #5
+    ccb2:	88 01       	add45 $r0, $r1
+    ccb4:	44 71 99 e0 	movi	$r7, #0x199e0
+    ccb8:	04 80 00 01 	lwi	$r8, [$r0 + #4]
+    ccbc:	fa 03       	movpi45 $r0, #0x13
+    ccbe:	10 04 00 00 	sbi	$r0, [$r8 + #0]
+    ccc2:	fa 1c       	movpi45 $r0, #0x2c
+    ccc4:	42 04 80 24 	mul	$r0, $r9, $r0
+    ccc8:	98 78       	add333 $r1, $r7, $r0
+    ccca:	f0 81       	swi37.sp $r0, [ + #4]
+    cccc:	a0 89       	lwi333 $r2, [$r1 + #4]
+    ccce:	11 c1 00 00 	sbi	$fp, [$r2 + #0]
+    ccd2:	05 c0 80 06 	lwi	$fp, [$r1 + #0x18]
+    ccd6:	00 25 00 00 	lbi	$r2, [$r10 + #0]
+    ccda:	b4 21       	lwi450 $r1, [$r1]
+    ccdc:	10 2e 00 00 	sbi	$r2, [$fp + #0]
+    cce0:	44 20 00 5c 	movi	$r2, #0x5c
+    cce4:	ae 88       	sbi333 $r2, [$r1 + #0]
+    cce6:	49 ff fe 0b 	jal	0xc8fc
+    ccea:	49 ff fe 25 	jal	0xc934
+    ccee:	80 40       	mov55 $r2, $r0
+    ccf0:	c8 2f       	bnez38 $r0, 0xcd4e
+    ccf2:	f0 01       	lwi37.sp $r0, [ + #4]
+    ccf4:	88 07       	add45 $r0, $r7
+    ccf6:	a0 03       	lwi333 $r0, [$r0 + #0xc]
+    ccf8:	a6 40       	lbi333 $r1, [$r0 + #0]
+    ccfa:	96 48       	zeb33 $r1, $r1
+    ccfc:	54 30 80 fe 	andi	$r3, $r1, #0xfe
+    cd00:	c3 f5       	beqz38 $r3, 0xccea
+    cd02:	54 30 80 7c 	andi	$r3, $r1, #0x7c
+    cd06:	c3 0b       	beqz38 $r3, 0xcd1c
+    cd08:	54 10 80 18 	andi	$r1, $r1, #0x18
+    cd0c:	c1 23       	beqz38 $r1, 0xcd52
+    cd0e:	80 09       	mov55 $r0, $r9
+    cd10:	f2 81       	swi37.sp $r2, [ + #4]
+    cd12:	49 ff e7 f0 	jal	0x9cf2
+    cd16:	f2 01       	lwi37.sp $r2, [ + #4]
+    cd18:	80 c2       	mov55 $r6, $r2
+    cd1a:	d5 1d       	j8 0xcd54
+    cd1c:	96 4e       	bmski33 $r1, #1
+    cd1e:	c1 06       	beqz38 $r1, 0xcd2a
+    cd20:	49 ff fe 05 	jal	0xc92a
+    cd24:	5c 63 00 01 	slti	$r6, $r6, #1
+    cd28:	d5 16       	j8 0xcd54
+    cd2a:	c6 0f       	beqz38 $r6, 0xcd48
+    cd2c:	8e c1       	subi45 $r6, #1
+    cd2e:	97 b1       	zeh33 $r6, $r6
+    cd30:	c6 07       	beqz38 $r6, 0xcd3e
+    cd32:	00 15 00 01 	lbi	$r1, [$r10 + #1]
+    cd36:	8d 41       	addi45 $r10, #1
+    cd38:	10 1e 00 00 	sbi	$r1, [$fp + #0]
+    cd3c:	d5 04       	j8 0xcd44
+    cd3e:	fa 21       	movpi45 $r1, #0x11
+    cd40:	10 14 00 00 	sbi	$r1, [$r8 + #0]
+    cd44:	84 3c       	movi55 $r1, #-4
+    cd46:	ae 40       	sbi333 $r1, [$r0 + #0]
+    cd48:	49 ff fd fd 	jal	0xc942
+    cd4c:	d5 cf       	j8 0xccea
+    cd4e:	84 c0       	movi55 $r6, #0
+    cd50:	d5 02       	j8 0xcd54
+    cd52:	80 c1       	mov55 $r6, $r1
+    cd54:	49 ff fd f0 	jal	0xc934
+    cd58:	5a 08 01 05 	bnec	$r0, #1, 0xcd62
+    cd5c:	80 09       	mov55 $r0, $r9
+    cd5e:	49 ff e7 ca 	jal	0x9cf2
+    cd62:	fa 01       	movpi45 $r0, #0x11
+    cd64:	10 04 00 00 	sbi	$r0, [$r8 + #0]
+    cd68:	fa 1c       	movpi45 $r0, #0x2c
+    cd6a:	42 74 80 73 	maddr32	$r7, $r9, $r0
+    cd6e:	a0 3b       	lwi333 $r0, [$r7 + #0xc]
+    cd70:	84 3e       	movi55 $r1, #-2
+    cd72:	ae 40       	sbi333 $r1, [$r0 + #0]
+    cd74:	49 ff fd db 	jal	0xc92a
+    cd78:	80 06       	mov55 $r0, $r6
+    cd7a:	fc c1       	pop25 $r10, #8    ! {$r6~$r10, $fp, $gp, $lp}

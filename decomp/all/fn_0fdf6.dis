@@ -1,0 +1,25 @@
+    fdf6:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    fdf8:	80 c0       	mov55 $r6, $r0
+    fdfa:	a6 00       	lbi333 $r0, [$r0 + #0]
+    fdfc:	5a 08 01 04 	bnec	$r0, #1, 0xfe04
+    fe00:	49 ff fe fe 	jal	0xfbfc
+    fe04:	80 26       	mov55 $r1, $r6
+    fe06:	46 00 00 82 	sethi	$r0, #0x82
+    fe0a:	08 20 80 02 	lbi.bi	$r2, [$r1], #2
+    fe0e:	5a 28 0a 06 	bnec	$r2, #0xa, 0xfe1a
+    fe12:	50 00 06 8c 	addi	$r0, $r0, #0x68c
+    fe16:	fa 46       	movpi45 $r2, #0x16
+    fe18:	d5 07       	j8 0xfe26
+    fe1a:	9f 11       	subi333 $r4, $r2, #1
+    fe1c:	50 00 05 00 	addi	$r0, $r0, #0x500
+    fe20:	fa 5c       	movpi45 $r2, #0x2c
+    fe22:	42 02 08 73 	maddr32	$r0, $r4, $r2
+    fe26:	49 ff 9e a7 	jal	0x3b74
+    fe2a:	46 00 00 82 	sethi	$r0, #0x82
+    fe2e:	84 25       	movi55 $r1, #5
+    fe30:	10 10 00 0c 	sbi	$r1, [$r0 + #0xc]
+    fe34:	a6 70       	lbi333 $r1, [$r6 + #0]
+    fe36:	5a 18 09 05 	bnec	$r1, #9, 0xfe40
+    fe3a:	84 21       	movi55 $r1, #1
+    fe3c:	10 10 01 98 	sbi	$r1, [$r0 + #0x198]
+    fe40:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

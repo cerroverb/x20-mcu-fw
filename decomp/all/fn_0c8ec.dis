@@ -1,0 +1,5 @@
+    c8ec:	3c 0c 01 2e 	lwi.gp	$r0, [ + #0x4b8]
+    c8f0:	84 20       	movi55 $r1, #0
+    c8f2:	02 00 00 09 	lhi	$r0, [$r0 + #0x12]
+    c8f6:	40 00 80 06 	slt	$r0, $r1, $r0
+    c8fa:	dd 9e       	ret5 $lp

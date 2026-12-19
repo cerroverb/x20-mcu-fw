@@ -1,0 +1,13 @@
+    a2da:	46 10 00 80 	sethi	$r1, #0x80
+    a2de:	04 00 80 5f 	lwi	$r0, [$r1 + #0x17c]
+    a2e2:	c0 0d       	beqz38 $r0, 0xa2fc
+    a2e4:	8e 01       	subi45 $r0, #1
+    a2e6:	14 00 80 5f 	swi	$r0, [$r1 + #0x17c]
+    a2ea:	46 00 0f 02 	sethi	$r0, #0xf02
+    a2ee:	84 20       	movi55 $r1, #0
+    a2f0:	10 10 00 0b 	sbi	$r1, [$r0 + #0xb]
+    a2f4:	10 10 00 0b 	sbi	$r1, [$r0 + #0xb]
+    a2f8:	84 00       	movi55 $r0, #0
+    a2fa:	dd 9e       	ret5 $lp
+    a2fc:	84 01       	movi55 $r0, #1
+    a2fe:	dd 9e       	ret5 $lp

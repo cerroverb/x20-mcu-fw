@@ -1,0 +1,18 @@
+    6b00:	fc 02       	push25 $r6, #16    ! {$r6, $fp, $gp, $lp}
+    6b02:	b6 1f       	swi450 $r0, [$sp]
+    6b04:	f1 81       	swi37.sp $r1, [ + #4]
+    6b06:	50 0f 80 0d 	addi	$r0, $sp, #0xd
+    6b0a:	b4 3f       	lwi450 $r1, [$sp]
+    6b0c:	f2 01       	lwi37.sp $r2, [ + #4]
+    6b0e:	49 00 12 05 	jal	0x8f18
+    6b12:	00 0f 80 0d 	lbi	$r0, [$sp + #0xd]
+    6b16:	5a 08 02 0e 	bnec	$r0, #2, 0x6b32
+    6b1a:	3c 00 02 bc 	lhi.gp	$r0, [ + #0x578]
+    6b1e:	02 1f 80 07 	lhi	$r1, [$sp + #0xe]
+    6b22:	e2 20       	slt45 $r1, $r0
+    6b24:	84 00       	movi55 $r0, #0
+    6b26:	e8 04       	beqzs8 0x6b2e
+    6b28:	02 0f 80 07 	lhi	$r0, [$sp + #0xe]
+    6b2c:	96 01       	zeh33 $r0, $r0
+    6b2e:	3c 08 02 87 	shi.gp	$r0, [ + #0x50e]
+    6b32:	fc 82       	pop25 $r6, #16    ! {$r6, $fp, $gp, $lp}

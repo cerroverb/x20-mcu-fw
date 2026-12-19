@@ -1,0 +1,19 @@
+    d380:	2e 00 07 60 	lbi.gp	$r0, [ + #0x760]
+    d384:	96 2e       	bmski33 $r0, #5
+    d386:	c0 1a       	beqz38 $r0, 0xd3ba
+    d388:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    d38a:	84 01       	movi55 $r0, #1
+    d38c:	49 ff e8 28 	jal	0xa3dc
+    d390:	46 00 0f 02 	sethi	$r0, #0xf02
+    d394:	84 28       	movi55 $r1, #8
+    d396:	10 10 0f 50 	sbi	$r1, [$r0 + #0xf50]
+    d39a:	44 00 00 64 	movi	$r0, #0x64
+    d39e:	49 ff e8 1f 	jal	0xa3dc
+    d3a2:	46 00 0f 01 	sethi	$r0, #0xf01
+    d3a6:	00 10 0f 01 	lbi	$r1, [$r0 + #0xf01]
+    d3aa:	58 10 80 20 	ori	$r1, $r1, #0x20
+    d3ae:	10 10 0f 01 	sbi	$r1, [$r0 + #0xf01]
+    d3b2:	84 20       	movi55 $r1, #0
+    d3b4:	10 10 0f 07 	sbi	$r1, [$r0 + #0xf07]
+    d3b8:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    d3ba:	dd 9e       	ret5 $lp

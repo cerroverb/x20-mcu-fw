@@ -1,0 +1,46 @@
+   1ea1a:	fc 20       	push25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+   1ea1c:	46 60 0f 02 	sethi	$r6, #0xf02
+   1ea20:	85 02       	movi55 $r8, #2
+   1ea22:	10 83 0f e0 	sbi	$r8, [$r6 + #0xfe0]
+   1ea26:	84 01       	movi55 $r0, #1
+   1ea28:	49 ff ff e5 	jal	0x1e9f2
+   1ea2c:	80 06       	mov55 $r0, $r6
+   1ea2e:	00 10 0f e4 	lbi	$r1, [$r0 + #0xfe4]
+   1ea32:	84 e0       	movi55 $r7, #0
+   1ea34:	54 10 80 ef 	andi	$r1, $r1, #0xef
+   1ea38:	10 10 0f e4 	sbi	$r1, [$r0 + #0xfe4]
+   1ea3c:	00 10 0f e8 	lbi	$r1, [$r0 + #0xfe8]
+   1ea40:	54 10 80 ef 	andi	$r1, $r1, #0xef
+   1ea44:	10 10 0f e8 	sbi	$r1, [$r0 + #0xfe8]
+   1ea48:	10 73 0f e0 	sbi	$r7, [$r6 + #0xfe0]
+   1ea4c:	46 60 0f 02 	sethi	$r6, #0xf02
+   1ea50:	58 63 0f 50 	ori	$r6, $r6, #0xf50
+   1ea54:	84 08       	movi55 $r0, #8
+   1ea56:	ae 30       	sbi333 $r0, [$r6 + #0]
+   1ea58:	84 01       	movi55 $r0, #1
+   1ea5a:	49 ff ff cc 	jal	0x1e9f2
+   1ea5e:	50 03 00 26 	addi	$r0, $r6, #0x26
+   1ea62:	10 80 00 00 	sbi	$r8, [$r0 + #0]
+   1ea66:	46 00 0f 02 	sethi	$r0, #0xf02
+   1ea6a:	84 61       	movi55 $r3, #1
+   1ea6c:	10 30 0f 58 	sbi	$r3, [$r0 + #0xf58]
+   1ea70:	94 1e       	slli333 $r0, $r3, #6
+   1ea72:	ae 30       	sbi333 $r0, [$r6 + #0]
+   1ea74:	44 00 00 71 	movi	$r0, #0x71
+   1ea78:	ae 30       	sbi333 $r0, [$r6 + #0]
+   1ea7a:	46 10 0f 02 	sethi	$r1, #0xf02
+   1ea7e:	10 70 8f 54 	sbi	$r7, [$r1 + #0xf54]
+   1ea82:	46 00 0f 02 	sethi	$r0, #0xf02
+   1ea86:	58 60 0f 52 	ori	$r6, $r0, #0xf52
+   1ea8a:	84 e4       	movi55 $r7, #4
+   1ea8c:	af f0       	sbi333 $r7, [$r6 + #0]
+   1ea8e:	10 30 8f 40 	sbi	$r3, [$r1 + #0xf40]
+   1ea92:	fa 73       	movpi45 $r3, #0x23
+   1ea94:	10 30 0f 44 	sbi	$r3, [$r0 + #0xf44]
+   1ea98:	d5 04       	j8 0x1eaa0
+   1ea9a:	af f0       	sbi333 $r7, [$r6 + #0]
+   1ea9c:	49 ff fb 3f 	jal	0x1e11a
+   1eaa0:	a6 30       	lbi333 $r0, [$r6 + #0]
+   1eaa2:	96 16       	bmski33 $r0, #2
+   1eaa4:	c8 fb       	bnez38 $r0, 0x1ea9a
+   1eaa6:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}

@@ -1,0 +1,26 @@
+   166ba:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   166bc:	46 60 00 80 	sethi	$r6, #0x80
+   166c0:	50 33 0d 00 	addi	$r3, $r6, #0xd00
+   166c4:	80 03       	mov55 $r0, $r3
+   166c6:	50 13 0f 00 	addi	$r1, $r6, #0xf00
+   166ca:	44 20 00 a8 	movi	$r2, #0xa8
+   166ce:	49 ff 6a 53 	jal	0x3b74
+   166d2:	80 60       	mov55 $r3, $r0
+   166d4:	84 00       	movi55 $r0, #0
+   166d6:	10 03 0a 02 	sbi	$r0, [$r6 + #0xa02]
+   166da:	84 90       	movi55 $r4, #-16
+   166dc:	50 63 0a 02 	addi	$r6, $r6, #0xa02
+   166e0:	a6 70       	lbi333 $r1, [$r6 + #0]
+   166e2:	5c f0 80 a8 	slti	$r15, $r1, #0xa8
+   166e6:	e8 0c       	beqzs8 0x166fe
+   166e8:	88 23       	add45 $r1, $r3
+   166ea:	a6 08       	lbi333 $r0, [$r1 + #0]
+   166ec:	40 20 10 09 	srli	$r2, $r0, #4
+   166f0:	fe 26       	and33 $r0, $r4
+   166f2:	fe 17       	or33 $r0, $r2
+   166f4:	ae 08       	sbi333 $r0, [$r1 + #0]
+   166f6:	a6 30       	lbi333 $r0, [$r6 + #0]
+   166f8:	8c 01       	addi45 $r0, #1
+   166fa:	ae 30       	sbi333 $r0, [$r6 + #0]
+   166fc:	d5 f2       	j8 0x166e0
+   166fe:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

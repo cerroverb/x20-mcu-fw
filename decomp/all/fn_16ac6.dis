@@ -1,0 +1,18 @@
+   16ac6:	fc 02       	push25 $r6, #16    ! {$r6, $fp, $gp, $lp}
+   16ac8:	46 60 00 81 	sethi	$r6, #0x81
+   16acc:	f0 81       	swi37.sp $r0, [ + #4]
+   16ace:	f1 82       	swi37.sp $r1, [ + #8]
+   16ad0:	f2 83       	swi37.sp $r2, [ + #0xc]
+   16ad2:	f1 01       	lwi37.sp $r1, [ + #4]
+   16ad4:	50 03 0a 00 	addi	$r0, $r6, #0xa00
+   16ad8:	fa 40       	movpi45 $r2, #0x10
+   16ada:	49 ff 68 57 	jal	0x3b88
+   16ade:	f1 02       	lwi37.sp $r1, [ + #8]
+   16ae0:	50 03 0a 10 	addi	$r0, $r6, #0xa10
+   16ae4:	fa 40       	movpi45 $r2, #0x10
+   16ae6:	49 ff 68 51 	jal	0x3b88
+   16aea:	50 03 0a 20 	addi	$r0, $r6, #0xa20
+   16aee:	f1 03       	lwi37.sp $r1, [ + #0xc]
+   16af0:	fa 40       	movpi45 $r2, #0x10
+   16af2:	49 ff 68 4b 	jal	0x3b88
+   16af6:	fc 82       	pop25 $r6, #16    ! {$r6, $fp, $gp, $lp}

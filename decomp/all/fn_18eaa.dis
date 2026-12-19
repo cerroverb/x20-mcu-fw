@@ -1,0 +1,16 @@
+   18eaa:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   18eac:	46 24 c9 57 	sethi	$r2, #0x4c957
+   18eb0:	46 35 85 1f 	sethi	$r3, #0x5851f
+   18eb4:	3c 0c 01 08 	lwi.gp	$r0, [ + #0x420]
+   18eb8:	3c 1c 01 09 	lwi.gp	$r1, [ + #0x424]
+   18ebc:	50 21 0f 2d 	addi	$r2, $r2, #0xf2d
+   18ec0:	50 31 84 2d 	addi	$r3, $r3, #0x42d
+   18ec4:	49 00 00 14 	jal	0x18eec
+   18ec8:	9c 81       	addi333 $r2, $r0, #1
+   18eca:	40 01 00 06 	slt	$r0, $r2, $r0
+   18ece:	88 20       	add45 $r1, $r0
+   18ed0:	94 09       	slli333 $r0, $r1, #1
+   18ed2:	3c 2e 01 08 	swi.gp	$r2, [ + #0x420]
+   18ed6:	3c 1e 01 09 	swi.gp	$r1, [ + #0x424]
+   18eda:	92 01       	srli45 $r0, #1
+   18edc:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,16 @@
+   102bc:	fc 20       	push25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+   102be:	49 ff e3 17 	jal	0xc8ec
+   102c2:	80 e0       	mov55 $r7, $r0
+   102c4:	c8 16       	bnez38 $r0, 0x102f0
+   102c6:	46 10 00 80 	sethi	$r1, #0x80
+   102ca:	46 60 00 82 	sethi	$r6, #0x82
+   102ce:	00 10 8a 15 	lbi	$r1, [$r1 + #0xa15]
+   102d2:	10 13 00 33 	sbi	$r1, [$r6 + #0x33]
+   102d6:	49 ff c2 66 	jal	0x87a2
+   102da:	fa 0e       	movpi45 $r0, #0x1e
+   102dc:	10 03 00 35 	sbi	$r0, [$r6 + #0x35]
+   102e0:	49 ff e2 e2 	jal	0xc8a4
+   102e4:	10 73 00 37 	sbi	$r7, [$r6 + #0x37]
+   102e8:	44 00 00 a3 	movi	$r0, #0xa3
+   102ec:	49 ff ae b2 	jal	0x6050
+   102f0:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}

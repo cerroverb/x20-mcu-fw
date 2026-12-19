@@ -1,0 +1,9 @@
+    d9d4:	46 10 00 80 	sethi	$r1, #0x80
+    d9d8:	00 00 8a 9e 	lbi	$r0, [$r1 + #0xa9e]
+    d9dc:	04 10 82 8a 	lwi	$r1, [$r1 + #0xa28]
+    d9e0:	40 00 80 37 	divr	$r0, $r1, $r1, $r0
+    d9e4:	c9 05       	bnez38 $r1, 0xd9ee
+    d9e6:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    d9e8:	49 ff fe ad 	jal	0xd742
+    d9ec:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    d9ee:	dd 9e       	ret5 $lp

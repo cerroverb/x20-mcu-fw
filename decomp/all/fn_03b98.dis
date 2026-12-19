@@ -1,0 +1,11 @@
+    3b98:	99 42       	add333 $r5, $r0, $r2
+    3b9a:	d0 0c       	beqs38 $r0, 0x3bb2
+    3b9c:	08 30 00 01 	lbi.bi	$r3, [$r0], #1
+    3ba0:	08 40 80 01 	lbi.bi	$r4, [$r1], #1
+    3ba4:	4c 32 3f fb 	beq	$r3, $r4, 0x3b9a
+    3ba8:	e2 83       	slt45 $r4, $r3
+    3baa:	84 1f       	movi55 $r0, #-1
+    3bac:	40 07 bc 1b 	cmovn	$r0, $r15, $r15
+    3bb0:	dd 9e       	ret5 $lp
+    3bb2:	84 00       	movi55 $r0, #0
+    3bb4:	dd 9e       	ret5 $lp

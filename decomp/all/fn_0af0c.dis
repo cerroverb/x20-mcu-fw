@@ -1,0 +1,18 @@
+    af0c:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    af0e:	46 60 00 80 	sethi	$r6, #0x80
+    af12:	50 13 0b 00 	addi	$r1, $r6, #0xb00
+    af16:	c8 04       	bnez38 $r0, 0xaf1e
+    af18:	44 03 c0 40 	movi	$r0, #0x3c040
+    af1c:	d5 0a       	j8 0xaf30
+    af1e:	5a 08 01 05 	bnec	$r0, #1, 0xaf28
+    af22:	44 03 c0 50 	movi	$r0, #0x3c050
+    af26:	d5 05       	j8 0xaf30
+    af28:	5a 08 02 07 	bnec	$r0, #2, 0xaf36
+    af2c:	44 03 d0 00 	movi	$r0, #0x3d000
+    af30:	fa 40       	movpi45 $r2, #0x10
+    af32:	49 ff d9 ac 	jal	0x628a
+    af36:	50 13 0b 00 	addi	$r1, $r6, #0xb00
+    af3a:	fa 40       	movpi45 $r2, #0x10
+    af3c:	3e 08 06 a9 	addi.gp	$r0, #0x6a9
+    af40:	49 ff c6 1a 	jal	0x3b74
+    af44:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,3 @@
+    3824:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    3826:	49 00 01 9b 	jal	0x3b5c
+    382a:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,7 @@
+    4f84:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    4f86:	a4 41       	lhi333 $r1, [$r0 + #2]
+    4f88:	3c 0c 01 2e 	lwi.gp	$r0, [ + #0x4b8]
+    4f8c:	10 10 00 11 	sbi	$r1, [$r0 + #0x11]
+    4f90:	49 ff fe 50 	jal	0x4c30
+    4f94:	84 00       	movi55 $r0, #0
+    4f96:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

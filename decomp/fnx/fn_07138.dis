@@ -1,0 +1,4 @@
+    7138:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    713a:	49 00 57 07 	jal	0x11f48
+    713e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    7140:	dd 9e       	ret5 $lp

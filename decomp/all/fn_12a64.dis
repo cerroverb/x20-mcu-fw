@@ -1,0 +1,141 @@
+   12a64:	fc 03       	push25 $r6, #24    ! {$r6, $fp, $gp, $lp}
+   12a66:	84 00       	movi55 $r0, #0
+   12a68:	46 60 00 82 	sethi	$r6, #0x82
+   12a6c:	12 0f 80 08 	shi	$r0, [$sp + #0x10]
+   12a70:	12 0f 80 09 	shi	$r0, [$sp + #0x12]
+   12a74:	84 20       	movi55 $r1, #0
+   12a76:	b0 05       	addri36.sp $r0, #0x14
+   12a78:	49 ff ed 35 	jal	0x104e2
+   12a7c:	50 03 01 e5 	addi	$r0, $r6, #0x1e5
+   12a80:	00 13 01 e5 	lbi	$r1, [$r6 + #0x1e5]
+   12a84:	a6 01       	lbi333 $r0, [$r0 + #1]
+   12a86:	b0 84       	addri36.sp $r2, #0x10
+   12a88:	40 00 20 08 	slli	$r0, $r0, #8
+   12a8c:	fe 47       	or33 $r1, $r0
+   12a8e:	96 4b       	seh33 $r1, $r1
+   12a90:	b0 05       	addri36.sp $r0, #0x14
+   12a92:	50 3f 80 12 	addi	$r3, $sp, #0x12
+   12a96:	84 80       	movi55 $r4, #0
+   12a98:	49 ff ee 89 	jal	0x107aa
+   12a9c:	02 1f 80 09 	lhi	$r1, [$sp + #0x12]
+   12aa0:	44 0f 80 00 	movi	$r0, #-32768
+   12aa4:	88 20       	add45 $r1, $r0
+   12aa6:	96 49       	zeh33 $r1, $r1
+   12aa8:	10 13 01 ed 	sbi	$r1, [$r6 + #0x1ed]
+   12aac:	92 28       	srli45 $r1, #8
+   12aae:	10 13 01 ee 	sbi	$r1, [$r6 + #0x1ee]
+   12ab2:	02 1f 80 08 	lhi	$r1, [$sp + #0x10]
+   12ab6:	88 01       	add45 $r0, $r1
+   12ab8:	96 01       	zeh33 $r0, $r0
+   12aba:	10 03 01 ef 	sbi	$r0, [$r6 + #0x1ef]
+   12abe:	92 08       	srli45 $r0, #8
+   12ac0:	10 03 01 f0 	sbi	$r0, [$r6 + #0x1f0]
+   12ac4:	00 0f 80 11 	lbi	$r0, [$sp + #0x11]
+   12ac8:	00 1f 80 13 	lbi	$r1, [$sp + #0x13]
+   12acc:	2e 50 05 22 	lbi.gp	$r5, [ + #0x522]
+   12ad0:	56 00 00 80 	xori	$r0, $r0, #0x80
+   12ad4:	56 10 80 80 	xori	$r1, $r1, #0x80
+   12ad8:	3e 00 05 1f 	sbi.gp	$r0, [ + #0x51f]
+   12adc:	3e 10 05 1d 	sbi.gp	$r1, [ + #0x51d]
+   12ae0:	d9 04       	bnes38 $r1, 0x12ae8
+   12ae2:	2e 50 05 15 	lbi.gp	$r5, [ + #0x515]
+   12ae6:	d0 07       	beqs38 $r0, 0x12af4
+   12ae8:	3e 10 05 14 	sbi.gp	$r1, [ + #0x514]
+   12aec:	3e 00 05 1a 	sbi.gp	$r0, [ + #0x51a]
+   12af0:	49 ff e9 b9 	jal	0xfe62
+   12af4:	00 13 00 11 	lbi	$r1, [$r6 + #0x11]
+   12af8:	50 03 07 40 	addi	$r0, $r6, #0x740
+   12afc:	b6 3f       	swi450 $r1, [$sp]
+   12afe:	00 13 00 12 	lbi	$r1, [$r6 + #0x12]
+   12b02:	50 53 00 e9 	addi	$r5, $r6, #0xe9
+   12b06:	f1 81       	swi37.sp $r1, [ + #4]
+   12b08:	84 22       	movi55 $r1, #2
+   12b0a:	f1 82       	swi37.sp $r1, [ + #8]
+   12b0c:	50 23 00 ea 	addi	$r2, $r6, #0xea
+   12b10:	80 20       	mov55 $r1, $r0
+   12b12:	50 33 00 eb 	addi	$r3, $r6, #0xeb
+   12b16:	50 43 00 e8 	addi	$r4, $r6, #0xe8
+   12b1a:	49 ff ef 21 	jal	0x1095c
+   12b1e:	2e 50 05 1c 	lbi.gp	$r5, [ + #0x51c]
+   12b22:	3e 00 05 25 	sbi.gp	$r0, [ + #0x525]
+   12b26:	d0 03       	beqs38 $r0, 0x12b2c
+   12b28:	49 ff e9 9d 	jal	0xfe62
+   12b2c:	46 60 00 82 	sethi	$r6, #0x82
+   12b30:	50 03 07 60 	addi	$r0, $r6, #0x760
+   12b34:	00 13 00 13 	lbi	$r1, [$r6 + #0x13]
+   12b38:	50 53 00 ed 	addi	$r5, $r6, #0xed
+   12b3c:	b6 3f       	swi450 $r1, [$sp]
+   12b3e:	00 13 00 14 	lbi	$r1, [$r6 + #0x14]
+   12b42:	50 23 00 ee 	addi	$r2, $r6, #0xee
+   12b46:	f1 81       	swi37.sp $r1, [ + #4]
+   12b48:	84 23       	movi55 $r1, #3
+   12b4a:	f1 82       	swi37.sp $r1, [ + #8]
+   12b4c:	50 33 00 ef 	addi	$r3, $r6, #0xef
+   12b50:	80 20       	mov55 $r1, $r0
+   12b52:	50 43 00 ec 	addi	$r4, $r6, #0xec
+   12b56:	49 ff ef 03 	jal	0x1095c
+   12b5a:	2e 50 05 10 	lbi.gp	$r5, [ + #0x510]
+   12b5e:	3e 00 05 17 	sbi.gp	$r0, [ + #0x517]
+   12b62:	d0 03       	beqs38 $r0, 0x12b68
+   12b64:	49 ff e9 7f 	jal	0xfe62
+   12b68:	84 21       	movi55 $r1, #1
+   12b6a:	b0 05       	addri36.sp $r0, #0x14
+   12b6c:	49 ff ec bb 	jal	0x104e2
+   12b70:	50 03 01 e9 	addi	$r0, $r6, #0x1e9
+   12b74:	00 13 01 e9 	lbi	$r1, [$r6 + #0x1e9]
+   12b78:	a6 01       	lbi333 $r0, [$r0 + #1]
+   12b7a:	b0 84       	addri36.sp $r2, #0x10
+   12b7c:	40 00 20 08 	slli	$r0, $r0, #8
+   12b80:	fe 47       	or33 $r1, $r0
+   12b82:	96 4b       	seh33 $r1, $r1
+   12b84:	b0 05       	addri36.sp $r0, #0x14
+   12b86:	50 3f 80 12 	addi	$r3, $sp, #0x12
+   12b8a:	84 81       	movi55 $r4, #1
+   12b8c:	49 ff ee 0f 	jal	0x107aa
+   12b90:	02 1f 80 09 	lhi	$r1, [$sp + #0x12]
+   12b94:	44 0f 80 00 	movi	$r0, #-32768
+   12b98:	88 20       	add45 $r1, $r0
+   12b9a:	96 49       	zeh33 $r1, $r1
+   12b9c:	10 13 01 f1 	sbi	$r1, [$r6 + #0x1f1]
+   12ba0:	92 28       	srli45 $r1, #8
+   12ba2:	10 13 01 f2 	sbi	$r1, [$r6 + #0x1f2]
+   12ba6:	02 1f 80 08 	lhi	$r1, [$sp + #0x10]
+   12baa:	88 01       	add45 $r0, $r1
+   12bac:	96 01       	zeh33 $r0, $r0
+   12bae:	10 03 01 f3 	sbi	$r0, [$r6 + #0x1f3]
+   12bb2:	92 08       	srli45 $r0, #8
+   12bb4:	10 03 01 f4 	sbi	$r0, [$r6 + #0x1f4]
+   12bb8:	00 0f 80 11 	lbi	$r0, [$sp + #0x11]
+   12bbc:	00 1f 80 13 	lbi	$r1, [$sp + #0x13]
+   12bc0:	2e 50 05 12 	lbi.gp	$r5, [ + #0x512]
+   12bc4:	56 00 00 80 	xori	$r0, $r0, #0x80
+   12bc8:	56 10 80 80 	xori	$r1, $r1, #0x80
+   12bcc:	3e 00 05 1b 	sbi.gp	$r0, [ + #0x51b]
+   12bd0:	3e 10 05 26 	sbi.gp	$r1, [ + #0x526]
+   12bd4:	d9 04       	bnes38 $r1, 0x12bdc
+   12bd6:	2e 50 05 11 	lbi.gp	$r5, [ + #0x511]
+   12bda:	d0 07       	beqs38 $r0, 0x12be8
+   12bdc:	3e 10 05 20 	sbi.gp	$r1, [ + #0x520]
+   12be0:	3e 00 05 16 	sbi.gp	$r0, [ + #0x516]
+   12be4:	49 ff e9 3f 	jal	0xfe62
+   12be8:	46 60 00 82 	sethi	$r6, #0x82
+   12bec:	50 13 00 54 	addi	$r1, $r6, #0x54
+   12bf0:	2e 00 05 1f 	lbi.gp	$r0, [ + #0x51f]
+   12bf4:	49 ff ff 2e 	jal	0x12a50
+   12bf8:	50 13 00 55 	addi	$r1, $r6, #0x55
+   12bfc:	2e 00 05 1d 	lbi.gp	$r0, [ + #0x51d]
+   12c00:	49 ff ff 28 	jal	0x12a50
+   12c04:	50 13 00 56 	addi	$r1, $r6, #0x56
+   12c08:	2e 00 05 1b 	lbi.gp	$r0, [ + #0x51b]
+   12c0c:	49 ff ff 22 	jal	0x12a50
+   12c10:	2e 00 05 26 	lbi.gp	$r0, [ + #0x526]
+   12c14:	50 13 00 57 	addi	$r1, $r6, #0x57
+   12c18:	49 ff ff 1c 	jal	0x12a50
+   12c1c:	a6 30       	lbi333 $r0, [$r6 + #0]
+   12c1e:	8c 01       	addi45 $r0, #1
+   12c20:	96 00       	zeb33 $r0, $r0
+   12c22:	e6 10       	slti45 $r0, #0x10
+   12c24:	e9 02       	bnezs8 0x12c28
+   12c26:	84 00       	movi55 $r0, #0
+   12c28:	ae 30       	sbi333 $r0, [$r6 + #0]
+   12c2a:	fc 83       	pop25 $r6, #24    ! {$r6, $fp, $gp, $lp}

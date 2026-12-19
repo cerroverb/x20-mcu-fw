@@ -1,0 +1,17 @@
+    9c24:	84 00       	movi55 $r0, #0
+    9c26:	44 11 9a 64 	movi	$r1, #0x19a64
+    9c2a:	98 81       	add333 $r2, $r0, $r1
+    9c2c:	a6 d4       	lbi333 $r3, [$r2 + #4]
+    9c2e:	38 20 80 02 	lw	$r2, [$r1 + ($r0 << #0)]
+    9c32:	8c 08       	addi45 $r0, #8
+    9c34:	ae d0       	sbi333 $r3, [$r2 + #0]
+    9c36:	5a 08 f8 fa 	bnec	$r0, #0xf8, 0x9c2a
+    9c3a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    9c3c:	46 00 0f 01 	sethi	$r0, #0xf01
+    9c40:	fa 20       	movpi45 $r1, #0x10
+    9c42:	10 10 01 00 	sbi	$r1, [$r0 + #0x100]
+    9c46:	00 10 01 04 	lbi	$r1, [$r0 + #0x104]
+    9c4a:	58 10 80 10 	ori	$r1, $r1, #0x10
+    9c4e:	10 10 01 04 	sbi	$r1, [$r0 + #0x104]
+    9c52:	49 ff f5 6c 	jal	0x872a
+    9c56:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

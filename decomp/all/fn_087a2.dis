@@ -1,0 +1,13 @@
+    87a2:	46 10 00 80 	sethi	$r1, #0x80
+    87a6:	5a 00 02 0b 	beqc	$r0, #2, 0x87bc
+    87aa:	5a 00 03 0c 	beqc	$r0, #3, 0x87c2
+    87ae:	5a 00 01 04 	beqc	$r0, #1, 0x87b6
+    87b2:	84 00       	movi55 $r0, #0
+    87b4:	d5 08       	j8 0x87c4
+    87b6:	44 0f ff 80 	movi	$r0, #-128
+    87ba:	d5 05       	j8 0x87c4
+    87bc:	44 0f ff aa 	movi	$r0, #-86
+    87c0:	d5 02       	j8 0x87c4
+    87c2:	84 1f       	movi55 $r0, #-1
+    87c4:	10 00 8a 15 	sbi	$r0, [$r1 + #0xa15]
+    87c8:	dd 9e       	ret5 $lp

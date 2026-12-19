@@ -1,0 +1,7 @@
+   12a2a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   12a2c:	c9 04       	bnez38 $r1, 0x12a34
+   12a2e:	49 ff a8 4f 	jal	0x7acc
+   12a32:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   12a34:	5a 18 01 04 	bnec	$r1, #1, 0x12a3c
+   12a38:	49 ff a8 5a 	jal	0x7aec
+   12a3c:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

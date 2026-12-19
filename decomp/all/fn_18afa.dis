@@ -1,0 +1,12 @@
+   18afa:	46 30 00 81 	sethi	$r3, #0x81
+   18afe:	50 51 8b 00 	addi	$r5, $r3, #0xb00
+   18b02:	50 31 8b 0c 	addi	$r3, $r3, #0xb0c
+   18b06:	ae 28       	sbi333 $r0, [$r5 + #0]
+   18b08:	ae 69       	sbi333 $r1, [$r5 + #1]
+   18b0a:	ae aa       	sbi333 $r2, [$r5 + #2]
+   18b0c:	10 02 81 00 	sbi	$r0, [$r5 + #0x100]
+   18b10:	10 12 81 01 	sbi	$r1, [$r5 + #0x101]
+   18b14:	10 22 81 02 	sbi	$r2, [$r5 + #0x102]
+   18b18:	8c a3       	addi45 $r5, #3
+   18b1a:	db f6       	bnes38 $r3, 0x18b06
+   18b1c:	dd 9e       	ret5 $lp

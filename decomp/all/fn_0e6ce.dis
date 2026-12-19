@@ -1,0 +1,34 @@
+    e6ce:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    e6d0:	44 10 00 ac 	movi	$r1, #0xac
+    e6d4:	84 40       	movi55 $r2, #0
+    e6d6:	44 00 00 7d 	movi	$r0, #0x7d
+    e6da:	49 00 39 eb 	jal	0x15ab0
+    e6de:	49 00 39 b4 	jal	0x15a46
+    e6e2:	84 01       	movi55 $r0, #1
+    e6e4:	49 ff de 72 	jal	0xa3c8
+    e6e8:	84 20       	movi55 $r1, #0
+    e6ea:	80 41       	mov55 $r2, $r1
+    e6ec:	44 00 00 5a 	movi	$r0, #0x5a
+    e6f0:	49 00 39 e0 	jal	0x15ab0
+    e6f4:	49 00 39 a9 	jal	0x15a46
+    e6f8:	84 20       	movi55 $r1, #0
+    e6fa:	80 41       	mov55 $r2, $r1
+    e6fc:	44 00 00 30 	movi	$r0, #0x30
+    e700:	49 00 39 d8 	jal	0x15ab0
+    e704:	49 00 39 a1 	jal	0x15a46
+    e708:	fa 0a       	movpi45 $r0, #0x1a
+    e70a:	fa 30       	movpi45 $r1, #0x20
+    e70c:	84 40       	movi55 $r2, #0
+    e70e:	49 00 39 d1 	jal	0x15ab0
+    e712:	49 00 39 9a 	jal	0x15a46
+    e716:	fa 10       	movpi45 $r0, #0x20
+    e718:	44 10 00 ff 	movi	$r1, #0xff
+    e71c:	84 40       	movi55 $r2, #0
+    e71e:	49 00 39 c9 	jal	0x15ab0
+    e722:	49 00 39 92 	jal	0x15a46
+    e726:	46 00 00 82 	sethi	$r0, #0x82
+    e72a:	fa 3c       	movpi45 $r1, #0x2c
+    e72c:	10 10 00 c7 	sbi	$r1, [$r0 + #0xc7]
+    e730:	84 21       	movi55 $r1, #1
+    e732:	10 10 00 c8 	sbi	$r1, [$r0 + #0xc8]
+    e736:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,9 @@
+    711e:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    7120:	46 00 00 80 	sethi	$r0, #0x80
+    7124:	00 00 00 ef 	lbi	$r0, [$r0 + #0xef]
+    7128:	c8 03       	bnez38 $r0, 0x712e
+    712a:	49 00 7c 31 	jal	0x1698c
+    712e:	49 00 0a d8 	jal	0x86de
+    7132:	49 ff ff 26 	jal	0x6f7e
+    7136:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    7138:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}

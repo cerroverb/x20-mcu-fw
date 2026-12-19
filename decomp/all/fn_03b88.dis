@@ -1,0 +1,6 @@
+    3b88:	80 60       	mov55 $r3, $r0
+    3b8a:	99 5a       	add333 $r5, $r3, $r2
+    3b8c:	d3 04       	beqs38 $r3, 0x3b94
+    3b8e:	18 11 80 01 	sbi.bi	$r1, [$r3], #1
+    3b92:	d5 fd       	j8 0x3b8c
+    3b94:	dd 9e       	ret5 $lp

@@ -1,0 +1,6 @@
+    fbca:	a6 80       	lbi333 $r2, [$r0 + #0]
+    fbcc:	46 10 00 82 	sethi	$r1, #0x82
+    fbd0:	10 20 80 80 	sbi	$r2, [$r1 + #0x80]
+    fbd4:	a6 01       	lbi333 $r0, [$r0 + #1]
+    fbd6:	10 00 80 81 	sbi	$r0, [$r1 + #0x81]
+    fbda:	dd 9e       	ret5 $lp

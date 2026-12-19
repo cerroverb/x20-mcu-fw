@@ -1,0 +1,4 @@
+    3888:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    388a:	49 00 01 6d 	jal	0x3b64
+    388e:	49 00 ab 70 	jal	0x18f6e
+    3892:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

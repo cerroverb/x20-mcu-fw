@@ -1,0 +1,16 @@
+    62ba:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    62bc:	46 60 00 80 	sethi	$r6, #0x80
+    62c0:	f0 81       	swi37.sp $r0, [ + #4]
+    62c2:	84 01       	movi55 $r0, #1
+    62c4:	10 03 00 ef 	sbi	$r0, [$r6 + #0xef]
+    62c8:	49 00 17 6c 	jal	0x91a0
+    62cc:	f0 01       	lwi37.sp $r0, [ + #4]
+    62ce:	49 ff cf 19 	jal	0x100
+    62d2:	f0 01       	lwi37.sp $r0, [ + #4]
+    62d4:	44 10 04 00 	movi	$r1, #0x400
+    62d8:	50 23 0b 00 	addi	$r2, $r6, #0xb00
+    62dc:	49 ff cf ae 	jal	0x238
+    62e0:	49 00 17 50 	jal	0x9180
+    62e4:	84 00       	movi55 $r0, #0
+    62e6:	10 03 00 ef 	sbi	$r0, [$r6 + #0xef]
+    62ea:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

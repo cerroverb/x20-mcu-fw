@@ -1,0 +1,9 @@
+   12ed6:	fc 02       	push25 $r6, #16    ! {$r6, $fp, $gp, $lp}
+   12ed8:	44 01 b1 68 	movi	$r0, #0x1b168
+   12edc:	80 3f       	mov55 $r1, $sp
+   12ede:	3a 20 14 00 	lmw.bi $r2, [$r0], $r5, #0x0    ! {$r2~$r5}
+   12ee2:	3a 2f 94 20 	smw.bi $r2, [$sp], $r5, #0x0    ! {$r2~$r5}
+   12ee6:	3e 08 05 50 	addi.gp	$r0, #0x550
+   12eea:	fa 40       	movpi45 $r2, #0x10
+   12eec:	49 ff 86 44 	jal	0x3b74
+   12ef0:	fc 82       	pop25 $r6, #16    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,53 @@
+    4866:	5a 00 02 05 	beqc	$r0, #2, 0x4870
+    486a:	5a 00 03 0c 	beqc	$r0, #3, 0x4882
+    486e:	d5 1c       	j8 0x48a6
+    4870:	2e 50 06 8a 	lbi.gp	$r5, [ + #0x68a]
+    4874:	2e 10 06 89 	lbi.gp	$r1, [ + #0x689]
+    4878:	d1 17       	beqs38 $r1, 0x48a6
+    487a:	84 00       	movi55 $r0, #0
+    487c:	3e 00 04 2e 	sbi.gp	$r0, [ + #0x42e]
+    4880:	d5 20       	j8 0x48c0
+    4882:	46 10 00 82 	sethi	$r1, #0x82
+    4886:	00 10 80 2a 	lbi	$r1, [$r1 + #0x2a]
+    488a:	5a 10 01 0a 	beqc	$r1, #1, 0x489e
+    488e:	46 10 00 80 	sethi	$r1, #0x80
+    4892:	50 20 80 50 	addi	$r2, $r1, #0x50
+    4896:	00 50 80 50 	lbi	$r5, [$r1 + #0x50]
+    489a:	a6 51       	lbi333 $r1, [$r2 + #1]
+    489c:	d1 05       	beqs38 $r1, 0x48a6
+    489e:	84 00       	movi55 $r0, #0
+    48a0:	3e 00 04 2f 	sbi.gp	$r0, [ + #0x42f]
+    48a4:	d5 0e       	j8 0x48c0
+    48a6:	3e 18 04 34 	addi.gp	$r1, #0x434
+    48aa:	3e 28 04 2c 	addi.gp	$r2, #0x42c
+    48ae:	38 10 81 01 	lh	$r1, [$r1 + ($r0 << #1)]
+    48b2:	c1 09       	beqz38 $r1, 0x48c4
+    48b4:	38 11 00 00 	lb	$r1, [$r2 + ($r0 << #0)]
+    48b8:	c1 0a       	beqz38 $r1, 0x48cc
+    48ba:	84 20       	movi55 $r1, #0
+    48bc:	38 11 00 08 	sb	$r1, [$r2 + ($r0 << #0)]
+    48c0:	84 01       	movi55 $r0, #1
+    48c2:	dd 9e       	ret5 $lp
+    48c4:	38 11 00 08 	sb	$r1, [$r2 + ($r0 << #0)]
+    48c8:	80 01       	mov55 $r0, $r1
+    48ca:	dd 9e       	ret5 $lp
+    48cc:	84 1f       	movi55 $r0, #-1
+    48ce:	dd 9e       	ret5 $lp
+    48d0:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    48d2:	49 ff fc a1 	jal	0x4214
+    48d6:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    48d8:	3c 00 02 1a 	lhi.gp	$r0, [ + #0x434]
+    48dc:	c0 09       	beqz38 $r0, 0x48ee
+    48de:	2e 00 04 2c 	lbi.gp	$r0, [ + #0x42c]
+    48e2:	c0 09       	beqz38 $r0, 0x48f4
+    48e4:	84 00       	movi55 $r0, #0
+    48e6:	3e 00 04 2c 	sbi.gp	$r0, [ + #0x42c]
+    48ea:	84 01       	movi55 $r0, #1
+    48ec:	d5 05       	j8 0x48f6
+    48ee:	3e 00 04 2c 	sbi.gp	$r0, [ + #0x42c]
+    48f2:	d5 02       	j8 0x48f6
+    48f4:	84 1f       	movi55 $r0, #-1
+    48f6:	fe 03       	not33 $r0, $r0
+    48f8:	92 1f       	srli45 $r0, #0x1f
+    48fa:	dd 9e       	ret5 $lp
+    48fc:	46 20   	sethi	$r2, #0x80

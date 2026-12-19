@@ -1,0 +1,10 @@
+    59e0:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    59e2:	49 ff ff 85 	jal	0x58ec
+    59e6:	2e 00 05 9d 	lbi.gp	$r0, [ + #0x59d]
+    59ea:	c0 04       	beqz38 $r0, 0x59f2
+    59ec:	84 00       	movi55 $r0, #0
+    59ee:	3e 00 05 9d 	sbi.gp	$r0, [ + #0x59d]
+    59f2:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    59f4:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    59f6:	49 ff fc 64 	jal	0x52be
+    59fa:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

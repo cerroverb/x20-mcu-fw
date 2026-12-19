@@ -1,0 +1,132 @@
+    f910:	46 10 00 82 	sethi	$r1, #0x82
+    f914:	84 41       	movi55 $r2, #1
+    f916:	10 20 87 c2 	sbi	$r2, [$r1 + #0x7c2]
+    f91a:	10 20 80 60 	sbi	$r2, [$r1 + #0x60]
+    f91e:	50 10 e0 00 	addi	$r1, $r1, #-8192
+    f922:	84 5f       	movi55 $r2, #-1
+    f924:	10 20 8a 00 	sbi	$r2, [$r1 + #0xa00]
+    f928:	84 40       	movi55 $r2, #0
+    f92a:	12 20 85 10 	shi	$r2, [$r1 + #0xa20]
+    f92e:	a7 02       	lbi333 $r4, [$r0 + #2]
+    f930:	00 30 8a 15 	lbi	$r3, [$r1 + #0xa15]
+    f934:	46 20 00 81 	sethi	$r2, #0x81
+    f938:	ff 1c       	mul33 $r4, $r3
+    f93a:	44 30 00 ff 	movi	$r3, #0xff
+    f93e:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f942:	10 41 0b 00 	sbi	$r4, [$r2 + #0xb00]
+    f946:	a7 41       	lbi333 $r5, [$r0 + #1]
+    f948:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    f94c:	ff 2c       	mul33 $r4, $r5
+    f94e:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f952:	10 41 0b 01 	sbi	$r4, [$r2 + #0xb01]
+    f956:	a7 40       	lbi333 $r5, [$r0 + #0]
+    f958:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    f95c:	ff 2c       	mul33 $r4, $r5
+    f95e:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f962:	10 41 0b 02 	sbi	$r4, [$r2 + #0xb02]
+    f966:	a7 45       	lbi333 $r5, [$r0 + #5]
+    f968:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    f96c:	ff 2c       	mul33 $r4, $r5
+    f96e:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f972:	10 41 0b 03 	sbi	$r4, [$r2 + #0xb03]
+    f976:	a7 44       	lbi333 $r5, [$r0 + #4]
+    f978:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    f97c:	ff 2c       	mul33 $r4, $r5
+    f97e:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f982:	10 41 0b 04 	sbi	$r4, [$r2 + #0xb04]
+    f986:	a7 43       	lbi333 $r5, [$r0 + #3]
+    f988:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    f98c:	ff 2c       	mul33 $r4, $r5
+    f98e:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f992:	10 41 0b 05 	sbi	$r4, [$r2 + #0xb05]
+    f996:	00 50 00 08 	lbi	$r5, [$r0 + #8]
+    f99a:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    f99e:	ff 2c       	mul33 $r4, $r5
+    f9a0:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f9a4:	10 41 0b 06 	sbi	$r4, [$r2 + #0xb06]
+    f9a8:	a7 47       	lbi333 $r5, [$r0 + #7]
+    f9aa:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    f9ae:	ff 2c       	mul33 $r4, $r5
+    f9b0:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f9b4:	10 41 0b 07 	sbi	$r4, [$r2 + #0xb07]
+    f9b8:	a7 46       	lbi333 $r5, [$r0 + #6]
+    f9ba:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    f9be:	ff 2c       	mul33 $r4, $r5
+    f9c0:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f9c4:	10 41 0b 08 	sbi	$r4, [$r2 + #0xb08]
+    f9c8:	00 50 00 0b 	lbi	$r5, [$r0 + #0xb]
+    f9cc:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    f9d0:	ff 2c       	mul33 $r4, $r5
+    f9d2:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f9d6:	10 41 0b 09 	sbi	$r4, [$r2 + #0xb09]
+    f9da:	00 50 00 0a 	lbi	$r5, [$r0 + #0xa]
+    f9de:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    f9e2:	ff 2c       	mul33 $r4, $r5
+    f9e4:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f9e8:	10 41 0b 0a 	sbi	$r4, [$r2 + #0xb0a]
+    f9ec:	00 50 00 09 	lbi	$r5, [$r0 + #9]
+    f9f0:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    f9f4:	ff 2c       	mul33 $r4, $r5
+    f9f6:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    f9fa:	10 41 0b 0b 	sbi	$r4, [$r2 + #0xb0b]
+    f9fe:	00 50 00 0e 	lbi	$r5, [$r0 + #0xe]
+    fa02:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    fa06:	ff 2c       	mul33 $r4, $r5
+    fa08:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    fa0c:	10 41 0c 00 	sbi	$r4, [$r2 + #0xc00]
+    fa10:	00 50 00 0d 	lbi	$r5, [$r0 + #0xd]
+    fa14:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    fa18:	ff 2c       	mul33 $r4, $r5
+    fa1a:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    fa1e:	10 41 0c 01 	sbi	$r4, [$r2 + #0xc01]
+    fa22:	00 50 00 0c 	lbi	$r5, [$r0 + #0xc]
+    fa26:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    fa2a:	ff 2c       	mul33 $r4, $r5
+    fa2c:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    fa30:	10 41 0c 02 	sbi	$r4, [$r2 + #0xc02]
+    fa34:	00 50 00 11 	lbi	$r5, [$r0 + #0x11]
+    fa38:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    fa3c:	ff 2c       	mul33 $r4, $r5
+    fa3e:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    fa42:	10 41 0c 03 	sbi	$r4, [$r2 + #0xc03]
+    fa46:	00 50 00 10 	lbi	$r5, [$r0 + #0x10]
+    fa4a:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    fa4e:	ff 2c       	mul33 $r4, $r5
+    fa50:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    fa54:	10 41 0c 04 	sbi	$r4, [$r2 + #0xc04]
+    fa58:	00 50 00 0f 	lbi	$r5, [$r0 + #0xf]
+    fa5c:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    fa60:	ff 2c       	mul33 $r4, $r5
+    fa62:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    fa66:	10 41 0c 05 	sbi	$r4, [$r2 + #0xc05]
+    fa6a:	00 50 00 14 	lbi	$r5, [$r0 + #0x14]
+    fa6e:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    fa72:	ff 2c       	mul33 $r4, $r5
+    fa74:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    fa78:	10 41 0c 06 	sbi	$r4, [$r2 + #0xc06]
+    fa7c:	00 50 00 13 	lbi	$r5, [$r0 + #0x13]
+    fa80:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    fa84:	ff 2c       	mul33 $r4, $r5
+    fa86:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    fa8a:	10 41 0c 07 	sbi	$r4, [$r2 + #0xc07]
+    fa8e:	00 50 00 12 	lbi	$r5, [$r0 + #0x12]
+    fa92:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    fa96:	ff 2c       	mul33 $r4, $r5
+    fa98:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    fa9c:	10 41 0c 08 	sbi	$r4, [$r2 + #0xc08]
+    faa0:	00 50 00 17 	lbi	$r5, [$r0 + #0x17]
+    faa4:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    faa8:	ff 2c       	mul33 $r4, $r5
+    faaa:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    faae:	10 41 0c 09 	sbi	$r4, [$r2 + #0xc09]
+    fab2:	00 50 00 16 	lbi	$r5, [$r0 + #0x16]
+    fab6:	00 40 8a 15 	lbi	$r4, [$r1 + #0xa15]
+    faba:	ff 2c       	mul33 $r4, $r5
+    fabc:	40 42 0c 96 	divsr	$r4, $r4, $r4, $r3
+    fac0:	10 41 0c 0a 	sbi	$r4, [$r2 + #0xc0a]
+    fac4:	00 40 00 15 	lbi	$r4, [$r0 + #0x15]
+    fac8:	00 00 8a 15 	lbi	$r0, [$r1 + #0xa15]
+    facc:	fe 24       	mul33 $r0, $r4
+    face:	40 30 0c 76 	divsr	$r3, $r3, $r0, $r3
+    fad2:	10 31 0c 0b 	sbi	$r3, [$r2 + #0xc0b]
+    fad6:	dd 9e       	ret5 $lp

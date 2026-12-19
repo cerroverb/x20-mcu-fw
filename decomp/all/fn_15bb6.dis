@@ -1,0 +1,48 @@
+   15bb6:	46 00 52 65 	sethi	$r0, #0x5265
+   15bba:	9e 89       	subi333 $r2, $r1, #1
+   15bbc:	50 00 0b ff 	addi	$r0, $r0, #0xbff
+   15bc0:	e2 02       	slt45 $r0, $r2
+   15bc2:	e9 46       	bnezs8 0x15c4e
+   15bc4:	46 00 0f 42 	sethi	$r0, #0xf42
+   15bc8:	50 00 04 00 	addi	$r0, $r0, #0x400
+   15bcc:	e2 01       	slt45 $r0, $r1
+   15bce:	e8 0a       	beqzs8 0x15be2
+   15bd0:	44 00 0c 35 	movi	$r0, #0xc35
+   15bd4:	40 10 80 37 	divr	$r1, $r1, $r1, $r0
+   15bd8:	44 00 00 64 	movi	$r0, #0x64
+   15bdc:	fe 44       	mul33 $r1, $r0
+   15bde:	84 42       	movi55 $r2, #2
+   15be0:	d5 15       	j8 0x15c0a
+   15be2:	44 07 a1 20 	movi	$r0, #0x7a120
+   15be6:	e2 01       	slt45 $r0, $r1
+   15be8:	e8 09       	beqzs8 0x15bfa
+   15bea:	44 00 03 e8 	movi	$r0, #0x3e8
+   15bee:	40 10 80 37 	divr	$r1, $r1, $r1, $r0
+   15bf2:	40 10 a8 08 	slli	$r1, $r1, #0xa
+   15bf6:	84 41       	movi55 $r2, #1
+   15bf8:	d5 09       	j8 0x15c0a
+   15bfa:	44 00 0c cc 	movi	$r0, #0xccc
+   15bfe:	fe 44       	mul33 $r1, $r0
+   15c00:	44 00 00 64 	movi	$r0, #0x64
+   15c04:	40 10 80 37 	divr	$r1, $r1, $r1, $r0
+   15c08:	84 40       	movi55 $r2, #0
+   15c0a:	46 00 0f 01 	sethi	$r0, #0xf01
+   15c0e:	10 20 0f 0a 	sbi	$r2, [$r0 + #0xf0a]
+   15c12:	40 20 c0 09 	srli	$r2, $r1, #0x10
+   15c16:	96 90       	zeb33 $r2, $r2
+   15c18:	10 20 0f 0e 	sbi	$r2, [$r0 + #0xf0e]
+   15c1c:	40 20 a0 09 	srli	$r2, $r1, #8
+   15c20:	96 90       	zeb33 $r2, $r2
+   15c22:	96 48       	zeb33 $r1, $r1
+   15c24:	10 20 0f 0b 	sbi	$r2, [$r0 + #0xf0b]
+   15c28:	10 10 0f 0c 	sbi	$r1, [$r0 + #0xf0c]
+   15c2c:	00 10 01 06 	lbi	$r1, [$r0 + #0x106]
+   15c30:	58 10 80 20 	ori	$r1, $r1, #0x20
+   15c34:	10 10 01 06 	sbi	$r1, [$r0 + #0x106]
+   15c38:	fa 30       	movpi45 $r1, #0x20
+   15c3a:	10 10 01 02 	sbi	$r1, [$r0 + #0x102]
+   15c3e:	00 10 0f 05 	lbi	$r1, [$r0 + #0xf05]
+   15c42:	00 10 0f 05 	lbi	$r1, [$r0 + #0xf05]
+   15c46:	58 10 80 04 	ori	$r1, $r1, #4
+   15c4a:	10 10 0f 05 	sbi	$r1, [$r0 + #0xf05]
+   15c4e:	dd 9e       	ret5 $lp

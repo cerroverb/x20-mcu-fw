@@ -1,0 +1,8 @@
+   1e3aa:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   1e3ac:	46 10 0f 02 	sethi	$r1, #0xf02
+   1e3b0:	58 10 8f 42 	ori	$r1, $r1, #0xf42
+   1e3b4:	a6 48       	lbi333 $r1, [$r1 + #0]
+   1e3b6:	fe 0d       	xor33 $r0, $r1
+   1e3b8:	96 00       	zeb33 $r0, $r0
+   1e3ba:	5c 00 00 01 	slti	$r0, $r0, #1
+   1e3be:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,8 @@
+   1e74a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   1e74c:	96 49       	zeh33 $r1, $r1
+   1e74e:	80 c2       	mov55 $r6, $r2
+   1e750:	49 ff ff cf 	jal	0x1e6ee
+   1e754:	c0 04       	beqz38 $r0, 0x1e75c
+   1e756:	80 06       	mov55 $r0, $r6
+   1e758:	49 ff ff 2e 	jal	0x1e5b4
+   1e75c:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

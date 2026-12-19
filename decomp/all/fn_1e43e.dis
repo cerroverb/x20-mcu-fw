@@ -1,0 +1,48 @@
+   1e43e:	fc 42       	push25 $r10, #16    ! {$r6~$r10, $fp, $gp, $lp}
+   1e440:	46 60 0f 02 	sethi	$r6, #0xf02
+   1e444:	96 48       	zeb33 $r1, $r1
+   1e446:	96 90       	zeb33 $r2, $r2
+   1e448:	58 63 0f 52 	ori	$r6, $r6, #0xf52
+   1e44c:	46 70 0f 02 	sethi	$r7, #0xf02
+   1e450:	b6 1f       	swi450 $r0, [$sp]
+   1e452:	f4 83       	swi37.sp $r4, [ + #0xc]
+   1e454:	f1 81       	swi37.sp $r1, [ + #4]
+   1e456:	f2 82       	swi37.sp $r2, [ + #8]
+   1e458:	55 c1 80 ff 	andi	$fp, $r3, #0xff
+   1e45c:	fb 2b       	movpi45 $r9, #0x1b
+   1e45e:	81 46       	mov55 $r10, $r6
+   1e460:	50 83 7f ef 	addi	$r8, $r6, #-17
+   1e464:	b4 1f       	lwi450 $r0, [$sp]
+   1e466:	f1 01       	lwi37.sp $r1, [ + #4]
+   1e468:	84 40       	movi55 $r2, #0
+   1e46a:	49 ff ff 31 	jal	0x1e2cc
+   1e46e:	10 93 00 00 	sbi	$r9, [$r6 + #0]
+   1e472:	00 23 8f 40 	lbi	$r2, [$r7 + #0xf40]
+   1e476:	f0 02       	lwi37.sp $r0, [ + #8]
+   1e478:	58 21 00 01 	ori	$r2, $r2, #1
+   1e47c:	c0 04       	beqz38 $r0, 0x1e484
+   1e47e:	58 21 00 06 	ori	$r2, $r2, #6
+   1e482:	d5 05       	j8 0x1e48c
+   1e484:	84 19       	movi55 $r0, #-7
+   1e486:	fe 86       	and33 $r2, $r0
+   1e488:	58 21 00 02 	ori	$r2, $r2, #2
+   1e48c:	10 23 8f 40 	sbi	$r2, [$r7 + #0xf40]
+   1e490:	4f c2 00 07 	beqz	$fp, 0x1e49e
+   1e494:	d5 12       	j8 0x1e4b8
+   1e496:	f0 03       	lwi37.sp $r0, [ + #0xc]
+   1e498:	49 ff ff bd 	jal	0x1e412
+   1e49c:	c8 10       	bnez38 $r0, 0x1e4bc
+   1e49e:	a6 70       	lbi333 $r1, [$r6 + #0]
+   1e4a0:	96 4c       	xlsb33 $r1, $r1
+   1e4a2:	c1 fa       	beqz38 $r1, 0x1e496
+   1e4a4:	10 95 00 00 	sbi	$r9, [$r10 + #0]
+   1e4a8:	84 01       	movi55 $r0, #1
+   1e4aa:	49 ff ff 80 	jal	0x1e3aa
+   1e4ae:	c0 07       	beqz38 $r0, 0x1e4bc
+   1e4b0:	00 24 00 00 	lbi	$r2, [$r8 + #0]
+   1e4b4:	96 9e       	bmski33 $r2, #3
+   1e4b6:	ca d7       	bnez38 $r2, 0x1e464
+   1e4b8:	84 01       	movi55 $r0, #1
+   1e4ba:	d5 02       	j8 0x1e4be
+   1e4bc:	84 00       	movi55 $r0, #0
+   1e4be:	fc c2       	pop25 $r10, #16    ! {$r6~$r10, $fp, $gp, $lp}

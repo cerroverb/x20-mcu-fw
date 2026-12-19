@@ -1,0 +1,7 @@
+   1ed10:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   1ed12:	46 00 0f 02 	sethi	$r0, #0xf02
+   1ed16:	58 00 00 ff 	ori	$r0, $r0, #0xff
+   1ed1a:	a6 00       	lbi333 $r0, [$r0 + #0]
+   1ed1c:	56 00 00 99 	xori	$r0, $r0, #0x99
+   1ed20:	5c 00 00 01 	slti	$r0, $r0, #1
+   1ed24:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

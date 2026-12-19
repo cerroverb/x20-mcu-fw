@@ -1,0 +1,53 @@
+   14b24:	fc 41       	push25 $r10, #8    ! {$r6~$r10, $fp, $gp, $lp}
+   14b26:	44 03 c0 58 	movi	$r0, #0x3c058
+   14b2a:	44 63 c0 5b 	movi	$r6, #0x3c05b
+   14b2e:	a4 40       	lhi333 $r1, [$r0 + #0]
+   14b30:	84 43       	movi55 $r2, #3
+   14b32:	12 1f 80 00 	shi	$r1, [$sp + #0]
+   14b36:	a6 42       	lbi333 $r1, [$r0 + #2]
+   14b38:	10 1f 80 02 	sbi	$r1, [$sp + #2]
+   14b3c:	00 a0 00 00 	lbi	$r10, [$r0 + #0]
+   14b40:	00 80 00 02 	lbi	$r8, [$r0 + #2]
+   14b44:	80 26       	mov55 $r1, $r6
+   14b46:	b0 01       	addri36.sp $r0, #4
+   14b48:	49 ff 78 16 	jal	0x3b74
+   14b4c:	a7 f0       	lbi333 $r7, [$r6 + #0]
+   14b4e:	00 93 00 02 	lbi	$r9, [$r6 + #2]
+   14b52:	3e 68 05 60 	addi.gp	$r6, #0x560
+   14b56:	80 3f       	mov55 $r1, $sp
+   14b58:	80 06       	mov55 $r0, $r6
+   14b5a:	84 43       	movi55 $r2, #3
+   14b5c:	10 8f 80 00 	sbi	$r8, [$sp + #0]
+   14b60:	10 af 80 02 	sbi	$r10, [$sp + #2]
+   14b64:	49 ff 78 08 	jal	0x3b74
+   14b68:	80 3f       	mov55 $r1, $sp
+   14b6a:	9c 33       	addi333 $r0, $r6, #3
+   14b6c:	84 43       	movi55 $r2, #3
+   14b6e:	49 ff 78 03 	jal	0x3b74
+   14b72:	b0 41       	addri36.sp $r1, #4
+   14b74:	9c 36       	addi333 $r0, $r6, #6
+   14b76:	84 43       	movi55 $r2, #3
+   14b78:	10 9f 80 04 	sbi	$r9, [$sp + #4]
+   14b7c:	10 7f 80 06 	sbi	$r7, [$sp + #6]
+   14b80:	49 ff 77 fa 	jal	0x3b74
+   14b84:	b0 41       	addri36.sp $r1, #4
+   14b86:	50 03 00 09 	addi	$r0, $r6, #9
+   14b8a:	84 43       	movi55 $r2, #3
+   14b8c:	49 ff 77 f4 	jal	0x3b74
+   14b90:	80 3f       	mov55 $r1, $sp
+   14b92:	50 03 00 0c 	addi	$r0, $r6, #0xc
+   14b96:	84 43       	movi55 $r2, #3
+   14b98:	49 ff 77 ee 	jal	0x3b74
+   14b9c:	80 3f       	mov55 $r1, $sp
+   14b9e:	50 03 00 0f 	addi	$r0, $r6, #0xf
+   14ba2:	84 43       	movi55 $r2, #3
+   14ba4:	49 ff 77 e8 	jal	0x3b74
+   14ba8:	b0 41       	addri36.sp $r1, #4
+   14baa:	50 03 00 12 	addi	$r0, $r6, #0x12
+   14bae:	84 43       	movi55 $r2, #3
+   14bb0:	49 ff 77 e2 	jal	0x3b74
+   14bb4:	50 03 00 15 	addi	$r0, $r6, #0x15
+   14bb8:	b0 41       	addri36.sp $r1, #4
+   14bba:	84 43       	movi55 $r2, #3
+   14bbc:	49 ff 77 dc 	jal	0x3b74
+   14bc0:	fc c1       	pop25 $r10, #8    ! {$r6~$r10, $fp, $gp, $lp}

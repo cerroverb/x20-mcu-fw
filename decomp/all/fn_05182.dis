@@ -1,0 +1,17 @@
+    5182:	a6 41       	lbi333 $r1, [$r0 + #1]
+    5184:	5a 18 7f 13 	bnec	$r1, #0x7f, 0x51aa
+    5188:	a4 42       	lhi333 $r1, [$r0 + #4]
+    518a:	5a 18 05 10 	bnec	$r1, #5, 0x51aa
+    518e:	a6 40       	lbi333 $r1, [$r0 + #0]
+    5190:	5a 18 c1 0d 	bnec	$r1, #0xc1, 0x51aa
+    5194:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    5196:	a4 43       	lhi333 $r1, [$r0 + #6]
+    5198:	c9 02       	bnez38 $r1, 0x519c
+    519a:	84 21       	movi55 $r1, #1
+    519c:	84 41       	movi55 $r2, #1
+    519e:	44 00 5e 18 	movi	$r0, #0x5e18
+    51a2:	49 ff fd ed 	jal	0x4d7c
+    51a6:	84 00       	movi55 $r0, #0
+    51a8:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    51aa:	44 01 00 86 	movi	$r0, #0x10086
+    51ae:	dd 9e       	ret5 $lp

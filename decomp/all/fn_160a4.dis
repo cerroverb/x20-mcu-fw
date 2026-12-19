@@ -1,0 +1,8 @@
+   160a4:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   160a6:	3f c8 04 dc 	addi.gp	$fp, #0x4dc
+   160aa:	b8 84       	swi37 $r0, [$fp + #0x10]
+   160ac:	b9 80       	swi37 $r1, [$fp + #0]
+   160ae:	ba 81       	swi37 $r2, [$fp + #4]
+   160b0:	bb 83       	swi37 $r3, [$fp + #0xc]
+   160b2:	bc 85       	swi37 $r4, [$fp + #0x14]
+   160b4:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

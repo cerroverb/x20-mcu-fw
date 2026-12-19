@@ -1,0 +1,12 @@
+    bd98:	46 10 0f 02 	sethi	$r1, #0xf02
+    bd9c:	00 00 8f 52 	lbi	$r0, [$r1 + #0xf52]
+    bda0:	96 1e       	bmski33 $r0, #3
+    bda2:	c0 0c       	beqz38 $r0, 0xbdba
+    bda4:	84 08       	movi55 $r0, #8
+    bda6:	10 00 8f 52 	sbi	$r0, [$r1 + #0xf52]
+    bdaa:	3c 0c 01 2e 	lwi.gp	$r0, [ + #0x4b8]
+    bdae:	84 20       	movi55 $r1, #0
+    bdb0:	12 10 00 09 	shi	$r1, [$r0 + #0x12]
+    bdb4:	84 21       	movi55 $r1, #1
+    bdb6:	10 10 00 14 	sbi	$r1, [$r0 + #0x14]
+    bdba:	dd 9e       	ret5 $lp

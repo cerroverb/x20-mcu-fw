@@ -1,0 +1,2 @@
+    73c8:	84 00       	movi55 $r0, #0
+    73ca:	dd 9e       	ret5 $lp

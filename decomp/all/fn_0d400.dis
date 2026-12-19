@@ -1,0 +1,23 @@
+    d400:	3b ff fc bc 	smw.adm $sp, [$sp], $sp, #0x2    ! {$lp}
+    d404:	ef fc       	addi10.sp #-4
+    d406:	49 ff de cd 	jal	0x91a0
+    d40a:	46 00 0f 02 	sethi	$r0, #0xf02
+    d40e:	50 00 0f 50 	addi	$r0, $r0, #0xf50
+    d412:	44 10 00 4a 	movi	$r1, #0x4a
+    d416:	ae 40       	sbi333 $r1, [$r0 + #0]
+    d418:	84 02       	movi55 $r0, #2
+    d41a:	49 ff e7 ca 	jal	0xa3ae
+    d41e:	46 00 0f 02 	sethi	$r0, #0xf02
+    d422:	50 00 0f 50 	addi	$r0, $r0, #0xf50
+    d426:	44 10 00 71 	movi	$r1, #0x71
+    d42a:	ae 40       	sbi333 $r1, [$r0 + #0]
+    d42c:	49 ff de aa 	jal	0x9180
+    d430:	46 00 00 80 	sethi	$r0, #0x80
+    d434:	50 00 01 f6 	addi	$r0, $r0, #0x1f6
+    d438:	a4 40       	lhi333 $r1, [$r0 + #0]
+    d43a:	8c 21       	addi45 $r1, #1
+    d43c:	96 49       	zeh33 $r1, $r1
+    d43e:	ac 40       	shi333 $r1, [$r0 + #0]
+    d440:	ec 04       	addi10.sp #4
+    d442:	3b ff fc 84 	lmw.bim $sp, [$sp], $sp, #0x2    ! {$lp}
+    d446:	dd 9e       	ret5 $lp

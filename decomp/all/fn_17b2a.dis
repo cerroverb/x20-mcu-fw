@@ -1,0 +1,31 @@
+   17b2a:	fc 42       	push25 $r10, #16    ! {$r6~$r10, $fp, $gp, $lp}
+   17b2c:	94 4b       	slli333 $r1, $r1, #3
+   17b2e:	b6 1f       	swi450 $r0, [$sp]
+   17b30:	98 11       	add333 $r0, $r2, $r1
+   17b32:	96 00       	zeb33 $r0, $r0
+   17b34:	b4 3f       	lwi450 $r1, [$sp]
+   17b36:	80 e2       	mov55 $r7, $r2
+   17b38:	f3 81       	swi37.sp $r3, [ + #4]
+   17b3a:	f4 82       	swi37.sp $r4, [ + #8]
+   17b3c:	f5 83       	swi37.sp $r5, [ + #0xc]
+   17b3e:	49 ff f5 88 	jal	0x1664e
+   17b42:	c0 22       	beqz38 $r0, 0x17b86
+   17b44:	46 90 00 80 	sethi	$r9, #0x80
+   17b48:	46 60 00 81 	sethi	$r6, #0x81
+   17b4c:	f0 01       	lwi37.sp $r0, [ + #4]
+   17b4e:	49 ff f9 95 	jal	0x16e78
+   17b52:	50 03 0a 00 	addi	$r0, $r6, #0xa00
+   17b56:	02 14 85 0b 	lhi	$r1, [$r9 + #0xa16]
+   17b5a:	38 13 80 08 	sb	$r1, [$r7 + ($r0 << #0)]
+   17b5e:	f0 02       	lwi37.sp $r0, [ + #8]
+   17b60:	49 ff f9 8c 	jal	0x16e78
+   17b64:	50 03 0a 10 	addi	$r0, $r6, #0xa10
+   17b68:	02 14 85 0b 	lhi	$r1, [$r9 + #0xa16]
+   17b6c:	50 63 0a 20 	addi	$r6, $r6, #0xa20
+   17b70:	38 13 80 08 	sb	$r1, [$r7 + ($r0 << #0)]
+   17b74:	f0 03       	lwi37.sp $r0, [ + #0xc]
+   17b76:	49 ff f9 81 	jal	0x16e78
+   17b7a:	02 04 85 0b 	lhi	$r0, [$r9 + #0xa16]
+   17b7e:	38 03 98 08 	sb	$r0, [$r7 + ($r6 << #0)]
+   17b82:	49 00 09 3b 	jal	0x18df8
+   17b86:	fc c2       	pop25 $r10, #16    ! {$r6~$r10, $fp, $gp, $lp}

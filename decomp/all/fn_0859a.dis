@@ -1,0 +1,12 @@
+    859a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    859c:	84 03       	movi55 $r0, #3
+    859e:	49 00 7e 00 	jal	0x1819e
+    85a2:	49 ff f2 ad 	jal	0x6afc
+    85a6:	49 00 81 26 	jal	0x187f2
+    85aa:	49 00 00 f9 	jal	0x879c
+    85ae:	49 00 00 f9 	jal	0x87a0
+    85b2:	46 00 00 80 	sethi	$r0, #0x80
+    85b6:	84 20       	movi55 $r1, #0
+    85b8:	10 10 0a 07 	sbi	$r1, [$r0 + #0xa07]
+    85bc:	49 00 09 5b 	jal	0x9872
+    85c0:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

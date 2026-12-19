@@ -1,0 +1,50 @@
+   15ab0:	46 40 0f 01 	sethi	$r4, #0xf01
+   15ab4:	00 32 06 03 	lbi	$r3, [$r4 + #0x603]
+   15ab8:	54 31 80 df 	andi	$r3, $r3, #0xdf
+   15abc:	10 32 06 03 	sbi	$r3, [$r4 + #0x603]
+   15ac0:	ca 25       	bnez38 $r2, 0x15b0a
+   15ac2:	46 20 0f 02 	sethi	$r2, #0xf02
+   15ac6:	50 21 06 03 	addi	$r2, $r2, #0x603
+   15aca:	10 01 7f fd 	sbi	$r0, [$r2 + #-3]
+   15ace:	00 01 7f ff 	lbi	$r0, [$r2 + #-1]
+   15ad2:	58 00 00 02 	ori	$r0, $r0, #2
+   15ad6:	10 01 7f ff 	sbi	$r0, [$r2 + #-1]
+   15ada:	00 01 7f ff 	lbi	$r0, [$r2 + #-1]
+   15ade:	54 00 00 fb 	andi	$r0, $r0, #0xfb
+   15ae2:	10 01 7f ff 	sbi	$r0, [$r2 + #-1]
+   15ae6:	a6 10       	lbi333 $r0, [$r2 + #0]
+   15ae8:	58 00 00 10 	ori	$r0, $r0, #0x10
+   15aec:	ae 10       	sbi333 $r0, [$r2 + #0]
+   15aee:	a6 10       	lbi333 $r0, [$r2 + #0]
+   15af0:	96 16       	bmski33 $r0, #2
+   15af2:	c8 fe       	bnez38 $r0, 0x15aee
+   15af4:	46 00 0f 02 	sethi	$r0, #0xf02
+   15af8:	10 10 06 00 	sbi	$r1, [$r0 + #0x600]
+   15afc:	a6 10       	lbi333 $r0, [$r2 + #0]
+   15afe:	58 00 00 10 	ori	$r0, $r0, #0x10
+   15b02:	ae 10       	sbi333 $r0, [$r2 + #0]
+   15b04:	a6 10       	lbi333 $r0, [$r2 + #0]
+   15b06:	96 16       	bmski33 $r0, #2
+   15b08:	c8 fe       	bnez38 $r0, 0x15b04
+   15b0a:	dd 9e       	ret5 $lp
+   15b0c:	c8 1e       	bnez38 $r0, 0x15b48
+   15b0e:	46 00 0f 02 	sethi	$r0, #0xf02
+   15b12:	50 00 06 03 	addi	$r0, $r0, #0x603
+   15b16:	00 10 7f ff 	lbi	$r1, [$r0 + #-1]
+   15b1a:	58 10 80 02 	ori	$r1, $r1, #2
+   15b1e:	10 10 7f ff 	sbi	$r1, [$r0 + #-1]
+   15b22:	00 10 7f ff 	lbi	$r1, [$r0 + #-1]
+   15b26:	58 10 80 04 	ori	$r1, $r1, #4
+   15b2a:	10 10 7f ff 	sbi	$r1, [$r0 + #-1]
+   15b2e:	a6 40       	lbi333 $r1, [$r0 + #0]
+   15b30:	58 10 80 10 	ori	$r1, $r1, #0x10
+   15b34:	ae 40       	sbi333 $r1, [$r0 + #0]
+   15b36:	a6 40       	lbi333 $r1, [$r0 + #0]
+   15b38:	96 56       	bmski33 $r1, #2
+   15b3a:	c9 fe       	bnez38 $r1, 0x15b36
+   15b3c:	46 00 0f 02 	sethi	$r0, #0xf02
+   15b40:	00 00 06 00 	lbi	$r0, [$r0 + #0x600]
+   15b44:	96 00       	zeb33 $r0, $r0
+   15b46:	dd 9e       	ret5 $lp
+   15b48:	84 00       	movi55 $r0, #0
+   15b4a:	dd 9e       	ret5 $lp

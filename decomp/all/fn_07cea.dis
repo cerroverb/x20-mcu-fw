@@ -1,0 +1,2 @@
+    7cea:	84 00       	movi55 $r0, #0
+    7cec:	dd 9e       	ret5 $lp

@@ -1,0 +1,56 @@
+    fbfc:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    fbfe:	46 60 00 82 	sethi	$r6, #0x82
+    fc02:	00 03 0a 07 	lbi	$r0, [$r6 + #0xa07]
+    fc06:	5a 08 01 5f 	bnec	$r0, #1, 0xfcc4
+    fc0a:	50 13 05 00 	addi	$r1, $r6, #0x500
+    fc0e:	44 20 01 a2 	movi	$r2, #0x1a2
+    fc12:	50 03 08 60 	addi	$r0, $r6, #0x860
+    fc16:	49 ff 9f af 	jal	0x3b74
+    fc1a:	fa 4e       	movpi45 $r2, #0x1e
+    fc1c:	50 13 06 a2 	addi	$r1, $r6, #0x6a2
+    fc20:	50 03 0a 09 	addi	$r0, $r6, #0xa09
+    fc24:	49 ff 9f a8 	jal	0x3b74
+    fc28:	83 86       	mov55 $fp, $r6
+    fc2a:	b9 21       	lwi37 $r1, [$fp + #0x84]
+    fc2c:	46 0f fe 7f 	sethi	$r0, #0xffe7f
+    fc30:	50 00 0f ff 	addi	$r0, $r0, #0xfff
+    fc34:	fe 0e       	and33 $r0, $r1
+    fc36:	50 23 0a 03 	addi	$r2, $r6, #0xa03
+    fc3a:	40 10 20 09 	srli	$r1, $r0, #8
+    fc3e:	b8 a1       	swi37 $r0, [$fp + #0x84]
+    fc40:	10 03 0a 03 	sbi	$r0, [$r6 + #0xa03]
+    fc44:	ae 51       	sbi333 $r1, [$r2 + #1]
+    fc46:	40 10 40 09 	srli	$r1, $r0, #0x10
+    fc4a:	ae 52       	sbi333 $r1, [$r2 + #2]
+    fc4c:	40 10 60 09 	srli	$r1, $r0, #0x18
+    fc50:	ae 53       	sbi333 $r1, [$r2 + #3]
+    fc52:	2e 00 05 25 	lbi.gp	$r0, [ + #0x525]
+    fc56:	5a 00 80 08 	beqc	$r0, #0x80, 0xfc66
+    fc5a:	00 03 0a 08 	lbi	$r0, [$r6 + #0xa08]
+    fc5e:	58 00 00 01 	ori	$r0, $r0, #1
+    fc62:	10 03 0a 08 	sbi	$r0, [$r6 + #0xa08]
+    fc66:	2e 00 05 17 	lbi.gp	$r0, [ + #0x517]
+    fc6a:	5a 00 80 0a 	beqc	$r0, #0x80, 0xfc7e
+    fc6e:	46 10 00 82 	sethi	$r1, #0x82
+    fc72:	00 00 8a 08 	lbi	$r0, [$r1 + #0xa08]
+    fc76:	58 00 00 02 	ori	$r0, $r0, #2
+    fc7a:	10 00 8a 08 	sbi	$r0, [$r1 + #0xa08]
+    fc7e:	2e 00 05 14 	lbi.gp	$r0, [ + #0x514]
+    fc82:	5a 08 80 06 	bnec	$r0, #0x80, 0xfc8e
+    fc86:	2e 00 05 1a 	lbi.gp	$r0, [ + #0x51a]
+    fc8a:	5a 00 80 0a 	beqc	$r0, #0x80, 0xfc9e
+    fc8e:	46 10 00 82 	sethi	$r1, #0x82
+    fc92:	00 00 8a 08 	lbi	$r0, [$r1 + #0xa08]
+    fc96:	58 00 00 04 	ori	$r0, $r0, #4
+    fc9a:	10 00 8a 08 	sbi	$r0, [$r1 + #0xa08]
+    fc9e:	2e 10 05 20 	lbi.gp	$r1, [ + #0x520]
+    fca2:	46 00 00 82 	sethi	$r0, #0x82
+    fca6:	5a 18 80 06 	bnec	$r1, #0x80, 0xfcb2
+    fcaa:	2e 10 05 16 	lbi.gp	$r1, [ + #0x516]
+    fcae:	5a 10 80 08 	beqc	$r1, #0x80, 0xfcbe
+    fcb2:	00 10 0a 08 	lbi	$r1, [$r0 + #0xa08]
+    fcb6:	58 10 80 08 	ori	$r1, $r1, #8
+    fcba:	10 10 0a 08 	sbi	$r1, [$r0 + #0xa08]
+    fcbe:	84 20       	movi55 $r1, #0
+    fcc0:	10 10 0a 07 	sbi	$r1, [$r0 + #0xa07]
+    fcc4:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,4 @@
+   12ea2:	46 00 0f 02 	sethi	$r0, #0xf02
+   12ea6:	84 20       	movi55 $r1, #0
+   12ea8:	10 10 00 47 	sbi	$r1, [$r0 + #0x47]
+   12eac:	dd 9e       	ret5 $lp

@@ -1,0 +1,6 @@
+   165b6:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   165b8:	49 ff ff 7b 	jal	0x164ae
+   165bc:	46 00 0f 01 	sethi	$r0, #0xf01
+   165c0:	84 25       	movi55 $r1, #5
+   165c2:	10 10 06 e8 	sbi	$r1, [$r0 + #0x6e8]
+   165c6:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

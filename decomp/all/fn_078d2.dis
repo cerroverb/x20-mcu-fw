@@ -1,0 +1,9 @@
+    78d2:	46 00 00 80 	sethi	$r0, #0x80
+    78d6:	00 10 01 11 	lbi	$r1, [$r0 + #0x111]
+    78da:	5a 18 01 05 	bnec	$r1, #1, 0x78e4
+    78de:	10 10 00 08 	sbi	$r1, [$r0 + #8]
+    78e2:	dd 9e       	ret5 $lp
+    78e4:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    78e6:	84 00       	movi55 $r0, #0
+    78e8:	49 ff ff da 	jal	0x789c
+    78ec:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,11 @@
+    f598:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    f59a:	3e 38 04 ac 	addi.gp	$r3, #0x4ac
+    f59e:	f0 81       	swi37.sp $r0, [ + #4]
+    f5a0:	84 0a       	movi55 $r0, #0xa
+    f5a2:	ae 18       	sbi333 $r0, [$r3 + #0]
+    f5a4:	ae 59       	sbi333 $r1, [$r3 + #1]
+    f5a6:	84 42       	movi55 $r2, #2
+    f5a8:	f1 01       	lwi37.sp $r1, [ + #4]
+    f5aa:	84 01       	movi55 $r0, #1
+    f5ac:	49 ff ea fe 	jal	0xcba8
+    f5b0:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

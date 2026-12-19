@@ -1,0 +1,7 @@
+    3b74:	4e 22 00 09 	beqz	$r2, 0x3b86
+    3b78:	80 60       	mov55 $r3, $r0
+    3b7a:	99 4a       	add333 $r5, $r1, $r2
+    3b7c:	08 40 80 01 	lbi.bi	$r4, [$r1], #1
+    3b80:	18 41 80 01 	sbi.bi	$r4, [$r3], #1
+    3b84:	d9 fc       	bnes38 $r1, 0x3b7c
+    3b86:	dd 9e       	ret5 $lp

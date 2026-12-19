@@ -1,0 +1,26 @@
+    abd8:	fc 20       	push25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+    abda:	e6 22       	slti45 $r1, #2
+    abdc:	80 e1       	mov55 $r7, $r1
+    abde:	e8 1f       	beqzs8 0xac1c
+    abe0:	80 c0       	mov55 $r6, $r0
+    abe2:	96 1e       	bmski33 $r0, #3
+    abe4:	c0 04       	beqz38 $r0, 0xabec
+    abe6:	fa 01       	movpi45 $r0, #0x11
+    abe8:	49 ff fe b5 	jal	0xa952
+    abec:	54 03 00 10 	andi	$r0, $r6, #0x10
+    abf0:	c0 05       	beqz38 $r0, 0xabfa
+    abf2:	fa 04       	movpi45 $r0, #0x14
+    abf4:	80 27       	mov55 $r1, $r7
+    abf6:	49 ff fe ae 	jal	0xa952
+    abfa:	cf 07       	bnez38 $r7, 0xac08
+    abfc:	46 10 00 80 	sethi	$r1, #0x80
+    ac00:	00 00 80 bd 	lbi	$r0, [$r1 + #0xbd]
+    ac04:	ff 87       	or33 $r6, $r0
+    ac06:	d5 09       	j8 0xac18
+    ac08:	5a 78 01 0a 	bnec	$r7, #1, 0xac1c
+    ac0c:	46 10 00 80 	sethi	$r1, #0x80
+    ac10:	ff b3       	not33 $r6, $r6
+    ac12:	00 00 80 bd 	lbi	$r0, [$r1 + #0xbd]
+    ac16:	ff 86       	and33 $r6, $r0
+    ac18:	10 60 80 bd 	sbi	$r6, [$r1 + #0xbd]
+    ac1c:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}

@@ -1,0 +1,13 @@
+   14ac0:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   14ac2:	46 60 00 82 	sethi	$r6, #0x82
+   14ac6:	84 01       	movi55 $r0, #1
+   14ac8:	10 03 00 3e 	sbi	$r0, [$r6 + #0x3e]
+   14acc:	49 ff 79 6e 	jal	0x3da8
+   14ad0:	10 03 00 3d 	sbi	$r0, [$r6 + #0x3d]
+   14ad4:	84 00       	movi55 $r0, #0
+   14ad6:	49 ff 9e 66 	jal	0x87a2
+   14ada:	49 ff ff e5 	jal	0x14aa4
+   14ade:	44 00 00 a1 	movi	$r0, #0xa1
+   14ae2:	49 ff 8a b7 	jal	0x6050
+   14ae6:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   14ae8:	46 00   	sethi	$r0, #0x82

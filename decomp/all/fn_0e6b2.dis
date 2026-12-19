@@ -1,0 +1,9 @@
+    e6b2:	46 10 00 80 	sethi	$r1, #0x80
+    e6b6:	00 00 8a 9e 	lbi	$r0, [$r1 + #0xa9e]
+    e6ba:	04 10 82 8a 	lwi	$r1, [$r1 + #0xa28]
+    e6be:	40 00 80 37 	divr	$r0, $r1, $r1, $r0
+    e6c2:	c9 05       	bnez38 $r1, 0xe6cc
+    e6c4:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    e6c6:	49 ff fe 52 	jal	0xe36a
+    e6ca:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    e6cc:	dd 9e       	ret5 $lp

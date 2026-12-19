@@ -1,0 +1,12 @@
+    86de:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    86e0:	46 60 00 80 	sethi	$r6, #0x80
+    86e4:	49 ff fe d0 	jal	0x8484
+    86e8:	00 53 01 0f 	lbi	$r5, [$r6 + #0x10f]
+    86ec:	00 03 01 0e 	lbi	$r0, [$r6 + #0x10e]
+    86f0:	d0 09       	beqs38 $r0, 0x8702
+    86f2:	49 ff fe df 	jal	0x84b0
+    86f6:	49 ff ff aa 	jal	0x864a
+    86fa:	00 03 01 0e 	lbi	$r0, [$r6 + #0x10e]
+    86fe:	10 03 01 0f 	sbi	$r0, [$r6 + #0x10f]
+    8702:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    8704:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}

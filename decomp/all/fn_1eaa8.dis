@@ -1,0 +1,3 @@
+   1eaa8:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   1eaaa:	49 ff ff b8 	jal	0x1ea1a
+   1eaae:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

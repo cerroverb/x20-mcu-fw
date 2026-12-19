@@ -1,0 +1,11 @@
+   14998:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+   1499a:	46 60 00 82 	sethi	$r6, #0x82
+   1499e:	80 e0       	mov55 $r7, $r0
+   149a0:	10 03 00 a9 	sbi	$r0, [$r6 + #0xa9]
+   149a4:	44 00 00 a0 	movi	$r0, #0xa0
+   149a8:	81 21       	mov55 $r9, $r1
+   149aa:	49 ff 8b 53 	jal	0x6050
+   149ae:	80 07       	mov55 $r0, $r7
+   149b0:	49 ff 8b 50 	jal	0x6050
+   149b4:	10 93 00 aa 	sbi	$r9, [$r6 + #0xaa]
+   149b8:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}

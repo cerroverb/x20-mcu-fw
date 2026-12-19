@@ -1,0 +1,9 @@
+    9926:	2e 50 05 2c 	lbi.gp	$r5, [ + #0x52c]
+    992a:	d8 09       	bnes38 $r0, 0x993c
+    992c:	2e 50 05 2b 	lbi.gp	$r5, [ + #0x52b]
+    9930:	d9 06       	bnes38 $r1, 0x993c
+    9932:	2e 00 05 2a 	lbi.gp	$r0, [ + #0x52a]
+    9936:	5c 00 00 01 	slti	$r0, $r0, #1
+    993a:	dd 9e       	ret5 $lp
+    993c:	84 01       	movi55 $r0, #1
+    993e:	dd 9e       	ret5 $lp

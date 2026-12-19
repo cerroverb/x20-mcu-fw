@@ -1,0 +1,8 @@
+    60dc:	46 00 00 80 	sethi	$r0, #0x80
+    60e0:	00 00 03 7f 	lbi	$r0, [$r0 + #0x37f]
+    60e4:	92 07       	srli45 $r0, #7
+    60e6:	c0 05       	beqz38 $r0, 0x60f0
+    60e8:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    60ea:	49 ff ff db 	jal	0x60a0
+    60ee:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    60f0:	dd 9e       	ret5 $lp

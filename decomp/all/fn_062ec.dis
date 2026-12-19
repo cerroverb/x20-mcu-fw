@@ -1,0 +1,27 @@
+    62ec:	fc 41       	push25 $r10, #8    ! {$r6~$r10, $fp, $gp, $lp}
+    62ee:	40 70 28 09 	srli	$r7, $r0, #0xa
+    62f2:	40 73 a8 08 	slli	$r7, $r7, #0xa
+    62f6:	52 90 04 00 	subri	$r9, $r0, #0x400
+    62fa:	89 27       	add45 $r9, $r7
+    62fc:	e2 29       	slt45 $r1, $r9
+    62fe:	40 90 bc 1b 	cmovn	$r9, $r1, $r15
+    6302:	46 10 00 80 	sethi	$r1, #0x80
+    6306:	50 60 8b 00 	addi	$r6, $r1, #0xb00
+    630a:	81 40       	mov55 $r10, $r0
+    630c:	f2 81       	swi37.sp $r2, [ + #4]
+    630e:	80 06       	mov55 $r0, $r6
+    6310:	84 20       	movi55 $r1, #0
+    6312:	44 20 04 00 	movi	$r2, #0x400
+    6316:	49 ff ec 39 	jal	0x3b88
+    631a:	80 07       	mov55 $r0, $r7
+    631c:	80 26       	mov55 $r1, $r6
+    631e:	44 20 04 00 	movi	$r2, #0x400
+    6322:	49 ff ff b4 	jal	0x628a
+    6326:	40 05 18 00 	add	$r0, $r10, $r6
+    632a:	8a 07       	sub45 $r0, $r7
+    632c:	f1 01       	lwi37.sp $r1, [ + #4]
+    632e:	80 49       	mov55 $r2, $r9
+    6330:	49 ff ec 22 	jal	0x3b74
+    6334:	80 07       	mov55 $r0, $r7
+    6336:	49 ff ff c2 	jal	0x62ba
+    633a:	fc c1       	pop25 $r10, #8    ! {$r6~$r10, $fp, $gp, $lp}

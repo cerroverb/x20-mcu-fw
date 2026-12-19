@@ -1,0 +1,20 @@
+    b6e0:	84 20       	movi55 $r1, #0
+    b6e2:	3e 10 06 61 	sbi.gp	$r1, [ + #0x661]
+    b6e6:	3e 10 06 dd 	sbi.gp	$r1, [ + #0x6dd]
+    b6ea:	3e 10 06 de 	sbi.gp	$r1, [ + #0x6de]
+    b6ee:	3e 28 06 df 	addi.gp	$r2, #0x6df
+    b6f2:	fa 0e       	movpi45 $r0, #0x1e
+    b6f4:	18 11 00 01 	sbi.bi	$r1, [$r2], #1
+    b6f8:	8e 01       	subi45 $r0, #1
+    b6fa:	96 00       	zeb33 $r0, $r0
+    b6fc:	10 11 00 5f 	sbi	$r1, [$r2 + #0x5f]
+    b700:	c8 fa       	bnez38 $r0, 0xb6f4
+    b702:	3e 00 06 9e 	sbi.gp	$r0, [ + #0x69e]
+    b706:	3e 18 06 68 	addi.gp	$r1, #0x668
+    b70a:	84 40       	movi55 $r2, #0
+    b70c:	38 20 80 08 	sb	$r2, [$r1 + ($r0 << #0)]
+    b710:	8c 01       	addi45 $r0, #1
+    b712:	5a 08 21 fd 	bnec	$r0, #0x21, 0xb70c
+    b716:	84 00       	movi55 $r0, #0
+    b718:	3e 00 06 60 	sbi.gp	$r0, [ + #0x660]
+    b71c:	dd 9e       	ret5 $lp

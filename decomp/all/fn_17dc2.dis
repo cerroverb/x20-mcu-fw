@@ -1,0 +1,50 @@
+   17dc2:	fc 20       	push25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+   17dc4:	46 60 00 80 	sethi	$r6, #0x80
+   17dc8:	49 ff f7 96 	jal	0x16cf4
+   17dcc:	80 e0       	mov55 $r7, $r0
+   17dce:	00 03 0a 50 	lbi	$r0, [$r6 + #0xa50]
+   17dd2:	c8 1f       	bnez38 $r0, 0x17e10
+   17dd4:	00 03 0a 46 	lbi	$r0, [$r6 + #0xa46]
+   17dd8:	fe 3c       	mul33 $r0, $r7
+   17dda:	96 01       	zeh33 $r0, $r0
+   17ddc:	12 03 05 0c 	shi	$r0, [$r6 + #0xa18]
+   17de0:	92 08       	srli45 $r0, #8
+   17de2:	49 ff f8 4b 	jal	0x16e78
+   17de6:	02 03 05 0b 	lhi	$r0, [$r6 + #0xa16]
+   17dea:	10 03 0a 8c 	sbi	$r0, [$r6 + #0xa8c]
+   17dee:	00 03 0a 47 	lbi	$r0, [$r6 + #0xa47]
+   17df2:	fe 3c       	mul33 $r0, $r7
+   17df4:	96 01       	zeh33 $r0, $r0
+   17df6:	12 03 05 0d 	shi	$r0, [$r6 + #0xa1a]
+   17dfa:	92 08       	srli45 $r0, #8
+   17dfc:	49 ff f8 3e 	jal	0x16e78
+   17e00:	02 03 05 0b 	lhi	$r0, [$r6 + #0xa16]
+   17e04:	10 03 0a 8b 	sbi	$r0, [$r6 + #0xa8b]
+   17e08:	00 03 0a 48 	lbi	$r0, [$r6 + #0xa48]
+   17e0c:	fe 3c       	mul33 $r0, $r7
+   17e0e:	d5 1f       	j8 0x17e4c
+   17e10:	00 03 0a 49 	lbi	$r0, [$r6 + #0xa49]
+   17e14:	fe 3c       	mul33 $r0, $r7
+   17e16:	96 01       	zeh33 $r0, $r0
+   17e18:	12 03 05 0c 	shi	$r0, [$r6 + #0xa18]
+   17e1c:	92 08       	srli45 $r0, #8
+   17e1e:	49 ff f8 2d 	jal	0x16e78
+   17e22:	02 03 05 0b 	lhi	$r0, [$r6 + #0xa16]
+   17e26:	10 03 0a 8c 	sbi	$r0, [$r6 + #0xa8c]
+   17e2a:	00 03 0a 4a 	lbi	$r0, [$r6 + #0xa4a]
+   17e2e:	fe 3c       	mul33 $r0, $r7
+   17e30:	96 01       	zeh33 $r0, $r0
+   17e32:	12 03 05 0d 	shi	$r0, [$r6 + #0xa1a]
+   17e36:	92 08       	srli45 $r0, #8
+   17e38:	49 ff f8 20 	jal	0x16e78
+   17e3c:	02 03 05 0b 	lhi	$r0, [$r6 + #0xa16]
+   17e40:	00 13 0a 4b 	lbi	$r1, [$r6 + #0xa4b]
+   17e44:	10 03 0a 8b 	sbi	$r0, [$r6 + #0xa8b]
+   17e48:	42 03 84 24 	mul	$r0, $r7, $r1
+   17e4c:	96 01       	zeh33 $r0, $r0
+   17e4e:	12 03 05 0e 	shi	$r0, [$r6 + #0xa1c]
+   17e52:	92 08       	srli45 $r0, #8
+   17e54:	49 ff f8 12 	jal	0x16e78
+   17e58:	02 03 05 0b 	lhi	$r0, [$r6 + #0xa16]
+   17e5c:	10 03 0a 8a 	sbi	$r0, [$r6 + #0xa8a]
+   17e60:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}

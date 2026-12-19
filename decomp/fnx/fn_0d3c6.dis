@@ -1,0 +1,16 @@
+    d3c6:	3a 6f 98 bc 	smw.adm $r6, [$sp], $r6, #0x2    ! {$r6, $lp}
+    d3ca:	46 60 0f 01 	sethi	$r6, #0xf01
+    d3ce:	00 03 01 06 	lbi	$r0, [$r6 + #0x106]
+    d3d2:	54 00 00 bf 	andi	$r0, $r0, #0xbf
+    d3d6:	10 03 01 06 	sbi	$r0, [$r6 + #0x106]
+    d3da:	40 00 00 09 	nop
+    d3de:	40 00 00 09 	nop
+    d3e2:	40 00 00 09 	nop
+    d3e6:	40 00 00 09 	nop
+    d3ea:	49 ff c2 fb 	jal	0x59e0
+    d3ee:	00 03 01 06 	lbi	$r0, [$r6 + #0x106]
+    d3f2:	58 00 00 40 	ori	$r0, $r0, #0x40
+    d3f6:	10 03 01 06 	sbi	$r0, [$r6 + #0x106]
+    d3fa:	3a 6f 98 84 	lmw.bim $r6, [$sp], $r6, #0x2    ! {$r6, $lp}
+    d3fe:	dd 9e       	ret5 $lp
+    d400:	3b ff   	smw.adm $sp, [$sp], $sp, #0x2    ! {$lp}

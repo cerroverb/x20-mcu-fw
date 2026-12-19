@@ -1,0 +1,70 @@
+     c00:	84 0f       	movi55 $r0, #0xf
+     c02:	64 04 c0 03 	mtsr	$r0, $ilmb
+     c06:	64 03 00 02 	mfsr	$r0, $int_mask
+     c0a:	46 17 ff ff 	sethi	$r1, #0x7ffff
+     c0e:	58 10 8f ff 	ori	$r1, $r1, #0xfff
+     c12:	fe 0e       	and33 $r0, $r1
+     c14:	64 03 00 03 	mtsr	$r0, $int_mask
+     c18:	64 12 24 02 	mfsr	$r1, $ivb
+     c1c:	44 00 c0 00 	movi	$r0, #0xc000
+     c20:	fe 47       	or33 $r1, $r0
+     c22:	fe 45       	xor33 $r1, $r0
+     c24:	64 12 24 03 	mtsr	$r1, $ivb
+     c28:	64 00 00 09 	isb
+     c2c:	64 02 00 02 	mfsr	$r0, $psw
+     c30:	58 00 00 06 	ori	$r0, $r0, #6
+     c34:	56 00 00 06 	xori	$r0, $r0, #6
+     c38:	64 02 00 03 	mtsr	$r0, $psw
+     c3c:	58 00 00 01 	ori	$r0, $r0, #1
+     c40:	64 02 04 03 	mtsr	$r0, $ipsw
+     c44:	64 00 00 09 	isb
+     c48:	46 00 00 80 	sethi	$r0, #0x80
+     c4c:	58 00 00 00 	ori	$r0, $r0, #0
+     c50:	58 00 00 01 	ori	$r0, $r0, #1
+     c54:	64 04 e0 03 	mtsr	$r0, $dlmb
+     c58:	64 00 00 08 	dsb
+     c5c:	47 d0 00 80 	sethi	$gp, #0x80
+     c60:	59 de 80 38 	ori	$gp, $gp, #0x38
+     c64:	47 f0 00 82 	sethi	$sp, #0x82
+     c68:	59 ff 8b f0 	ori	$sp, $sp, #0xbf0
+     c6c:	46 10 00 00 	sethi	$r1, #0
+     c70:	58 10 81 00 	ori	$r1, $r1, #0x100
+     c74:	4e 12 00 0c 	beqz	$r1, 0xc8c
+     c78:	46 00 00 80 	sethi	$r0, #0x80
+     c7c:	58 00 00 00 	ori	$r0, $r0, #0
+     c80:	84 40       	movi55 $r2, #0
+     c82:	ae 80       	sbi333 $r2, [$r0 + #0]
+     c84:	9c 01       	addi333 $r0, $r0, #1
+     c86:	9e 49       	subi333 $r1, $r1, #1
+     c88:	4e 13 ff fd 	bnez	$r1, 0xc82
+     c8c:	46 10 00 00 	sethi	$r1, #0
+     c90:	58 10 80 00 	ori	$r1, $r1, #0
+     c94:	4e 12 00 11 	beqz	$r1, 0xcb6
+     c98:	46 00 00 80 	sethi	$r0, #0x80
+     c9c:	58 00 00 70 	ori	$r0, $r0, #0x70
+     ca0:	46 20 00 80 	sethi	$r2, #0x80
+     ca4:	58 21 00 70 	ori	$r2, $r2, #0x70
+     ca8:	a6 c0       	lbi333 $r3, [$r0 + #0]
+     caa:	ae d0       	sbi333 $r3, [$r2 + #0]
+     cac:	9e 49       	subi333 $r1, $r1, #1
+     cae:	9c 01       	addi333 $r0, $r0, #1
+     cb0:	9c 91       	addi333 $r2, $r2, #1
+     cb2:	4e 13 ff fb 	bnez	$r1, 0xca8
+     cb6:	46 10 00 00 	sethi	$r1, #0
+     cba:	58 10 80 70 	ori	$r1, $r1, #0x70
+     cbe:	4e 12 00 0c 	beqz	$r1, 0xcd6
+     cc2:	46 00 00 80 	sethi	$r0, #0x80
+     cc6:	58 00 00 00 	ori	$r0, $r0, #0
+     cca:	84 40       	movi55 $r2, #0
+     ccc:	ae 80       	sbi333 $r2, [$r0 + #0]
+     cce:	9c 01       	addi333 $r0, $r0, #1
+     cd0:	9e 49       	subi333 $r1, $r1, #1
+     cd2:	4e 13 ff fd 	bnez	$r1, 0xccc
+     cd6:	4e f3 00 02 	bnez	$r15, 0xcda
+     cda:	46 f0 00 00 	sethi	$r15, #0
+     cde:	58 f7 8e 60 	ori	$r15, $r15, #0xe60
+     ce2:	4b e0 3c 01 	jral	$lp, $r15
+     ce6:	46 f0 00 00 	sethi	$r15, #0
+     cea:	58 f7 8d d6 	ori	$r15, $r15, #0xdd6
+     cee:	4b e0 3c 01 	jral	$lp, $r15
+     cf2:	d5 00       	j8 0xcf2

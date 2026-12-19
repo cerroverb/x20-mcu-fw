@@ -1,0 +1,6 @@
+   165c8:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   165ca:	49 ff 95 eb 	jal	0x91a0
+   165ce:	84 00       	movi55 $r0, #0
+   165d0:	49 ff ff cb 	jal	0x16566
+   165d4:	49 ff 95 d6 	jal	0x9180
+   165d8:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

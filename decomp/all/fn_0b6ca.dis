@@ -1,0 +1,5 @@
+    b6ca:	3e 00 04 04 	sbi.gp	$r0, [ + #0x404]
+    b6ce:	c8 05       	bnez38 $r0, 0xb6d8
+    b6d0:	46 10 00 80 	sethi	$r1, #0x80
+    b6d4:	12 00 80 7b 	shi	$r0, [$r1 + #0xf6]
+    b6d8:	dd 9e       	ret5 $lp

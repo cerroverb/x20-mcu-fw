@@ -1,0 +1,8 @@
+   1e6c2:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   1e6c4:	96 48       	zeb33 $r1, $r1
+   1e6c6:	d5 04       	j8 0x1e6ce
+   1e6c8:	18 10 00 01 	sbi.bi	$r1, [$r0], #1
+   1e6cc:	9e 91       	subi333 $r2, $r2, #1
+   1e6ce:	96 91       	zeh33 $r2, $r2
+   1e6d0:	ca fc       	bnez38 $r2, 0x1e6c8
+   1e6d2:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,6 @@
+    a3e4:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    a3e6:	44 21 93 c0 	movi	$r2, #0x193c0
+    a3ea:	38 21 02 02 	lw	$r2, [$r2 + ($r0 << #2)]
+    a3ee:	80 01       	mov55 $r0, $r1
+    a3f0:	dd 22       	jral5 $r2
+    a3f2:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

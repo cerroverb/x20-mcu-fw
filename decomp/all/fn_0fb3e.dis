@@ -1,0 +1,40 @@
+    fb3e:	a6 c4       	lbi333 $r3, [$r0 + #4]
+    fb40:	46 10 00 82 	sethi	$r1, #0x82
+    fb44:	5a 38 01 09 	bnec	$r3, #1, 0xfb56
+    fb48:	a6 82       	lbi333 $r2, [$r0 + #2]
+    fb4a:	10 20 80 13 	sbi	$r2, [$r1 + #0x13]
+    fb4e:	10 20 80 11 	sbi	$r2, [$r1 + #0x11]
+    fb52:	a6 03       	lbi333 $r0, [$r0 + #3]
+    fb54:	d5 09       	j8 0xfb66
+    fb56:	a6 80       	lbi333 $r2, [$r0 + #0]
+    fb58:	5a 38 02 0c 	bnec	$r3, #2, 0xfb70
+    fb5c:	10 20 80 13 	sbi	$r2, [$r1 + #0x13]
+    fb60:	10 20 80 11 	sbi	$r2, [$r1 + #0x11]
+    fb64:	a6 01       	lbi333 $r0, [$r0 + #1]
+    fb66:	10 00 80 13 	sbi	$r0, [$r1 + #0x13]
+    fb6a:	10 00 80 12 	sbi	$r0, [$r1 + #0x12]
+    fb6e:	d5 0c       	j8 0xfb86
+    fb70:	10 20 80 11 	sbi	$r2, [$r1 + #0x11]
+    fb74:	a6 81       	lbi333 $r2, [$r0 + #1]
+    fb76:	10 20 80 12 	sbi	$r2, [$r1 + #0x12]
+    fb7a:	a6 82       	lbi333 $r2, [$r0 + #2]
+    fb7c:	10 20 80 13 	sbi	$r2, [$r1 + #0x13]
+    fb80:	a6 03       	lbi333 $r0, [$r0 + #3]
+    fb82:	10 00 80 14 	sbi	$r0, [$r1 + #0x14]
+    fb86:	46 00 00 82 	sethi	$r0, #0x82
+    fb8a:	00 10 00 11 	lbi	$r1, [$r0 + #0x11]
+    fb8e:	00 20 00 12 	lbi	$r2, [$r0 + #0x12]
+    fb92:	8a 41       	sub45 $r2, $r1
+    fb94:	e4 45       	sltsi45 $r2, #5
+    fb96:	e8 04       	beqzs8 0xfb9e
+    fb98:	8c 25       	addi45 $r1, #5
+    fb9a:	10 10 00 12 	sbi	$r1, [$r0 + #0x12]
+    fb9e:	00 10 00 13 	lbi	$r1, [$r0 + #0x13]
+    fba2:	00 00 00 14 	lbi	$r0, [$r0 + #0x14]
+    fba6:	8a 01       	sub45 $r0, $r1
+    fba8:	e4 05       	sltsi45 $r0, #5
+    fbaa:	e8 06       	beqzs8 0xfbb6
+    fbac:	46 00 00 82 	sethi	$r0, #0x82
+    fbb0:	8c 25       	addi45 $r1, #5
+    fbb2:	10 10 00 14 	sbi	$r1, [$r0 + #0x14]
+    fbb6:	dd 9e       	ret5 $lp

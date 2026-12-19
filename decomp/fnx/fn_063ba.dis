@@ -1,0 +1,58 @@
+    63ba:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    63bc:	46 60 00 80 	sethi	$r6, #0x80
+    63c0:	84 01       	movi55 $r0, #1
+    63c2:	10 03 00 ef 	sbi	$r0, [$r6 + #0xef]
+    63c6:	00 03 01 2e 	lbi	$r0, [$r6 + #0x12e]
+    63ca:	50 73 0b 00 	addi	$r7, $r6, #0xb00
+    63ce:	10 03 0a 14 	sbi	$r0, [$r6 + #0xa14]
+    63d2:	49 00 16 e7 	jal	0x91a0
+    63d6:	84 20       	movi55 $r1, #0
+    63d8:	44 20 04 00 	movi	$r2, #0x400
+    63dc:	80 07       	mov55 $r0, $r7
+    63de:	49 ff eb d5 	jal	0x3b88
+    63e2:	50 93 0f 00 	addi	$r9, $r6, #0xf00
+    63e6:	44 03 d0 00 	movi	$r0, #0x3d000
+    63ea:	80 27       	mov55 $r1, $r7
+    63ec:	44 20 04 00 	movi	$r2, #0x400
+    63f0:	49 ff ff 3d 	jal	0x626a
+    63f4:	80 27       	mov55 $r1, $r7
+    63f6:	44 20 02 00 	movi	$r2, #0x200
+    63fa:	80 09       	mov55 $r0, $r9
+    63fc:	49 ff eb bc 	jal	0x3b74
+    6400:	49 ff ff c3 	jal	0x6386
+    6404:	46 00 00 81 	sethi	$r0, #0x81
+    6408:	84 20       	movi55 $r1, #0
+    640a:	44 20 03 00 	movi	$r2, #0x300
+    640e:	50 00 08 00 	addi	$r0, $r0, #0x800
+    6412:	49 ff eb bb 	jal	0x3b88
+    6416:	49 ff ff 1c 	jal	0x624e
+    641a:	5a 08 01 06 	bnec	$r0, #1, 0x6426
+    641e:	80 09       	mov55 $r0, $r9
+    6420:	49 00 25 fe 	jal	0xb01c
+    6424:	d5 13       	j8 0x644a
+    6426:	50 73 0f 10 	addi	$r7, $r6, #0xf10
+    642a:	50 63 0f d0 	addi	$r6, $r6, #0xfd0
+    642e:	a6 38       	lbi333 $r0, [$r7 + #0]
+    6430:	c0 04       	beqz38 $r0, 0x6438
+    6432:	80 07       	mov55 $r0, $r7
+    6434:	49 00 25 f4 	jal	0xb01c
+    6438:	8c f0       	addi45 $r7, #0x10
+    643a:	46 00 00 80 	sethi	$r0, #0x80
+    643e:	4c 73 7f f8 	bne	$r7, $r6, 0x642e
+    6442:	00 10 0f 11 	lbi	$r1, [$r0 + #0xf11]
+    6446:	10 10 0a 06 	sbi	$r1, [$r0 + #0xa06]
+    644a:	46 60 00 80 	sethi	$r6, #0x80
+    644e:	84 20       	movi55 $r1, #0
+    6450:	44 20 04 00 	movi	$r2, #0x400
+    6454:	50 03 0b 00 	addi	$r0, $r6, #0xb00
+    6458:	49 ff eb 98 	jal	0x3b88
+    645c:	49 00 16 92 	jal	0x9180
+    6460:	84 00       	movi55 $r0, #0
+    6462:	10 03 00 ef 	sbi	$r0, [$r6 + #0xef]
+    6466:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    6468:	dd 9e       	ret5 $lp
+    646a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    646c:	49 00 11 9a 	jal	0x87a0
+    6470:	49 00 11 96 	jal	0x879c
+    6474:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    6476:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}

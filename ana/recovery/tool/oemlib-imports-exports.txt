@@ -1,0 +1,13 @@
+	DLL Name: KERNEL32.dll
+	DLL Name: ADVAPI32.dll
+	DLL Name: MSVCP140.dll
+	DLL Name: HID.DLL
+	DLL Name: SETUPAPI.dll
+	DLL Name: VCRUNTIME140.dll
+	DLL Name: api-ms-win-crt-heap-l1-1-0.dll
+	DLL Name: api-ms-win-crt-string-l1-1-0.dll
+	DLL Name: api-ms-win-crt-stdio-l1-1-0.dll
+	DLL Name: api-ms-win-crt-runtime-l1-1-0.dll
+  2        CodeView 00000084 00007f9c 0000679c
+ 12         Feature 00000014 00008020 00006820
+ 13         CoffGrp 000002e0 00008034 00006834

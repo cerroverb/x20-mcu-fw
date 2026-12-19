@@ -1,0 +1,12 @@
+    bdbc:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    bdbe:	49 ff e9 f1 	jal	0x91a0
+    bdc2:	46 00 0f 02 	sethi	$r0, #0xf02
+    bdc6:	84 28       	movi55 $r1, #8
+    bdc8:	10 10 0f 50 	sbi	$r1, [$r0 + #0xf50]
+    bdcc:	84 0a       	movi55 $r0, #0xa
+    bdce:	49 ff f2 f0 	jal	0xa3ae
+    bdd2:	46 00 00 80 	sethi	$r0, #0x80
+    bdd6:	84 20       	movi55 $r1, #0
+    bdd8:	10 10 00 d6 	sbi	$r1, [$r0 + #0xd6]
+    bddc:	49 ff e9 d2 	jal	0x9180
+    bde0:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

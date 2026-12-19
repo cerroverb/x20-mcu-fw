@@ -1,0 +1,9 @@
+   15d4a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   15d4c:	49 ff a3 48 	jal	0xa3dc
+   15d50:	46 00 0f 01 	sethi	$r0, #0xf01
+   15d54:	00 10 0f 01 	lbi	$r1, [$r0 + #0xf01]
+   15d58:	58 10 80 20 	ori	$r1, $r1, #0x20
+   15d5c:	10 10 0f 01 	sbi	$r1, [$r0 + #0xf01]
+   15d60:	84 20       	movi55 $r1, #0
+   15d62:	10 10 0f 07 	sbi	$r1, [$r0 + #0xf07]
+   15d66:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

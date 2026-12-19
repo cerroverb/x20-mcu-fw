@@ -1,0 +1,25 @@
+    a4d2:	fc 02       	push25 $r6, #16    ! {$r6, $fp, $gp, $lp}
+    a4d4:	f0 81       	swi37.sp $r0, [ + #4]
+    a4d6:	46 00 00 19 	sethi	$r0, #0x19
+    a4da:	04 00 02 ed 	lwi	$r0, [$r0 + #0xbb4]
+    a4de:	f0 82       	swi37.sp $r0, [ + #8]
+    a4e0:	46 00 00 19 	sethi	$r0, #0x19
+    a4e4:	04 00 02 e9 	lwi	$r0, [$r0 + #0xba4]
+    a4e8:	f0 83       	swi37.sp $r0, [ + #0xc]
+    a4ea:	5a 18 01 0d 	bnec	$r1, #1, 0xa504
+    a4ee:	44 01 9b cc 	movi	$r0, #0x19bcc
+    a4f2:	49 ff f8 c5 	jal	0x967c
+    a4f6:	f0 01       	lwi37.sp $r0, [ + #4]
+    a4f8:	49 ff f8 97 	jal	0x9626
+    a4fc:	b0 03       	addri36.sp $r0, #0xc
+    a4fe:	49 ff f8 bf 	jal	0x967c
+    a502:	fc 82       	pop25 $r6, #16    ! {$r6, $fp, $gp, $lp}
+    a504:	c9 05       	bnez38 $r1, 0xa50e
+    a506:	b0 02       	addri36.sp $r0, #8
+    a508:	49 ff f8 ba 	jal	0x967c
+    a50c:	d5 05       	j8 0xa516
+    a50e:	44 00 00 e0 	movi	$r0, #0xe0
+    a512:	49 ff f8 8a 	jal	0x9626
+    a516:	f0 01       	lwi37.sp $r0, [ + #4]
+    a518:	49 ff f8 87 	jal	0x9626
+    a51c:	fc 82       	pop25 $r6, #16    ! {$r6, $fp, $gp, $lp}

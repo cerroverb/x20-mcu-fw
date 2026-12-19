@@ -1,0 +1,87 @@
+# Uncovered flash regions that disassemble as NDS32 code and are not an inventory function entry.
+# RC74XA firmware v322 bank A (ana/keyA.bin). Format: 0xSTART 0xEND note.
+# 'tail/continuation of 0xNNNN' = the inventory body of 0xNNNN stops short; these bytes are its
+# remaining instructions (end in ret5/pop25). Starts with zero padding are noted in the note.
+
+0x02100 0x02118 reset vector 0x2100 target: crt0 / C start-up (calls main via jral at 0x2206)
+0x0211e 0x0217d crt0 / C start-up (reset path from 0x2100)
+0x0217e 0x0219e crt0 / C start-up
+0x0219f 0x021c8 crt0 / C start-up
+0x021c9 0x021e8 crt0 / C start-up
+0x021e9 0x0248c zero pad then main 0x2400 (start-up at 0x2206 calls it; ends at main_loop 0x248c)
+0x0294a 0x02983 common interrupt entry vector_entry 0x2948 + INTC dispatch (from vector table 0x2900 index 1)
+0x02984 0x02a38 CPU vector stubs 0x298e-0x2a36 (vectors 1-8: self-loops, 0x299a->exception 0x2d22, 0x29ac+ HW stubs ->0x2948)
+0x02d22 0x02d62 exception handler 0x2d22 (reached from vector 7 via 0x299a); tail of irq_dispatch 0x2d00
+0x03000 0x03060 interrupt-area code 0x3000-0x3b70 (batch 04-interrupts-1); after irq_dispatch 0x2d00
+0x03061 0x030a2 interrupt-area code 0x3000-0x3b70 (batch 04-interrupts-1)
+0x044b4 0x044c4 tail/continuation of 0x4462
+0x048d8 0x048fc tail/continuation of 0x48d0
+0x04cf0 0x04d04 tail/continuation of 0x4caa
+0x04e28 0x04f48 tail/continuation of 0x4e20
+0x06070 0x060a0 tail/continuation of 0x6050
+0x06746 0x06758 tail/continuation of 0x64b2
+0x06cb9 0x06ccf code between 0x6c90 and 0x6d02 (switch body or Ghidra-missed routine)
+0x06cd1 0x06ce7 code between 0x6c90 and 0x6d02 (switch body or Ghidra-missed routine)
+0x07a34 0x07a54 tail/continuation of 0x7a24
+0x07e33 0x07e56 code between 0x7cf2 and 0x7e56 (switch body or Ghidra-missed routine)
+0x0875c 0x0879a tail/continuation of 0x8744
+0x08b24 0x08b5e tail/continuation of 0x881e
+0x08c9e 0x08e76 tail/continuation of 0x8bee
+0x08fc8 0x08fde tail/continuation of 0x8fb8
+0x09128 0x0913a tail/continuation of 0x90f6
+0x094b6 0x094ce tail/continuation of 0x94ae
+0x097b2 0x097dc tail/continuation of 0x9768
+0x097dd 0x097f2 code between 0x9768 and 0x97fa (switch body or Ghidra-missed routine)
+0x0a58c 0x0a5a2 tail/continuation of 0xa51e
+0x0a620 0x0a634 tail/continuation of 0xa5a2
+0x0ac1e 0x0ac4a tail/continuation of 0xabd8
+0x0ac5c 0x0aca0 tail/continuation of 0xac4a
+0x0b6b2 0x0b6ca tail/continuation of 0xb698
+0x0bd34 0x0bd4e tail/continuation of 0xbc4e
+0x0bd74 0x0bd98 tail/continuation of 0xbd4e
+0x0c954 0x0c972 tail/continuation of 0xc942
+0x0c973 0x0ca64 code between 0xc942 and 0xca64 (switch body or Ghidra-missed routine)
+0x0d040 0x0d052 tail/continuation of 0xcfc6
+0x0d450 0x0d461 code between 0xd400 and 0xd48e (switch body or Ghidra-missed routine)
+0x0d462 0x0d473 code between 0xd400 and 0xd48e (switch body or Ghidra-missed routine)
+0x0d474 0x0d489 code between 0xd400 and 0xd48e (switch body or Ghidra-missed routine)
+0x0e2e4 0x0e30e tail/continuation of 0xdee2
+0x0ebad 0x0ebcb code between 0xeb82 and 0xec66 (switch body or Ghidra-missed routine)
+0x0ebcc 0x0ebe2 code between 0xeb82 and 0xec66 (switch body or Ghidra-missed routine)
+0x0ebe3 0x0ebf3 code between 0xeb82 and 0xec66 (switch body or Ghidra-missed routine)
+0x0ebf4 0x0ec0c code between 0xeb82 and 0xec66 (switch body or Ghidra-missed routine)
+0x0fd0c 0x0fd31 code between 0xfcc6 and 0xfdf6 (switch body or Ghidra-missed routine)
+0x0fd4c 0x0fd71 code between 0xfcc6 and 0xfdf6 (switch body or Ghidra-missed routine)
+0x0fd8c 0x0fdb1 code between 0xfcc6 and 0xfdf6 (switch body or Ghidra-missed routine)
+0x0fdcc 0x0fdf4 code between 0xfcc6 and 0xfdf6 (switch body or Ghidra-missed routine)
+0x1027a 0x10293 code between 0x10080 and 0x102bc (switch body or Ghidra-missed routine)
+0x10298 0x102bc code between 0x10080 and 0x102bc (switch body or Ghidra-missed routine)
+0x12eae 0x12ed6 tail/continuation of 0x12ea2
+0x14ed0 0x14ef0 hold-action group set-mode (g8010c/g8010d); tail of back_hold 0x14e7c region (src/21)
+0x15090 0x150af hold_counter tick: g8010a++ and hold_long if over 49 (src/21); tail of 0x15080
+0x156bc 0x157bc WUI setup code using table 0x1bc5c and g80795/g80796 (src/21); tail of 0x1565c
+0x1585c 0x15871 smb_write_verify dispatch via table 0x1c25c (gp byte 0x80798 < 10) (src/21); tail of 0x1580c
+0x15873 0x158d2 code between 0x1580c and 0x158d2 (switch body or Ghidra-missed routine)
+0x158ea 0x15998 tail/continuation of 0x158d2
+0x15aa0 0x15ab0 code between 0x15a46 and 0x15ab0 (switch body or Ghidra-missed routine)
+0x15b2e 0x15b4c code between 0x15ab0 and 0x15b4c (switch body or Ghidra-missed routine)
+0x15c68 0x15d4a tail/continuation of 0x15c50
+0x15d68 0x15d89 tail/continuation of 0x15d4a
+0x15d99 0x15dbe code between 0x15d4a and 0x1608c (switch body or Ghidra-missed routine)
+0x15dc6 0x15e5e code between 0x15d4a and 0x1608c (switch body or Ghidra-missed routine)
+0x15e60 0x15eee code between 0x15d4a and 0x1608c (switch body or Ghidra-missed routine)
+0x15eef 0x15f51 code between 0x15d4a and 0x1608c (switch body or Ghidra-missed routine)
+0x15f52 0x15fad code between 0x15d4a and 0x1608c (switch body or Ghidra-missed routine)
+0x15fb9 0x15fe0 code between 0x15d4a and 0x1608c (switch body or Ghidra-missed routine)
+0x15fe2 0x16016 code between 0x15d4a and 0x1608c (switch body or Ghidra-missed routine)
+0x16019 0x1607e code between 0x15d4a and 0x1608c (switch body or Ghidra-missed routine)
+0x164c8 0x164d6 if arg==1 call sspi_status_set_20_02 0x16490 (src/21); sub-16B gap, not in gaps.py
+0x16664 0x1668c tail/continuation of 0x1664e
+0x16700 0x1676c tail/continuation of 0x166ba
+0x16975 0x1698c code between 0x166ba and 0x1698c (switch body or Ghidra-missed routine)
+0x16b7a 0x16b9e tail/continuation of 0x16b14
+0x1801c 0x18064 tail/continuation of 0x17f8e
+0x1814a 0x1819e tail/continuation of 0x18064
+0x18916 0x18932 tail/continuation of 0x18906
+0x18933 0x1898a code between 0x18906 and 0x1898a (switch body or Ghidra-missed routine)
+0x18a3a 0x18a66 tail/continuation of 0x18a1a

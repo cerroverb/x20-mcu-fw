@@ -1,0 +1,25 @@
+    3dfe:	2e 10 04 28 	lbi.gp	$r1, [ + #0x428]
+    3e02:	84 00       	movi55 $r0, #0
+    3e04:	96 48       	zeb33 $r1, $r1
+    3e06:	5a 18 01 1f 	bnec	$r1, #1, 0x3e44
+    3e0a:	fc 20       	push25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+    3e0c:	3e 28 04 40 	addi.gp	$r2, #0x440
+    3e10:	3e 48 04 34 	addi.gp	$r4, #0x434
+    3e14:	80 a0       	mov55 $r5, $r0
+    3e16:	3e 68 04 2c 	addi.gp	$r6, #0x42c
+    3e1a:	38 31 02 02 	lw	$r3, [$r2 + ($r0 << #2)]
+    3e1e:	8c 61       	addi45 $r3, #1
+    3e20:	38 31 02 0a 	sw	$r3, [$r2 + ($r0 << #2)]
+    3e24:	38 32 01 01 	lh	$r3, [$r4 + ($r0 << #1)]
+    3e28:	c3 09       	beqz38 $r3, 0x3e3a
+    3e2a:	38 71 02 02 	lw	$r7, [$r2 + ($r0 << #2)]
+    3e2e:	e0 e3       	slts45 $r7, $r3
+    3e30:	e9 05       	bnezs8 0x3e3a
+    3e32:	38 51 02 0a 	sw	$r5, [$r2 + ($r0 << #2)]
+    3e36:	38 13 00 08 	sb	$r1, [$r6 + ($r0 << #0)]
+    3e3a:	8c 01       	addi45 $r0, #1
+    3e3c:	5a 08 06 ef 	bnec	$r0, #6, 0x3e1a
+    3e40:	84 00       	movi55 $r0, #0
+    3e42:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+    3e44:	dd 9e       	ret5 $lp
+    3e46:	00 00 fc 00 	lbi	$r0, [$r1 + #-1024]

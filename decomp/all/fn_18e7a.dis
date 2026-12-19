@@ -1,0 +1,12 @@
+   18e7a:	46 10 00 80 	sethi	$r1, #0x80
+   18e7e:	00 00 80 e9 	lbi	$r0, [$r1 + #0xe9]
+   18e82:	96 0e       	bmski33 $r0, #1
+   18e84:	c0 0c       	beqz38 $r0, 0x18e9c
+   18e86:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   18e88:	00 00 8a 1f 	lbi	$r0, [$r1 + #0xa1f]
+   18e8c:	5a 00 01 05 	beqc	$r0, #1, 0x18e96
+   18e90:	49 ff fe 6f 	jal	0x18b6e
+   18e94:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   18e96:	49 ff fe 92 	jal	0x18bba
+   18e9a:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   18e9c:	dd 9e       	ret5 $lp

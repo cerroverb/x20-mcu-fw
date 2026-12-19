@@ -1,0 +1,14 @@
+# Vendor firmware images and update tool are not redistributed (see VENDOR-FILES.md)
+*.bin
+*.exe
+*.zip
+*.msi
+*.dll
+*.pdb
+# Toolchain / regenerable
+tools/
+ghidra/
+# Local notes
+WORKLOG.md
+.claude/
+*.log

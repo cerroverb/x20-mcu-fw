@@ -1,0 +1,32 @@
+    ae70:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    ae72:	84 00       	movi55 $r0, #0
+    ae74:	3e 58 04 2c 	addi.gp	$r5, #0x42c
+    ae78:	80 c0       	mov55 $r6, $r0
+    ae7a:	3e 38 04 40 	addi.gp	$r3, #0x440
+    ae7e:	80 80       	mov55 $r4, $r0
+    ae80:	3e 18 04 34 	addi.gp	$r1, #0x434
+    ae84:	84 41       	movi55 $r2, #1
+    ae86:	38 62 80 08 	sb	$r6, [$r5 + ($r0 << #0)]
+    ae8a:	38 20 81 09 	sh	$r2, [$r1 + ($r0 << #1)]
+    ae8e:	38 41 82 0a 	sw	$r4, [$r3 + ($r0 << #2)]
+    ae92:	8c 01       	addi45 $r0, #1
+    ae94:	5a 08 06 f9 	bnec	$r0, #6, 0xae86
+    ae98:	44 00 00 7d 	movi	$r0, #0x7d
+    ae9c:	3c 08 02 1d 	shi.gp	$r0, [ + #0x43a]
+    aea0:	84 04       	movi55 $r0, #4
+    aea2:	3c 08 02 1b 	shi.gp	$r0, [ + #0x436]
+    aea6:	49 00 04 1d 	jal	0xb6e0
+    aeaa:	49 ff d2 7e 	jal	0x53a6
+    aeae:	46 00 0f 01 	sethi	$r0, #0xf01
+    aeb2:	44 10 00 40 	movi	$r1, #0x40
+    aeb6:	10 10 0e 21 	sbi	$r1, [$r0 + #0xe21]
+    aeba:	44 1f ff 88 	movi	$r1, #-120
+    aebe:	10 10 0e 20 	sbi	$r1, [$r0 + #0xe20]
+    aec2:	84 23       	movi55 $r1, #3
+    aec4:	10 10 0e 40 	sbi	$r1, [$r0 + #0xe40]
+    aec8:	44 1f ff 80 	movi	$r1, #-128
+    aecc:	10 10 0e 20 	sbi	$r1, [$r0 + #0xe20]
+    aed0:	84 01       	movi55 $r0, #1
+    aed2:	3e 00 04 28 	sbi.gp	$r0, [ + #0x428]
+    aed6:	2e 00 04 28 	lbi.gp	$r0, [ + #0x428]
+    aeda:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,16 @@
+    fad8:	46 10 00 82 	sethi	$r1, #0x82
+    fadc:	00 20 80 68 	lbi	$r2, [$r1 + #0x68]
+    fae0:	c2 15       	beqz38 $r2, 0xfb0a
+    fae2:	46 20 00 80 	sethi	$r2, #0x80
+    fae6:	00 31 01 11 	lbi	$r3, [$r2 + #0x111]
+    faea:	5a 38 01 05 	bnec	$r3, #1, 0xfaf4
+    faee:	10 31 00 08 	sbi	$r3, [$r2 + #8]
+    faf2:	dd 9e       	ret5 $lp
+    faf4:	5a 08 13 06 	bnec	$r0, #0x13, 0xfb00
+    faf8:	84 01       	movi55 $r0, #1
+    fafa:	10 00 80 09 	sbi	$r0, [$r1 + #9]
+    fafe:	dd 9e       	ret5 $lp
+    fb00:	5a 08 14 05 	bnec	$r0, #0x14, 0xfb0a
+    fb04:	84 01       	movi55 $r0, #1
+    fb06:	10 00 80 0a 	sbi	$r0, [$r1 + #0xa]
+    fb0a:	dd 9e       	ret5 $lp

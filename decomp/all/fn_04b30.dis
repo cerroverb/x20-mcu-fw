@@ -1,0 +1,12 @@
+    4b30:	46 10 03 c0 	sethi	$r1, #0x3c0
+    4b34:	50 10 8b d0 	addi	$r1, $r1, #0xbd0
+    4b38:	88 01       	add45 $r0, $r1
+    4b3a:	94 02       	slli333 $r0, $r0, #2
+    4b3c:	a6 40       	lbi333 $r1, [$r0 + #0]
+    4b3e:	96 48       	zeb33 $r1, $r1
+    4b40:	c2 04       	beqz38 $r2, 0x4b48
+    4b42:	58 10 80 08 	ori	$r1, $r1, #8
+    4b46:	d5 03       	j8 0x4b4c
+    4b48:	54 10 80 f7 	andi	$r1, $r1, #0xf7
+    4b4c:	ae 40       	sbi333 $r1, [$r0 + #0]
+    4b4e:	dd 9e       	ret5 $lp

@@ -1,0 +1,20 @@
+    9c78:	46 20 00 80 	sethi	$r2, #0x80
+    9c7c:	00 11 00 af 	lbi	$r1, [$r2 + #0xaf]
+    9c80:	fe 0d       	xor33 $r0, $r1
+    9c82:	94 41       	slli333 $r1, $r0, #1
+    9c84:	96 c2       	seb33 $r3, $r0
+    9c86:	96 48       	zeb33 $r1, $r1
+    9c88:	4e 34 00 04 	bgez	$r3, 0x9c90
+    9c8c:	56 00 00 09 	xori	$r0, $r0, #9
+    9c90:	fe 0d       	xor33 $r0, $r1
+    9c92:	10 01 00 af 	sbi	$r0, [$r2 + #0xaf]
+    9c96:	96 0a       	seb33 $r0, $r1
+    9c98:	94 49       	slli333 $r1, $r1, #1
+    9c9a:	4e 05 00 05 	bltz	$r0, 0x9ca4
+    9c9e:	00 01 00 af 	lbi	$r0, [$r2 + #0xaf]
+    9ca2:	d5 05       	j8 0x9cac
+    9ca4:	00 01 00 af 	lbi	$r0, [$r2 + #0xaf]
+    9ca8:	56 00 00 07 	xori	$r0, $r0, #7
+    9cac:	fe 45       	xor33 $r1, $r0
+    9cae:	10 11 00 af 	sbi	$r1, [$r2 + #0xaf]
+    9cb2:	dd 9e       	ret5 $lp

@@ -1,0 +1,14 @@
+    4500:	2e 10 06 8a 	lbi.gp	$r1, [ + #0x68a]
+    4504:	2e 50 06 89 	lbi.gp	$r5, [ + #0x689]
+    4508:	d1 0d       	beqs38 $r1, 0x4522
+    450a:	9c 09       	addi333 $r0, $r1, #1
+    450c:	96 00       	zeb33 $r0, $r0
+    450e:	e6 08       	slti45 $r0, #8
+    4510:	e9 02       	bnezs8 0x4514
+    4512:	84 00       	movi55 $r0, #0
+    4514:	3e 00 06 8a 	sbi.gp	$r0, [ + #0x68a]
+    4518:	3e 08 06 8c 	addi.gp	$r0, #0x68c
+    451c:	38 00 05 01 	lh	$r0, [$r0 + ($r1 << #1)]
+    4520:	dd 9e       	ret5 $lp
+    4522:	44 00 ff ff 	movi	$r0, #0xffff
+    4526:	dd 9e       	ret5 $lp

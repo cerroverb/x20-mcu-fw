@@ -1,0 +1,17 @@
+   12284:	fc 20       	push25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+   12286:	46 60 00 82 	sethi	$r6, #0x82
+   1228a:	50 63 00 d0 	addi	$r6, $r6, #0xd0
+   1228e:	00 73 00 20 	lbi	$r7, [$r6 + #0x20]
+   12292:	84 20       	movi55 $r1, #0
+   12294:	80 06       	mov55 $r0, $r6
+   12296:	fa 50       	movpi45 $r2, #0x20
+   12298:	49 ff fe d3 	jal	0x1203e
+   1229c:	4c 70 40 0a 	bne	$r7, $r0, 0x122b0
+   122a0:	80 06       	mov55 $r0, $r6
+   122a2:	fa 30       	movpi45 $r1, #0x20
+   122a4:	49 ff ff da 	jal	0x12258
+   122a8:	8e 01       	subi45 $r0, #1
+   122aa:	5c 00 00 01 	slti	$r0, $r0, #1
+   122ae:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}
+   122b0:	84 01       	movi55 $r0, #1
+   122b2:	fc a0       	pop25 $r8, #0    ! {$r6~$r8, $fp, $gp, $lp}

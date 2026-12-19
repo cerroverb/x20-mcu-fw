@@ -1,0 +1,20 @@
+    7efe:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    7f00:	3f c8 04 a0 	addi.gp	$fp, #0x4a0
+    7f04:	46 00 00 80 	sethi	$r0, #0x80
+    7f08:	00 00 01 27 	lbi	$r0, [$r0 + #0x127]
+    7f0c:	5a 08 01 05 	bnec	$r0, #1, 0x7f16
+    7f10:	44 01 96 88 	movi	$r0, #0x19688
+    7f14:	d5 0a       	j8 0x7f28
+    7f16:	5a 08 02 05 	bnec	$r0, #2, 0x7f20
+    7f1a:	44 01 96 88 	movi	$r0, #0x19688
+    7f1e:	d5 05       	j8 0x7f28
+    7f20:	5a 08 03 f8 	bnec	$r0, #3, 0x7f10
+    7f24:	44 01 96 88 	movi	$r0, #0x19688
+    7f28:	b8 80       	swi37 $r0, [$fp + #0]
+    7f2a:	44 01 94 d4 	movi	$r0, #0x194d4
+    7f2e:	b8 81       	swi37 $r0, [$fp + #4]
+    7f30:	49 ff ff ce 	jal	0x7ecc
+    7f34:	46 00 00 81 	sethi	$r0, #0x81
+    7f38:	50 00 07 00 	addi	$r0, $r0, #0x700
+    7f3c:	b8 80       	swi37 $r0, [$fp + #0]
+    7f3e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

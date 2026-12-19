@@ -1,0 +1,11 @@
+    fe62:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    fe64:	49 ff de 44 	jal	0xbaec
+    fe68:	c0 0b       	beqz38 $r0, 0xfe7e
+    fe6a:	46 00 00 80 	sethi	$r0, #0x80
+    fe6e:	84 21       	movi55 $r1, #1
+    fe70:	10 10 0a df 	sbi	$r1, [$r0 + #0xadf]
+    fe74:	44 00 40 2c 	movi	$r0, #0x402c
+    fe78:	84 20       	movi55 $r1, #0
+    fe7a:	49 ff a3 25 	jal	0x44c4
+    fe7e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    fe80:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,5 @@
+   15080:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   15082:	49 ff ff f7 	jal	0x15070
+   15086:	44 00 00 f0 	movi	$r0, #0xf0
+   1508a:	49 ff b5 67 	jal	0xbb58
+   1508e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

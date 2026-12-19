@@ -1,0 +1,63 @@
+    6176:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+    6178:	46 60 00 80 	sethi	$r6, #0x80
+    617c:	50 73 0b 00 	addi	$r7, $r6, #0xb00
+    6180:	84 01       	movi55 $r0, #1
+    6182:	44 a0 02 00 	movi	$r10, #0x200
+    6186:	10 03 00 ef 	sbi	$r0, [$r6 + #0xef]
+    618a:	84 20       	movi55 $r1, #0
+    618c:	80 07       	mov55 $r0, $r7
+    618e:	44 20 04 00 	movi	$r2, #0x400
+    6192:	49 ff ec fb 	jal	0x3b88
+    6196:	46 90 00 81 	sethi	$r9, #0x81
+    619a:	50 13 0f 00 	addi	$r1, $r6, #0xf00
+    619e:	80 4a       	mov55 $r2, $r10
+    61a0:	80 07       	mov55 $r0, $r7
+    61a2:	49 ff ec e9 	jal	0x3b74
+    61a6:	80 29       	mov55 $r1, $r9
+    61a8:	80 4a       	mov55 $r2, $r10
+    61aa:	50 03 0d 00 	addi	$r0, $r6, #0xd00
+    61ae:	49 ff ec e3 	jal	0x3b74
+    61b2:	00 03 00 e5 	lbi	$r0, [$r6 + #0xe5]
+    61b6:	10 03 0b f0 	sbi	$r0, [$r6 + #0xbf0]
+    61ba:	00 03 00 e4 	lbi	$r0, [$r6 + #0xe4]
+    61be:	10 03 0b f1 	sbi	$r0, [$r6 + #0xbf1]
+    61c2:	49 00 17 ef 	jal	0x91a0
+    61c6:	44 03 d0 00 	movi	$r0, #0x3d000
+    61ca:	49 ff cf 9b 	jal	0x100
+    61ce:	80 47       	mov55 $r2, $r7
+    61d0:	44 03 d0 00 	movi	$r0, #0x3d000
+    61d4:	44 10 04 00 	movi	$r1, #0x400
+    61d8:	49 ff d0 30 	jal	0x238
+    61dc:	80 07       	mov55 $r0, $r7
+    61de:	84 20       	movi55 $r1, #0
+    61e0:	44 20 04 00 	movi	$r2, #0x400
+    61e4:	49 ff ec d2 	jal	0x3b88
+    61e8:	40 14 a8 00 	add	$r1, $r9, $r10
+    61ec:	80 07       	mov55 $r0, $r7
+    61ee:	44 20 01 00 	movi	$r2, #0x100
+    61f2:	49 ff ec c1 	jal	0x3b74
+    61f6:	50 14 8a e0 	addi	$r1, $r9, #0xae0
+    61fa:	50 03 0c 00 	addi	$r0, $r6, #0xc00
+    61fe:	3a 20 94 00 	lmw.bi $r2, [$r1], $r5, #0x0    ! {$r2~$r5}
+    6202:	3a 20 14 20 	smw.bi $r2, [$r0], $r5, #0x0    ! {$r2~$r5}
+    6206:	00 03 0a 0c 	lbi	$r0, [$r6 + #0xa0c]
+    620a:	10 03 0c 0f 	sbi	$r0, [$r6 + #0xc0f]
+    620e:	49 00 17 c9 	jal	0x91a0
+    6212:	44 03 d4 00 	movi	$r0, #0x3d400
+    6216:	49 ff cf 75 	jal	0x100
+    621a:	80 47       	mov55 $r2, $r7
+    621c:	44 03 d4 00 	movi	$r0, #0x3d400
+    6220:	44 10 04 00 	movi	$r1, #0x400
+    6224:	49 ff d0 0a 	jal	0x238
+    6228:	49 00 17 ac 	jal	0x9180
+    622c:	84 00       	movi55 $r0, #0
+    622e:	10 03 00 ef 	sbi	$r0, [$r6 + #0xef]
+    6232:	84 20       	movi55 $r1, #0
+    6234:	50 04 88 00 	addi	$r0, $r9, #0x800
+    6238:	44 20 03 00 	movi	$r2, #0x300
+    623c:	49 ff ec a6 	jal	0x3b88
+    6240:	80 07       	mov55 $r0, $r7
+    6242:	84 20       	movi55 $r1, #0
+    6244:	44 20 04 00 	movi	$r2, #0x400
+    6248:	49 ff ec a0 	jal	0x3b88
+    624c:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}

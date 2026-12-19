@@ -1,0 +1,7 @@
+   12a3e:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+   12a40:	f0 81       	swi37.sp $r0, [ + #4]
+   12a42:	f1 01       	lwi37.sp $r1, [ + #4]
+   12a44:	fa 43       	movpi45 $r2, #0x13
+   12a46:	3e 08 07 70 	addi.gp	$r0, #0x770
+   12a4a:	49 ff 88 95 	jal	0x3b74
+   12a4e:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

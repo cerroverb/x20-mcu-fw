@@ -1,0 +1,14 @@
+    7ecc:	46 00 00 81 	sethi	$r0, #0x81
+    7ed0:	46 1f ff 7e 	sethi	$r1, #0xfff7e
+    7ed4:	50 50 07 00 	addi	$r5, $r0, #0x700
+    7ed8:	50 10 89 00 	addi	$r1, $r1, #0x900
+    7edc:	50 00 07 80 	addi	$r0, $r0, #0x780
+    7ee0:	3c 2c 01 28 	lwi.gp	$r2, [ + #0x4a0]
+    7ee4:	88 45       	add45 $r2, $r5
+    7ee6:	38 21 04 00 	lb	$r2, [$r2 + ($r1 << #0)]
+    7eea:	18 22 80 01 	sbi.bi	$r2, [$r5], #1
+    7eee:	40 00 00 09 	nop
+    7ef2:	40 00 00 09 	nop
+    7ef6:	40 00 00 09 	nop
+    7efa:	d8 f3       	bnes38 $r0, 0x7ee0
+    7efc:	dd 9e       	ret5 $lp

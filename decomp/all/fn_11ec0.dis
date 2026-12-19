@@ -1,0 +1,11 @@
+   11ec0:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   11ec2:	84 c0       	movi55 $r6, #0
+   11ec4:	50 03 7f f2 	addi	$r0, $r6, #-14
+   11ec8:	e6 02       	slti45 $r0, #2
+   11eca:	e9 04       	bnezs8 0x11ed2
+   11ecc:	80 06       	mov55 $r0, $r6
+   11ece:	49 ff ff 87 	jal	0x11ddc
+   11ed2:	8c c1       	addi45 $r6, #1
+   11ed4:	97 b0       	zeb33 $r6, $r6
+   11ed6:	5a 68 12 f7 	bnec	$r6, #0x12, 0x11ec4
+   11eda:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,20 @@
+    4d36:	46 20 0f 02 	sethi	$r2, #0xf02
+    4d3a:	84 61       	movi55 $r3, #1
+    4d3c:	00 11 0f 41 	lbi	$r1, [$r2 + #0xf41]
+    4d40:	96 48       	zeb33 $r1, $r1
+    4d42:	54 40 80 01 	andi	$r4, $r1, #1
+    4d46:	c4 05       	beqz38 $r4, 0x4d50
+    4d48:	10 31 0f 64 	sbi	$r3, [$r2 + #0xf64]
+    4d4c:	84 00       	movi55 $r0, #0
+    4d4e:	dd 9e       	ret5 $lp
+    4d50:	54 00 80 02 	andi	$r0, $r1, #2
+    4d54:	96 00       	zeb33 $r0, $r0
+    4d56:	c8 f9       	bnez38 $r0, 0x4d48
+    4d58:	54 40 80 04 	andi	$r4, $r1, #4
+    4d5c:	cc 03       	bnez38 $r4, 0x4d62
+    4d5e:	96 5e       	bmski33 $r1, #3
+    4d60:	c1 04       	beqz38 $r1, 0x4d68
+    4d62:	10 31 0f 64 	sbi	$r3, [$r2 + #0xf64]
+    4d66:	dd 9e       	ret5 $lp
+    4d68:	84 01       	movi55 $r0, #1
+    4d6a:	dd 9e       	ret5 $lp

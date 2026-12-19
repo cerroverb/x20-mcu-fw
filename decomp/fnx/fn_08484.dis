@@ -1,0 +1,14 @@
+    8484:	46 00 00 80 	sethi	$r0, #0x80
+    8488:	00 10 01 0e 	lbi	$r1, [$r0 + #0x10e]
+    848c:	5a 18 05 11 	bnec	$r1, #5, 0x84ae
+    8490:	00 10 01 12 	lbi	$r1, [$r0 + #0x112]
+    8494:	5a 18 01 0d 	bnec	$r1, #1, 0x84ae
+    8498:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    849a:	84 40       	movi55 $r2, #0
+    849c:	10 20 01 12 	sbi	$r2, [$r0 + #0x112]
+    84a0:	44 00 00 d1 	movi	$r0, #0xd1
+    84a4:	49 ff ff cd 	jal	0x843e
+    84a8:	49 00 05 0a 	jal	0x8ebc
+    84ac:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    84ae:	dd 9e       	ret5 $lp
+    84b0:	46 00   	sethi	$r0, #0x80

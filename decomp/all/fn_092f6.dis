@@ -1,0 +1,4 @@
+    92f6:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    92f8:	49 ff fa 69 	jal	0x87ca
+    92fc:	49 ff ef 1e 	jal	0x7138
+    9300:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,12 @@
+   18ad8:	c8 06       	bnez38 $r0, 0x18ae4
+   18ada:	46 00 00 81 	sethi	$r0, #0x81
+   18ade:	50 00 0b 00 	addi	$r0, $r0, #0xb00
+   18ae2:	d5 07       	j8 0x18af0
+   18ae4:	5a 08 01 0a 	bnec	$r0, #1, 0x18af8
+   18ae8:	46 00 00 81 	sethi	$r0, #0x81
+   18aec:	50 00 0c 00 	addi	$r0, $r0, #0xc00
+   18af0:	88 20       	add45 $r1, $r0
+   18af2:	af 08       	sbi333 $r4, [$r1 + #0]
+   18af4:	ae c9       	sbi333 $r3, [$r1 + #1]
+   18af6:	ae 8a       	sbi333 $r2, [$r1 + #2]
+   18af8:	dd 9e       	ret5 $lp

@@ -1,0 +1,22 @@
+   18752:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   18754:	49 ff ff cf 	jal	0x186f2
+   18758:	84 20       	movi55 $r1, #0
+   1875a:	84 02       	movi55 $r0, #2
+   1875c:	49 ff ee f6 	jal	0x16548
+   18760:	84 20       	movi55 $r1, #0
+   18762:	44 00 00 b0 	movi	$r0, #0xb0
+   18766:	49 ff ee f1 	jal	0x16548
+   1876a:	84 20       	movi55 $r1, #0
+   1876c:	fa 12       	movpi45 $r0, #0x22
+   1876e:	49 ff ee ed 	jal	0x16548
+   18772:	84 20       	movi55 $r1, #0
+   18774:	44 00 00 b0 	movi	$r0, #0xb0
+   18778:	49 ff ee e8 	jal	0x16548
+   1877c:	84 27       	movi55 $r1, #7
+   1877e:	84 02       	movi55 $r0, #2
+   18780:	49 ff ee e4 	jal	0x16548
+   18784:	44 10 00 ff 	movi	$r1, #0xff
+   18788:	44 00 00 b0 	movi	$r0, #0xb0
+   1878c:	49 ff ee de 	jal	0x16548
+   18790:	49 ff ff bd 	jal	0x1870a
+   18794:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

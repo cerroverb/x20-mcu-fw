@@ -1,0 +1,10 @@
+    afc8:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    afca:	a6 c0       	lbi333 $r3, [$r0 + #0]
+    afcc:	46 20 00 81 	sethi	$r2, #0x81
+    afd0:	80 20       	mov55 $r1, $r0
+    afd2:	94 dc       	slli333 $r3, $r3, #4
+    afd4:	50 01 02 00 	addi	$r0, $r2, #0x200
+    afd8:	88 03       	add45 $r0, $r3
+    afda:	fa 40       	movpi45 $r2, #0x10
+    afdc:	49 ff c5 cc 	jal	0x3b74
+    afe0:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

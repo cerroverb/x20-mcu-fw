@@ -1,0 +1,49 @@
+   12d32:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+   12d34:	46 60 00 82 	sethi	$r6, #0x82
+   12d38:	00 13 00 5b 	lbi	$r1, [$r6 + #0x5b]
+   12d3c:	c9 32       	bnez38 $r1, 0x12da0
+   12d3e:	00 03 00 1b 	lbi	$r0, [$r6 + #0x1b]
+   12d42:	c8 0e       	bnez38 $r0, 0x12d5e
+   12d44:	44 00 00 b0 	movi	$r0, #0xb0
+   12d48:	44 10 00 60 	movi	$r1, #0x60
+   12d4c:	49 ff ef f9 	jal	0x10d3e
+   12d50:	44 00 00 b2 	movi	$r0, #0xb2
+   12d54:	44 10 00 60 	movi	$r1, #0x60
+   12d58:	49 ff ef f3 	jal	0x10d3e
+   12d5c:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+   12d5e:	00 03 00 75 	lbi	$r0, [$r6 + #0x75]
+   12d62:	5a 00 02 0b 	beqc	$r0, #2, 0x12d78
+   12d66:	5a 00 03 11 	beqc	$r0, #3, 0x12d88
+   12d6a:	5a 08 01 35 	bnec	$r0, #1, 0x12dd4
+   12d6e:	44 00 00 b0 	movi	$r0, #0xb0
+   12d72:	00 13 00 88 	lbi	$r1, [$r6 + #0x88]
+   12d76:	d5 05       	j8 0x12d80
+   12d78:	44 00 00 b2 	movi	$r0, #0xb2
+   12d7c:	44 10 00 32 	movi	$r1, #0x32
+   12d80:	84 45       	movi55 $r2, #5
+   12d82:	49 ff f0 15 	jal	0x10dac
+   12d86:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+   12d88:	44 00 00 b0 	movi	$r0, #0xb0
+   12d8c:	44 10 00 60 	movi	$r1, #0x60
+   12d90:	84 45       	movi55 $r2, #5
+   12d92:	49 ff f0 0d 	jal	0x10dac
+   12d96:	44 00 00 b2 	movi	$r0, #0xb2
+   12d9a:	44 10 00 60 	movi	$r1, #0x60
+   12d9e:	d5 f1       	j8 0x12d80
+   12da0:	e2 20       	slt45 $r1, $r0
+   12da2:	e9 19       	bnezs8 0x12dd4
+   12da4:	84 e0       	movi55 $r7, #0
+   12da6:	44 00 00 b0 	movi	$r0, #0xb0
+   12daa:	84 20       	movi55 $r1, #0
+   12dac:	85 21       	movi55 $r9, #1
+   12dae:	49 ff e1 17 	jal	0xefdc
+   12db2:	10 93 00 6f 	sbi	$r9, [$r6 + #0x6f]
+   12db6:	10 73 00 6d 	sbi	$r7, [$r6 + #0x6d]
+   12dba:	44 00 00 b2 	movi	$r0, #0xb2
+   12dbe:	84 20       	movi55 $r1, #0
+   12dc0:	49 ff e1 0e 	jal	0xefdc
+   12dc4:	10 93 00 70 	sbi	$r9, [$r6 + #0x70]
+   12dc8:	10 73 00 6e 	sbi	$r7, [$r6 + #0x6e]
+   12dcc:	10 73 00 5b 	sbi	$r7, [$r6 + #0x5b]
+   12dd0:	10 73 00 5a 	sbi	$r7, [$r6 + #0x5a]
+   12dd4:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}

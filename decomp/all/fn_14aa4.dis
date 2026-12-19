@@ -1,0 +1,8 @@
+   14aa4:	46 00 00 82 	sethi	$r0, #0x82
+   14aa8:	00 10 00 a8 	lbi	$r1, [$r0 + #0xa8]
+   14aac:	10 10 00 a7 	sbi	$r1, [$r0 + #0xa7]
+   14ab0:	84 20       	movi55 $r1, #0
+   14ab2:	10 10 00 a8 	sbi	$r1, [$r0 + #0xa8]
+   14ab6:	46 00 0f 01 	sethi	$r0, #0xf01
+   14aba:	10 10 08 39 	sbi	$r1, [$r0 + #0x839]
+   14abe:	dd 9e       	ret5 $lp

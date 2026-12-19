@@ -1,0 +1,8 @@
+   12a50:	50 00 7f cd 	addi	$r0, $r0, #-51
+   12a54:	96 00       	zeb33 $r0, $r0
+   12a56:	5c f0 00 9a 	slti	$r15, $r0, #0x9a
+   12a5a:	84 01       	movi55 $r0, #1
+   12a5c:	e8 02       	beqzs8 0x12a60
+   12a5e:	84 00       	movi55 $r0, #0
+   12a60:	ae 08       	sbi333 $r0, [$r1 + #0]
+   12a62:	dd 9e       	ret5 $lp

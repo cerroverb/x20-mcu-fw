@@ -1,0 +1,24 @@
+    ec66:	fc 01       	push25 $r6, #8    ! {$r6, $fp, $gp, $lp}
+    ec68:	3e 68 04 ac 	addi.gp	$r6, #0x4ac
+    ec6c:	f0 81       	swi37.sp $r0, [ + #4]
+    ec6e:	fa 02       	movpi45 $r0, #0x12
+    ec70:	ae 30       	sbi333 $r0, [$r6 + #0]
+    ec72:	84 10       	movi55 $r0, #-16
+    ec74:	ae 31       	sbi333 $r0, [$r6 + #1]
+    ec76:	f1 01       	lwi37.sp $r1, [ + #4]
+    ec78:	80 66       	mov55 $r3, $r6
+    ec7a:	84 42       	movi55 $r2, #2
+    ec7c:	84 01       	movi55 $r0, #1
+    ec7e:	49 ff ef 95 	jal	0xcba8
+    ec82:	84 08       	movi55 $r0, #8
+    ec84:	ae 30       	sbi333 $r0, [$r6 + #0]
+    ec86:	84 04       	movi55 $r0, #4
+    ec88:	ae 31       	sbi333 $r0, [$r6 + #1]
+    ec8a:	84 01       	movi55 $r0, #1
+    ec8c:	ae 32       	sbi333 $r0, [$r6 + #2]
+    ec8e:	f1 01       	lwi37.sp $r1, [ + #4]
+    ec90:	84 43       	movi55 $r2, #3
+    ec92:	80 66       	mov55 $r3, $r6
+    ec94:	84 01       	movi55 $r0, #1
+    ec96:	49 ff ef 89 	jal	0xcba8
+    ec9a:	fc 81       	pop25 $r6, #8    ! {$r6, $fp, $gp, $lp}

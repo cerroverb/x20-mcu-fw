@@ -1,0 +1,19 @@
+   16e26:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   16e28:	3e 00 07 9c 	sbi.gp	$r0, [ + #0x79c]
+   16e2c:	49 ff ff a0 	jal	0x16d6c
+   16e30:	46 00 00 80 	sethi	$r0, #0x80
+   16e34:	3e 28 07 a0 	addi.gp	$r2, #0x7a0
+   16e38:	00 30 0a 14 	lbi	$r3, [$r0 + #0xa14]
+   16e3c:	a6 52       	lbi333 $r1, [$r2 + #2]
+   16e3e:	fe 5c       	mul33 $r1, $r3
+   16e40:	90 28       	srai45 $r1, #8
+   16e42:	10 10 0a 8f 	sbi	$r1, [$r0 + #0xa8f]
+   16e46:	a6 51       	lbi333 $r1, [$r2 + #1]
+   16e48:	fe 5c       	mul33 $r1, $r3
+   16e4a:	90 28       	srai45 $r1, #8
+   16e4c:	10 10 0a 8e 	sbi	$r1, [$r0 + #0xa8e]
+   16e50:	a6 50       	lbi333 $r1, [$r2 + #0]
+   16e52:	fe 5c       	mul33 $r1, $r3
+   16e54:	90 28       	srai45 $r1, #8
+   16e56:	10 10 0a 8d 	sbi	$r1, [$r0 + #0xa8d]
+   16e5a:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

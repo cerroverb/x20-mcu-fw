@@ -1,0 +1,7 @@
+     e60:	46 10 0f 02 	sethi	$r1, #0xf02
+     e64:	a6 0e       	lbi333 $r0, [$r1 + #6]
+     e66:	96 00       	zeb33 $r0, $r0
+     e68:	3e 07 ff f9 	sbi.gp	$r0, [ + #-7]
+     e6c:	84 00       	movi55 $r0, #0
+     e6e:	10 00 80 49 	sbi	$r0, [$r1 + #0x49]
+     e72:	dd 9e       	ret5 $lp

@@ -1,0 +1,11 @@
+    9c5a:	fa 5c       	movpi45 $r2, #0x2c
+    9c5c:	44 11 99 e0 	movi	$r1, #0x199e0
+    9c60:	42 10 08 73 	maddr32	$r1, $r0, $r2
+    9c64:	b4 01       	lwi450 $r0, [$r1]
+    9c66:	a6 40       	lbi333 $r1, [$r0 + #0]
+    9c68:	58 10 80 02 	ori	$r1, $r1, #2
+    9c6c:	ae 40       	sbi333 $r1, [$r0 + #0]
+    9c6e:	a6 40       	lbi333 $r1, [$r0 + #0]
+    9c70:	54 10 80 fd 	andi	$r1, $r1, #0xfd
+    9c74:	ae 40       	sbi333 $r1, [$r0 + #0]
+    9c76:	dd 9e       	ret5 $lp

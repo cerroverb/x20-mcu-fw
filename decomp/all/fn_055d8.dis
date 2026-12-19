@@ -1,0 +1,67 @@
+    55d8:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    55da:	a6 41       	lbi333 $r1, [$r0 + #1]
+    55dc:	8e 21       	subi45 $r1, #1
+    55de:	e6 2b       	slti45 $r1, #0xb
+    55e0:	e8 5c       	beqzs8 0x5698
+    55e2:	80 a0       	mov55 $r5, $r0
+    55e4:	44 f0 55 f4 	movi	$r15, #0x55f4
+    55e8:	38 17 84 00 	lb	$r1, [$r15 + ($r1 << #0)]
+    55ec:	40 f0 bc 00 	add	$r15, $r1, $r15
+    55f0:	4a 00 3c 00 	jr	$r15
+    5600:	a6 04       	lbi333 $r0, [$r0 + #4]
+    5602:	5a 08 03 4b 	bnec	$r0, #3, 0x5698
+    5606:	3c 00 02 1d 	lhi.gp	$r0, [ + #0x43a]
+    560a:	84 21       	movi55 $r1, #1
+    560c:	92 02       	srli45 $r0, #2
+    560e:	3e 00 05 a0 	sbi.gp	$r0, [ + #0x5a0]
+    5612:	80 41       	mov55 $r2, $r1
+    5614:	3e 08 05 a0 	addi.gp	$r0, #0x5a0
+    5618:	d5 23       	j8 0x565e
+    561a:	a7 84       	lbi333 $r6, [$r0 + #4]
+    561c:	ce 3e       	bnez38 $r6, 0x5698
+    561e:	2e 00 04 04 	lbi.gp	$r0, [ + #0x404]
+    5622:	84 21       	movi55 $r1, #1
+    5624:	3e 00 05 a0 	sbi.gp	$r0, [ + #0x5a0]
+    5628:	80 41       	mov55 $r2, $r1
+    562a:	3e 08 05 a0 	addi.gp	$r0, #0x5a0
+    562e:	49 ff fb a7 	jal	0x4d7c
+    5632:	80 06       	mov55 $r0, $r6
+    5634:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    5636:	a7 84       	lbi333 $r6, [$r0 + #4]
+    5638:	ce 30       	bnez38 $r6, 0x5698
+    563a:	a6 02       	lbi333 $r0, [$r0 + #2]
+    563c:	49 00 30 47 	jal	0xb6ca
+    5640:	d5 26       	j8 0x568c
+    5642:	a4 41       	lhi333 $r1, [$r0 + #2]
+    5644:	a4 83       	lhi333 $r2, [$r0 + #6]
+    5646:	84 01       	movi55 $r0, #1
+    5648:	3e 38 05 a0 	addi.gp	$r3, #0x5a0
+    564c:	84 80       	movi55 $r4, #0
+    564e:	a5 6a       	lhi333 $r5, [$r5 + #4]
+    5650:	49 ff ff 4c 	jal	0x54e8
+    5654:	96 41       	zeh33 $r1, $r0
+    5656:	c1 1e       	beqz38 $r1, 0x5692
+    5658:	3e 08 05 a0 	addi.gp	$r0, #0x5a0
+    565c:	84 41       	movi55 $r2, #1
+    565e:	49 ff fb 8f 	jal	0x4d7c
+    5662:	84 00       	movi55 $r0, #0
+    5664:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    5666:	a4 43       	lhi333 $r1, [$r0 + #6]
+    5668:	5c f0 80 c1 	slti	$r15, $r1, #0xc1
+    566c:	e8 16       	beqzs8 0x5698
+    566e:	84 41       	movi55 $r2, #1
+    5670:	3e 08 05 a0 	addi.gp	$r0, #0x5a0
+    5674:	49 ff ff 62 	jal	0x5538
+    5678:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    567a:	a6 04       	lbi333 $r0, [$r0 + #4]
+    567c:	5a 08 03 0e 	bnec	$r0, #3, 0x5698
+    5680:	a6 2b       	lbi333 $r0, [$r5 + #3]
+    5682:	3e 00 06 62 	sbi.gp	$r0, [ + #0x662]
+    5686:	94 02       	slli333 $r0, $r0, #2
+    5688:	3c 08 02 1d 	shi.gp	$r0, [ + #0x43a]
+    568c:	49 ff fa d2 	jal	0x4c30
+    5690:	d5 e9       	j8 0x5662
+    5692:	44 01 00 9e 	movi	$r0, #0x1009e
+    5696:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    5698:	44 01 00 86 	movi	$r0, #0x10086
+    569c:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

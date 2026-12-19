@@ -1,0 +1,3 @@
+    3ad2:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    3ad4:	49 00 00 4c 	jal	0x3b6c
+    3ad8:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

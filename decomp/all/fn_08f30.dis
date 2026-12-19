@@ -1,0 +1,8 @@
+    8f30:	80 80       	mov55 $r4, $r0
+    8f32:	9a e0       	sub333 $r3, $r4, $r0
+    8f34:	96 d9       	zeh33 $r3, $r3
+    8f36:	e2 62       	slt45 $r3, $r2
+    8f38:	e8 04       	beqzs8 0x8f40
+    8f3a:	18 12 00 01 	sbi.bi	$r1, [$r4], #1
+    8f3e:	d5 fa       	j8 0x8f32
+    8f40:	dd 9e       	ret5 $lp

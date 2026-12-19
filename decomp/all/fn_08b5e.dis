@@ -1,0 +1,16 @@
+    8b5e:	5a 08 d0 1b 	bnec	$r0, #0xd0, 0x8b94
+    8b62:	5a 18 01 0d 	bnec	$r1, #1, 0x8b7c
+    8b66:	46 00 0f 01 	sethi	$r0, #0xf01
+    8b6a:	00 20 0d 29 	lbi	$r2, [$r0 + #0xd29]
+    8b6e:	58 21 00 80 	ori	$r2, $r2, #0x80
+    8b72:	10 20 0d 29 	sbi	$r2, [$r0 + #0xd29]
+    8b76:	10 10 0d 33 	sbi	$r1, [$r0 + #0xd33]
+    8b7a:	d5 09       	j8 0x8b8c
+    8b7c:	c9 0c       	bnez38 $r1, 0x8b94
+    8b7e:	46 20 0f 01 	sethi	$r2, #0xf01
+    8b82:	00 01 0d 29 	lbi	$r0, [$r2 + #0xd29]
+    8b86:	96 37       	fexti33 $r0, #6
+    8b88:	10 01 0d 29 	sbi	$r0, [$r2 + #0xd29]
+    8b8c:	46 00 00 80 	sethi	$r0, #0x80
+    8b90:	10 10 01 04 	sbi	$r1, [$r0 + #0x104]
+    8b94:	dd 9e       	ret5 $lp

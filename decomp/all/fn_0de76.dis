@@ -1,0 +1,9 @@
+    de76:	46 10 00 80 	sethi	$r1, #0x80
+    de7a:	00 00 8a 9e 	lbi	$r0, [$r1 + #0xa9e]
+    de7e:	04 10 82 8a 	lwi	$r1, [$r1 + #0xa28]
+    de82:	40 00 80 37 	divr	$r0, $r1, $r1, $r0
+    de86:	c9 05       	bnez38 $r1, 0xde90
+    de88:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    de8a:	49 ff fe ad 	jal	0xdbe4
+    de8e:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    de90:	dd 9e       	ret5 $lp

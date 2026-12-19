@@ -1,0 +1,11 @@
+   163c6:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+   163c8:	46 00 0f 01 	sethi	$r0, #0xf01
+   163cc:	fa 20       	movpi45 $r1, #0x10
+   163ce:	10 10 01 00 	sbi	$r1, [$r0 + #0x100]
+   163d2:	00 00 0c 0b 	lbi	$r0, [$r0 + #0xc0b]
+   163d6:	96 26       	bmski33 $r0, #4
+   163d8:	96 00       	zeb33 $r0, $r0
+   163da:	c0 02       	beqz38 $r0, 0x163de
+   163dc:	84 01       	movi55 $r0, #1
+   163de:	49 ff ff b0 	jal	0x1633e
+   163e2:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

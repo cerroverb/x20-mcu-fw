@@ -1,0 +1,11 @@
+   18a66:	46 00 0f 02 	sethi	$r0, #0xf02
+   18a6a:	50 00 07 01 	addi	$r0, $r0, #0x701
+   18a6e:	a6 40       	lbi333 $r1, [$r0 + #0]
+   18a70:	96 46       	bmski33 $r1, #0
+   18a72:	c1 fe       	beqz38 $r1, 0x18a6e
+   18a74:	a6 40       	lbi333 $r1, [$r0 + #0]
+   18a76:	54 10 80 fe 	andi	$r1, $r1, #0xfe
+   18a7a:	ae 40       	sbi333 $r1, [$r0 + #0]
+   18a7c:	46 00 0f 02 	sethi	$r0, #0xf02
+   18a80:	00 00 07 04 	lbi	$r0, [$r0 + #0x704]
+   18a84:	dd 9e       	ret5 $lp

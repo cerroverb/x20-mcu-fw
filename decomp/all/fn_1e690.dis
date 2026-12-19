@@ -1,0 +1,21 @@
+   1e690:	fc 40       	push25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}
+   1e692:	97 89       	zeh33 $r6, $r1
+   1e694:	84 21       	movi55 $r1, #1
+   1e696:	10 11 00 47 	sbi	$r1, [$r2 + #0x47]
+   1e69a:	81 20       	mov55 $r9, $r0
+   1e69c:	81 02       	mov55 $r8, $r2
+   1e69e:	5c f3 00 40 	slti	$r15, $r6, #0x40
+   1e6a2:	e9 04       	bnezs8 0x1e6aa
+   1e6a4:	44 70 00 40 	movi	$r7, #0x40
+   1e6a8:	d5 02       	j8 0x1e6ac
+   1e6aa:	97 f0       	zeb33 $r7, $r6
+   1e6ac:	80 09       	mov55 $r0, $r9
+   1e6ae:	80 27       	mov55 $r1, $r7
+   1e6b0:	80 48       	mov55 $r2, $r8
+   1e6b2:	49 ff ff a9 	jal	0x1e604
+   1e6b6:	c0 05       	beqz38 $r0, 0x1e6c0
+   1e6b8:	9b b7       	sub333 $r6, $r6, $r7
+   1e6ba:	97 b1       	zeh33 $r6, $r6
+   1e6bc:	ce f1       	bnez38 $r6, 0x1e69e
+   1e6be:	84 01       	movi55 $r0, #1
+   1e6c0:	fc c0       	pop25 $r10, #0    ! {$r6~$r10, $fp, $gp, $lp}

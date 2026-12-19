@@ -1,0 +1,6 @@
+    37e6:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    37e8:	46 00 0f 01 	sethi	$r0, #0xf01
+    37ec:	fa 20       	movpi45 $r1, #0x10
+    37ee:	10 10 01 02 	sbi	$r1, [$r0 + #0x102]
+    37f2:	49 00 01 ac 	jal	0x3b4a
+    37f6:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

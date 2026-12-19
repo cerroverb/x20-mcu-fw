@@ -1,0 +1,11 @@
+   122e2:	fc 21       	push25 $r8, #8    ! {$r6~$r8, $fp, $gp, $lp}
+   122e4:	f0 81       	swi37.sp $r0, [ + #4]
+   122e6:	fd 31       	movd44 $r6, $r2
+   122e8:	80 01       	mov55 $r0, $r1
+   122ea:	80 44       	mov55 $r2, $r4
+   122ec:	f1 01       	lwi37.sp $r1, [ + #4]
+   122ee:	49 ff 8c 43 	jal	0x3b74
+   122f2:	84 00       	movi55 $r0, #0
+   122f4:	ae 38       	sbi333 $r0, [$r7 + #0]
+   122f6:	ae 30       	sbi333 $r0, [$r6 + #0]
+   122f8:	fc a1       	pop25 $r8, #8    ! {$r6~$r8, $fp, $gp, $lp}

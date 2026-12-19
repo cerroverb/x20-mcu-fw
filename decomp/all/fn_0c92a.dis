@@ -1,0 +1,4 @@
+    c92a:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    c92c:	84 00       	movi55 $r0, #0
+    c92e:	49 00 49 91 	jal	0x15c50
+    c932:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}

@@ -1,0 +1,14 @@
+    f05a:	fc 03       	push25 $r6, #24    ! {$r6, $fp, $gp, $lp}
+    f05c:	f0 83       	swi37.sp $r0, [ + #0xc]
+    f05e:	84 00       	movi55 $r0, #0
+    f060:	f2 84       	swi37.sp $r2, [ + #0x10]
+    f062:	b6 1f       	swi450 $r0, [$sp]
+    f064:	84 01       	movi55 $r0, #1
+    f066:	10 1f 80 17 	sbi	$r1, [$sp + #0x17]
+    f06a:	97 19       	zeh33 $r4, $r3
+    f06c:	f1 03       	lwi37.sp $r1, [ + #0xc]
+    f06e:	80 40       	mov55 $r2, $r0
+    f070:	50 3f 80 17 	addi	$r3, $sp, #0x17
+    f074:	f5 04       	lwi37.sp $r5, [ + #0x10]
+    f076:	49 ff ee 83 	jal	0xcd7c
+    f07a:	fc 83       	pop25 $r6, #24    ! {$r6, $fp, $gp, $lp}

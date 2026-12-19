@@ -1,0 +1,11 @@
+    b698:	84 20       	movi55 $r1, #0
+    b69a:	80 40       	mov55 $r2, $r0
+    b69c:	3e 38 06 dc 	addi.gp	$r3, #0x6dc
+    b6a0:	80 01       	mov55 $r0, $r1
+    b6a2:	99 0b       	add333 $r4, $r1, $r3
+    b6a4:	a7 63       	lbi333 $r5, [$r4 + #3]
+    b6a6:	da 02       	bnes38 $r2, 0xb6aa
+    b6a8:	84 01       	movi55 $r0, #1
+    b6aa:	8c 21       	addi45 $r1, #1
+    b6ac:	5a 18 06 fb 	bnec	$r1, #6, 0xb6a2
+    b6b0:	dd 9e       	ret5 $lp

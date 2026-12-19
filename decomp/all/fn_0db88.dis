@@ -1,0 +1,30 @@
+    db88:	fc 00       	push25 $r6, #0    ! {$r6, $fp, $gp, $lp}
+    db8a:	46 00 00 80 	sethi	$r0, #0x80
+    db8e:	00 10 01 40 	lbi	$r1, [$r0 + #0x140]
+    db92:	5a 18 01 08 	bnec	$r1, #1, 0xdba2
+    db96:	84 20       	movi55 $r1, #0
+    db98:	44 00 00 ff 	movi	$r0, #0xff
+    db9c:	80 41       	mov55 $r2, $r1
+    db9e:	80 61       	mov55 $r3, $r1
+    dba0:	d5 1f       	j8 0xdbde
+    dba2:	00 10 01 2b 	lbi	$r1, [$r0 + #0x12b]
+    dba6:	44 21 9e a0 	movi	$r2, #0x19ea0
+    dbaa:	00 40 0a 9d 	lbi	$r4, [$r0 + #0xa9d]
+    dbae:	38 31 04 00 	lb	$r3, [$r2 + ($r1 << #0)]
+    dbb2:	00 10 0a 9b 	lbi	$r1, [$r0 + #0xa9b]
+    dbb6:	00 20 0a 9c 	lbi	$r2, [$r0 + #0xa9c]
+    dbba:	00 00 00 e4 	lbi	$r0, [$r0 + #0xe4]
+    dbbe:	96 36       	bmski33 $r0, #6
+    dbc0:	c0 eb       	beqz38 $r0, 0xdb96
+    dbc2:	44 00 00 ff 	movi	$r0, #0xff
+    dbc6:	fe 5c       	mul33 $r1, $r3
+    dbc8:	fe 9c       	mul33 $r2, $r3
+    dbca:	fe e4       	mul33 $r3, $r4
+    dbcc:	40 10 80 36 	divsr	$r1, $r1, $r1, $r0
+    dbd0:	40 21 00 56 	divsr	$r2, $r2, $r2, $r0
+    dbd4:	40 31 80 76 	divsr	$r3, $r3, $r3, $r0
+    dbd8:	96 48       	zeb33 $r1, $r1
+    dbda:	96 90       	zeb33 $r2, $r2
+    dbdc:	96 d8       	zeb33 $r3, $r3
+    dbde:	49 00 47 9b 	jal	0x16b14
+    dbe2:	fc 80       	pop25 $r6, #0    ! {$r6, $fp, $gp, $lp}
