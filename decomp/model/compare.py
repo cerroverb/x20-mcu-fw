@@ -1,5 +1,6 @@
 """compare.py ROUTINE EMU_OUT: compare emulated firmware results with the Python model. Prints mismatches and step stats."""
-import re, sys
+import os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import routines
 fn = getattr(routines, sys.argv[1])
 bad = 0; steps = []
