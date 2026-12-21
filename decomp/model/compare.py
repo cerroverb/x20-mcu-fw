@@ -1,6 +1,5 @@
 """compare.py ROUTINE EMU_OUT: compare emulated firmware results with the Python model. Prints mismatches and step stats."""
 import re, sys
-sys.path.insert(0, '/home/builder/projects/x20-mcu-fw/decomp/model')
 import routines
 fn = getattr(routines, sys.argv[1])
 bad = 0; steps = []

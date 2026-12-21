@@ -1,7 +1,8 @@
 """Python models of per_tick.c routines, used to check the pseudocode against emulated firmware runs."""
-import struct
+import os, struct
 
-IMAGE = '/home/builder/projects/x20-mcu-fw/ana/keyA.bin'
+# STOCK_FIRMWARE names the ASUS v322 image (or its first half, keyA.bin of VENDOR-FILES.md); default ana/keyA.bin.
+IMAGE = os.environ.get('STOCK_FIRMWARE') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'ana', 'keyA.bin')
 _img = open(IMAGE, 'rb').read()
 TAN_TABLE = _img[0x1b178:0x1b178 + 92]
 
